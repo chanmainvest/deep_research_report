@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deep Research: Investing · Horace Chan</title>
+<meta name="description" content="Investing deep research reports by Horace Chan, generated with ChatGPT Pro Deep Research.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #242424;
+    --muted: #8a8a8a;
+    --rule: #e6e6e6;
+    --accent: #c2410c;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    --serif: Charter, "Iowan Old Style", Georgia, serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121212;
+      --text: #e8e8e8;
+      --muted: #9a9a9a;
+      --rule: #2c2c2c;
+      --accent: #fb923c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121212;
+    --text: #e8e8e8;
+    --muted: #9a9a9a;
+    --rule: #2c2c2c;
+    --accent: #fb923c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 16px;
+  }
+  header.masthead {
+    padding: 48px 0 24px;
+    text-align: center;
+    border-bottom: 1px solid var(--rule);
+  }
+  .byline {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0 0 8px;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-size: 40px;
+    line-height: 1.1;
+    font-weight: 700;
+    margin: 0 0 12px;
+    letter-spacing: -0.5px;
+  }
+  .lede {
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0 auto;
+    max-width: 520px;
+  }
+  .nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 14px;
+  }
+  .nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .nav a[aria-current="page"] {
+    color: var(--accent);
+  }
+  .search {
+    margin: 28px 0 8px;
+  }
+  .search input {
+    width: 100%;
+    padding: 10px 14px;
+    font: inherit;
+    font-size: 15px;
+    color: var(--text);
+    background: transparent;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    outline: none;
+  }
+  .search input:focus { border-color: var(--accent); }
+  .count {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 8px 0 0;
+  }
+  h3.month {
+    font-family: var(--sans);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 36px 0 4px;
+    font-weight: 600;
+  }
+  ul.posts {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  ul.posts li {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  ul.posts li[hidden] { display: none; }
+  .post-title {
+    font-family: var(--serif);
+    font-size: 22px;
+    line-height: 1.25;
+    font-weight: 700;
+    margin: 0 0 6px;
+  }
+  .post-title a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .post-title a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 0;
+  }
+  .meta .tag {
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .empty {
+    display: none;
+    padding: 40px 0;
+    text-align: center;
+    color: var(--muted);
+  }
+  footer {
+    margin: 56px 0 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    font-size: 13px;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.6;
+  }
+  footer a { color: var(--muted); }
+  @media (max-width: 480px) {
+    h1 { font-size: 32px; }
+    .post-title { font-size: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="byline">By Horace Chan</p>
+    <h1>Deep Research: Investing</h1>
+    <p class="lede">Investment research reports generated with ChatGPT Pro Deep Research, covering markets, governance, commodities, and geopolitics.</p>
+    <nav class="nav">
+      <a href="index.html" aria-current="page">Reports</a>
+      <a href="investing/README.md">Index</a>
+      <a href="https://github.com/chanmainvest/deep_research_report">GitHub</a>
+    </nav>
+  </header>
+
+  <div class="search">
+    <input id="filter" type="search" placeholder="Search reports…" aria-label="Search reports">
+    <p class="count" id="count"></p>
+  </div>
+
+  <h3 class="month">Investing</h3>
+  <ul class="posts" id="posts">
+    <li><h2 class="post-title"><a href="investing/ASA%20Gold%20Proxy%20Contest%20and%20Governance%20Struggle.pdf">ASA Gold Proxy Contest and Governance Struggle</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Betting%20Against%20Private%20Equity%20With%20Options.pdf">Betting Against Private Equity With Options</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Block%20AI%20Layoff%20Analysis.pdf">Block AI Layoff Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Bond%20Convenience%20Yield%20and%20Convenience%20Features%20in%20Fixed-Income%20Markets.pdf">Bond Convenience Yield and Convenience Features in Fixed-Income Markets</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/CFA%20Program%20Curriculum%20Knowledge%20Map%20for%20an%20Experienced%20Retail%20Trader.pdf">CFA Program Curriculum Knowledge Map for an Experienced Retail Trader</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Canadian%20Insurance%20Investment%20Analysis.pdf">Canadian Insurance Investment Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Corn%20Market%20and%20Futures.pdf">Corn Market and Futures</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Dealer%20Market%20Maker%20Explained.pdf">Dealer Market Maker Explained</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Economics%20of%20Farming%20in%20Developed%20vs%20Developing%20Countries%20and%20the%20Competitiveness%20of%20AI%2C%20Robotics%2C%20a.pdf">Economics of Farming in Developed vs Developing Countries and the Competitiveness of AI, Robotics, a…</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Hedge%20Fund%20Risk%20Compliance%20Rules%20Explained%20in%20Plain%20English.pdf">Hedge Fund Risk Compliance Rules Explained in Plain English</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Helium%20Investment%20Analysis.pdf">Helium Investment Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Helium%20Producer%20Investment%20Analysis%20and%20Geopolitical%20Impact.pdf">Helium Producer Investment Analysis and Geopolitical Impact</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Hormuz%20Strait%20Impact%20Analysis.pdf">Hormuz Strait Impact Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Iran%2C%20the%20Strait%20of%20Hormuz%2C%20and%20an%20RMB%20Toll_%20Realistic%20Feasibility%20and%20Market%20Consequences.pdf">Iran, the Strait of Hormuz, and an RMB Toll: Realistic Feasibility and Market Consequences</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/NTR%20Stock%20Price%20Analysis.pdf">NTR Stock Price Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/PE%20Blow-up%20and%20Markets.pdf">PE Blow-up and Markets</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Post-Private-Equity-Crash%20Retailization%20Risk%20Watchlist.pdf">Post-Private-Equity-Crash Retailization Risk Watchlist</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Sphere%20Entertainment%20Holdings%20Deep%20Research%20Report.pdf">Sphere Entertainment Holdings Deep Research Report</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Sports%20Betting%20Comparison.pdf">Sports Betting Comparison</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Supply%20Chain%20Risk%20Analysis.pdf">Supply Chain Risk Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+    <li><h2 class="post-title"><a href="investing/Why%20the%20MOVE%20Index%20Spiked%20Even%20When%20No%20Fed%20Cut%20Was%20Expected.pdf">Why the MOVE Index Spiked Even When No Fed Cut Was Expected</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
+  </ul>
+  <p class="empty" id="empty">No reports match your search.</p>
+
+  <footer>
+    <p>© 2026 Horace Chan · Generated with ChatGPT Pro Deep Research</p>
+    <p>Reports are available as PDF in the <a href="investing/">investing/</a> folder.</p>
+  </footer>
+
+</div>
+
+<script>
+  (function () {
+    var input = document.getElementById('filter');
+    var items = Array.prototype.slice.call(document.querySelectorAll('#posts li'));
+    var count = document.getElementById('count');
+    var empty = document.getElementById('empty');
+    function update() {
+      var q = input.value.trim().toLowerCase();
+      var shown = 0;
+      items.forEach(function (li) {
+        var match = !q || li.textContent.toLowerCase().indexOf(q) !== -1;
+        li.hidden = !match;
+        if (match) shown++;
+      });
+      count.textContent = shown + ' of ' + items.length + ' reports';
+      empty.style.display = shown ? 'none' : 'block';
+    }
+    input.addEventListener('input', update);
+    update();
+  })();
+</script>
+</body>
+</html>
