@@ -80,6 +80,7 @@ The helper script **creates and updates** this file:
   1. `[skills/chatgpt-playwright-login-and-projects/SKILL.md](skills/chatgpt-playwright-login-and-projects/SKILL.md)`
   2. `[skills/chatgpt-deep-research-pdf-download/SKILL.md](skills/chatgpt-deep-research-pdf-download/SKILL.md)`
   3. `[skills/research-readme-pdf-index/SKILL.md](skills/research-readme-pdf-index/SKILL.md)`
+- **Publishing a report to Substack** (separate from the sync workflow; uses `playwright-cli`, not the Playwright MCP): `[skills/substack-post/SKILL.md](skills/substack-post/SKILL.md)` — converts a report `.md` for Substack (tables and charts as images, display equations as LaTeX blocks) and posts it.
 
 ## End-to-end workflow (checklist)
 

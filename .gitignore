@@ -5,3 +5,6 @@ deep-research-download-log.json
 __pycache__/
 *.pyc
 .playwright-mcp/
+.playwright-cli/
+.mimosa/
+/scratchpad/

@@ -58,6 +58,7 @@ Think of hedge-fund compliance as a factory quality-control system for trading. 
 
 A simple “institutional” workflow (not a promise every fund works this way) looks like this:
 
+```mermaid
 flowchart LR
 
 A[Trade idea] --> B[Pre-trade compliance checks]
@@ -90,7 +91,8 @@ E --> E2[Trade surveillance review]
 
 F --> F1[Stress tests & scenario analysis]
 
-## F --> F2[Valuation governance]
+F --> F2[Valuation governance]
+```
 
 Below are the controls you asked for, explained in plain language, with the “why.” Risk limits (exposure, leverage, concentration)
 

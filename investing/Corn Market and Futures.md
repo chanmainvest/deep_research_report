@@ -118,9 +118,13 @@ Even when fertilizer is not a “use” of corn, it is a primary driver of corn�
 
 This section is a structured scenario framework—not a prediction. Probabilities are subjective “base-rate” weights intended to support risk management and trade planning rather than forecasting.
 
-Impact-channel map flowchart LR
+### Impact-channel map
 
-A[Iran conflict escalation] --> B[Energy shock: crude oil & refined fuels] A --> C[Risk premia & volatility]
+```mermaid
+flowchart LR
+
+A[Iran conflict escalation] --> B[Energy shock: crude oil & refined fuels]
+A --> C[Risk premia & volatility]
 
 A --> D[Shipping disruption & insurance]
 
@@ -157,6 +161,7 @@ H --> K
 I --> K
 
 J --> K
+```
 
 ## Key “transmission facts” to anchor the scenario
 
@@ -362,43 +367,13 @@ USDA” event discipline
 
 Because corn use categories are defined in USDA balance sheets, the cleanest way to quantify “market share” is to use USDA’s categories (feed & residual; ethanol/industrial; exports, etc.) for the current marketing year. The conceptual map below reflects the standard decomposition that traders use when translating USDA balance sheets into a demand story.
 
-Nonfood / non-direct-humanfood channel
-
-How it shows up in market
-
-Key demand driver
-
-Ethanol + co-products
-
-Industrial demand; energylinked
-
-Gasoline/ethanol economics, policy, energy shocks 37
-
-Animal feed
-
-Feed & residual use
-
-Livestock margins, substitution across grains
-
-Fertilizer cost (supply-side)
-
-Affects future supply via cost and yield
-
-Natural gas/ammonia energy intensity 38
-
-Industrial starch/sweeteners
-
-Food + industrial manufacturing inputs
-
-Consumer demand, manufacturing trends
-
-Emerging materials
-
-(bioplastics)
-
-Small today; innovationdriven
-
-Sustainability policy, packaging shifts
+| Nonfood / non-direct-humanfood channel | How it shows up in market | Key demand driver |
+| --- | --- | --- |
+| Ethanol + co-products | Industrial demand; energylinked | Gasoline/ethanol economics, policy, energy shocks <sup>37</sup> |
+| Animal feed | Feed & residual use | Livestock margins, substitution across grains |
+| Fertilizer cost (supply-side) | Affects future supply via cost and yield | Natural gas/ammonia energy intensity <sup>38</sup> |
+| Industrial starch/sweeteners | Food + industrial manufacturing inputs | Consumer demand, manufacturing trends |
+| Emerging materials (bioplastics) | Small today; innovationdriven | Sustainability policy, packaging shifts |
 
 ## Prioritized sources
 

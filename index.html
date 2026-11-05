@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deep Research: Investing · Horace Chan</title>
 <meta name="description" content="Investing deep research reports by Horace Chan, generated with ChatGPT Pro Deep Research.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
 <style>
   :root {
     --bg: #ffffff;
@@ -86,10 +87,16 @@
     color: var(--accent);
   }
   .search {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
     margin: 28px 0 8px;
   }
   .search input {
-    width: 100%;
+    flex: 1;
+    min-width: 0;
+    width: auto;
     padding: 10px 14px;
     font: inherit;
     font-size: 15px;
@@ -100,7 +107,27 @@
     outline: none;
   }
   .search input:focus { border-color: var(--accent); }
+  .sort-controls {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .sort-controls select,
+  .sort-controls button {
+    min-height: 40px;
+    padding: 8px 12px;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    font: inherit;
+    font-size: 14px;
+  }
+  .sort-controls button { cursor: pointer; }
+  .sort-controls select:focus,
+  .sort-controls button:focus-visible { outline: 2px solid var(--accent); }
   .count {
+    flex-basis: 100%;
     font-size: 13px;
     color: var(--muted);
     margin: 8px 0 0;
@@ -139,6 +166,113 @@
     color: var(--accent);
     text-decoration: underline;
   }
+  .reader {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px 0 0;
+  }
+  .reader[hidden] { display: none; }
+  .reader-back {
+    padding: 0;
+    color: var(--accent);
+    background: none;
+    border: 0;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .reader-title {
+    margin: 24px 0;
+    font-family: var(--serif);
+    font-size: 36px;
+    line-height: 1.15;
+  }
+  .reader-status {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .markdown-body {
+    font-family: var(--serif);
+    font-size: 18px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+  .markdown-body h1,
+  .markdown-body h2,
+  .markdown-body h3,
+  .markdown-body h4,
+  .markdown-body h5,
+  .markdown-body h6 {
+    margin: 1.8em 0 0.6em;
+    font-family: var(--sans);
+    line-height: 1.3;
+  }
+  .markdown-body h1 { font-size: 1.8em; }
+  .markdown-body h2 { font-size: 1.45em; }
+  .markdown-body h3 { font-size: 1.2em; }
+  .markdown-body p,
+  .markdown-body ul,
+  .markdown-body ol,
+  .markdown-body blockquote { margin: 0 0 1.2em; }
+  .markdown-body a { color: var(--accent); }
+  .markdown-body blockquote {
+    margin-left: 0;
+    padding-left: 1em;
+    border-left: 3px solid var(--rule);
+    color: var(--muted);
+  }
+  .markdown-body pre {
+    overflow-x: auto;
+    padding: 16px;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .markdown-body code {
+    padding: 0.1em 0.3em;
+    border-radius: 4px;
+    background: color-mix(in srgb, var(--rule) 55%, transparent);
+    font-size: 0.85em;
+  }
+  .markdown-body pre code { padding: 0; background: none; }
+  .markdown-body .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0.25em 0;
+  }
+  .markdown-body .math-block {
+    margin: 1.2em 0;
+    text-align: center;
+  }
+  .markdown-body .mermaid {
+    margin: 1.2em 0;
+    overflow-x: auto;
+    text-align: center;
+  }
+  .markdown-body .mermaid svg { max-width: 100%; }
+  .markdown-body table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-family: var(--sans);
+    font-size: 14px;
+  }
+  .markdown-body th,
+  .markdown-body td {
+    padding: 8px 10px;
+    border: 1px solid var(--rule);
+    text-align: left;
+  }
+  .markdown-body th {
+    background: color-mix(in srgb, var(--rule) 55%, transparent);
+    font-weight: 600;
+  }
+  .markdown-body sup { line-height: 0; }
+  .markdown-body sup a { text-decoration: none; }
+  .markdown-body img { max-width: 100%; height: auto; }
+  .markdown-body hr { border: 0; border-top: 1px solid var(--rule); }
   .meta {
     font-size: 13px;
     color: var(--muted);
@@ -148,6 +282,7 @@
     color: var(--accent);
     font-weight: 600;
   }
+  .meta time::before { content: "Updated "; }
   .empty {
     display: none;
     padding: 40px 0;
@@ -167,6 +302,8 @@
   @media (max-width: 480px) {
     h1 { font-size: 32px; }
     .post-title { font-size: 20px; }
+    .reader-title { font-size: 30px; }
+    .markdown-body { font-size: 17px; }
   }
 </style>
 </head>
@@ -178,56 +315,208 @@
     <h1>Deep Research: Investing</h1>
     <p class="lede">Investment research reports generated with ChatGPT Pro Deep Research, covering markets, governance, commodities, and geopolitics.</p>
     <nav class="nav">
-      <a href="index.html" aria-current="page">Reports</a>
-      <a href="investing/README.md">Index</a>
+      <a href="index.html" id="reports-link" aria-current="page">Reports</a>
+      <a href="investing/README.md" id="index-link">Index</a>
       <a href="https://github.com/chanmainvest/deep_research_report">GitHub</a>
     </nav>
   </header>
 
-  <div class="search">
-    <input id="filter" type="search" placeholder="Search reports…" aria-label="Search reports">
-    <p class="count" id="count"></p>
-  </div>
+  <main id="catalog">
+    <div class="search">
+      <input id="filter" type="search" placeholder="Search reports…" aria-label="Search reports">
+      <div class="sort-controls">
+        <select id="sort-by" aria-label="Sort reports by">
+          <option value="name">Name</option>
+          <option value="date">Date</option>
+        </select>
+        <button id="sort-order" type="button" aria-label="Toggle sort order" aria-pressed="false">Normal order</button>
+      </div>
+      <p class="count" id="count"></p>
+    </div>
 
-  <h3 class="month">Investing</h3>
-  <ul class="posts" id="posts">
-    <li><h2 class="post-title"><a href="investing/ASA%20Gold%20Proxy%20Contest%20and%20Governance%20Struggle.pdf">ASA Gold Proxy Contest and Governance Struggle</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Betting%20Against%20Private%20Equity%20With%20Options.pdf">Betting Against Private Equity With Options</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Block%20AI%20Layoff%20Analysis.pdf">Block AI Layoff Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Bond%20Convenience%20Yield%20and%20Convenience%20Features%20in%20Fixed-Income%20Markets.pdf">Bond Convenience Yield and Convenience Features in Fixed-Income Markets</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/CFA%20Program%20Curriculum%20Knowledge%20Map%20for%20an%20Experienced%20Retail%20Trader.pdf">CFA Program Curriculum Knowledge Map for an Experienced Retail Trader</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Canadian%20Insurance%20Investment%20Analysis.pdf">Canadian Insurance Investment Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Corn%20Market%20and%20Futures.pdf">Corn Market and Futures</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Dealer%20Market%20Maker%20Explained.pdf">Dealer Market Maker Explained</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Economics%20of%20Farming%20in%20Developed%20vs%20Developing%20Countries%20and%20the%20Competitiveness%20of%20AI%2C%20Robotics%2C%20a.pdf">Economics of Farming in Developed vs Developing Countries and the Competitiveness of AI, Robotics, a…</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Hedge%20Fund%20Risk%20Compliance%20Rules%20Explained%20in%20Plain%20English.pdf">Hedge Fund Risk Compliance Rules Explained in Plain English</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Helium%20Investment%20Analysis.pdf">Helium Investment Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Helium%20Producer%20Investment%20Analysis%20and%20Geopolitical%20Impact.pdf">Helium Producer Investment Analysis and Geopolitical Impact</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Hormuz%20Strait%20Impact%20Analysis.pdf">Hormuz Strait Impact Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Iran%2C%20the%20Strait%20of%20Hormuz%2C%20and%20an%20RMB%20Toll_%20Realistic%20Feasibility%20and%20Market%20Consequences.pdf">Iran, the Strait of Hormuz, and an RMB Toll: Realistic Feasibility and Market Consequences</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/NTR%20Stock%20Price%20Analysis.pdf">NTR Stock Price Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/PE%20Blow-up%20and%20Markets.pdf">PE Blow-up and Markets</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Post-Private-Equity-Crash%20Retailization%20Risk%20Watchlist.pdf">Post-Private-Equity-Crash Retailization Risk Watchlist</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Sphere%20Entertainment%20Holdings%20Deep%20Research%20Report.pdf">Sphere Entertainment Holdings Deep Research Report</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Sports%20Betting%20Comparison.pdf">Sports Betting Comparison</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Supply%20Chain%20Risk%20Analysis.pdf">Supply Chain Risk Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-    <li><h2 class="post-title"><a href="investing/Why%20the%20MOVE%20Index%20Spiked%20Even%20When%20No%20Fed%20Cut%20Was%20Expected.pdf">Why the MOVE Index Spiked Even When No Fed Cut Was Expected</a></h2><p class="meta"><span class="tag">Deep Research</span> · PDF</p></li>
-  </ul>
-  <p class="empty" id="empty">No reports match your search.</p>
+    <h3 class="month">Investing</h3>
+    <ul class="posts" id="posts">
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/ASA%20Gold%20Proxy%20Contest%20and%20Governance%20Struggle.md">ASA Gold Proxy Contest and Governance Struggle</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-19-adobe-inc-adbe-comprehensive-analysis.md">Adobe Inc. (ADBE) Comprehensive Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-03-analysis-of-north-american-solar-panel-manufacturers-and-silver-price-impact.md">Analysis of North American Solar Panel Manufacturers and Silver Price Impact</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-17-autodesk-inc-deep-research-report.md">Autodesk, Inc. Deep Research Report</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-24-automatic-data-processing-inc-adp.md">Automatic Data Processing, Inc. (ADP)</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-05-20-best-stock-data-subscription-for-a-diy-investing-ai-stack.md">Best Stock Data Subscription for a DIY Investing AI Stack</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Betting%20Against%20Private%20Equity%20With%20Options.md">Betting Against Private Equity With Options</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-06-blackberry-limited-bb-fundamental-analysis-and-speculative-quantum-upside.md">BlackBerry Limited (BB) – Fundamental Analysis and Speculative Quantum Upside</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Block%20AI%20Layoff%20Analysis.md">Block AI Layoff Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Bond%20Convenience%20Yield%20and%20Convenience%20Features%20in%20Fixed-Income%20Markets.md">Bond Convenience Yield and Convenience Features in Fixed-Income Markets</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-22-buy-now-pay-later-bnpl-industry-overview-and-shorting-strategies.md">Buy Now, Pay Later (BNPL) Industry: Overview and Shorting Strategies</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/CFA%20Program%20Curriculum%20Knowledge%20Map%20for%20an%20Experienced%20Retail%20Trader.md">CFA Program Curriculum Knowledge Map for an Experienced Retail Trader</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Canadian%20Insurance%20Investment%20Analysis.md">Canadian Insurance Investment Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-30-canadian-tax-implications-for-individual-investors.md">Canadian Tax Implications for Individual Investors</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-07-21-capital-cycle-theory.md">Capital Cycle Theory</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-07-21-chinas-bank-channel-gold-clampdown.md">China’s Bank-Channel Gold Clampdown</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-14-clearing-houses-in-global-financial-markets-us-canada-china-and-beyond.md">Clearing Houses in Global Financial Markets: US, Canada, China, and Beyond</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-03-21-cloudflare-deep-research-reportcloudflare-deep-research-report.md">Cloudflare Deep Research Report</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-05-30-commodity-trading-advisors-in-investing.md">Commodity Trading Advisors in Investing</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2025-12-08-comparison-of-major-metal-exchanges.md">Comparison of Major Metal Exchanges</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/CoreWeave%20%28CRWV%29%20Options%20and%20Credit%20-%20Deep-Research%20Relative-Value%20Report.md">CoreWeave (CRWV) Options and Credit: Deep-Research Relative-Value Report</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Corn%20Market%20and%20Futures.md">Corn Market and Futures</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Dealer%20Market%20Maker%20Explained.md">Dealer Market Maker Explained</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-13-deep-dive-the-global-waste-management-sector.md">Deep Dive: The Global Waste Management Sector</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Digital%20Realty%20and%20Equinix%20-%20Is%20Jim%20Chanos%E2%80%99s%20Data-Center%20REIT%20Accounting%20Critique%20Real.md">Digital Realty and Equinix: Is Jim Chanos’s Data-Center REIT Accounting Critique Real?</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-13-etf-options-vs-futures-options-and-leveraged-index-exposure-strategies.md">ETF Options vs. Futures Options, and Leveraged Index Exposure Strategies</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Economics%20of%20Farming%20in%20Developed%20vs%20Developing%20Countries%20and%20the%20Competitiveness%20of%20AI%2C%20Robotics%2C%20a.md">Economics of Farming in Developed vs Developing Countries and the Competitiveness of AI, Robotics, a…</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2025-12-26-energy-stocks-analysis.md">Energy Stocks analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-03-01-epsilon-theory-narratives-in-financial-markets.md">Epsilon Theory: Narratives in Financial Markets</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-31-equity-market-ownership-and-fund-structure-in-the-us-and-canada-1971present.md">Equity Market Ownership and Fund Structure in the U.S. and Canada (1971–Present)</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-02-european-dividend-focused-etfs-on-the-tsx-overview-and-analysis.md">European Dividend-Focused ETFs on the TSX – Overview and Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-03-08-evidence-backed-analysis-of-oktas-stock-decline-since-2021.md">Evidence-backed analysis of Okta’s stock decline since 2021</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Finance%20Trained%20CEOs%20in%20Tech.md">Finance Trained CEOs in Tech</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Finding%20and%20Valuing%20Mining%20Companies%20Through%20NI%2043-101%20and%20S-K%201300%20Technical%20Reports.md">Finding and Valuing Mining Companies Through NI 43-101 and S-K 1300 Technical Reports</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-03-06-fund-open-source-eda-short-snpscdns-and-the-associated-legal-risk.md">Fund Open-Source EDA, Short SNPS/CDNS and the Associated Legal Risk</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Gaming%20Equities%20-%20The%20Attention%20Economy%20Reset%20-%202026%20Sector%20Initiation.md">Gaming Equities: The Attention Economy Reset - 2026 Sector Initiation</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-05-24-global-refinery-equities-and-investment-decisions.md">Global Refinery Equities and Investment Decisions</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Hedge%20Fund%20Financing%20of%20Open-Source%20Projects%20While%20Shorting%20Public%20Competitors.md">Hedge Fund Financing of Open-Source Projects While Shorting Public Competitors</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Hedge%20Fund%20Risk%20Compliance%20Rules%20Explained%20in%20Plain%20English.md">Hedge Fund Risk Compliance Rules Explained in Plain English</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Helium%20Producer%20Investment%20Analysis%20and%20Geopolitical%20Impact.md">Helium Producer Investment Analysis and Geopolitical Impact</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-03-04-hims-hers-health-inc-comprehensive-analysis.md">Hims &amp; Hers Health Inc. – Comprehensive Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-09-historical-bubbles-and-the-current-ai-boom-a-comprehensive.md">Historical Bubbles and the Current AI Boom: A Comprehensive</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Hormuz%20Strait%20Impact%20Analysis.md">Hormuz Strait Impact Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-04-06-how-a-major-private-equity-blowup-could-affect-public-stock-markets.md">How a Major Private Equity Blow‑Up Could Affect Public Stock Markets</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2025-12-27-index-etf-rebalancing-lag-and-the-passive-momentum-machine.md">Index ETF Rebalancing Lag and the Passive “Momentum Machine”</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-07-28-interest-rates-and-the-future-of-gold-precious-metals-oil-and-royalty-and-stream.md">Interest Rates and the Future of Gold, Precious Metals, Oil, and Royalty and Streaming Companies</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-06-26-international-oil-majors-from-the-seven-sisters-to-the-state-capital-era.md">International Oil Majors: From the Seven Sisters to the State Capital Era</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-10-investing-by-global-asset-share-a-new-metric-for-real-wealth.md">Investing by Global Asset Share: A New Metric for Real Wealth</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-03-investing-in-real-asset-land-timberland-farmland-and-oil-bearing-land-companies.md">Investing in Real Asset Land: Timberland, Farmland, and Oil-Bearing Land Companies</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-25-investment-analysis-of-canadian-insurance-companies.md">Investment Analysis of Canadian Insurance Companies</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-16-investment-analysis-of-nuclear-reactor-companies.md">Investment Analysis of Nuclear Reactor Companies</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Iran%2C%20the%20Strait%20of%20Hormuz%2C%20and%20an%20RMB%20Toll_%20Realistic%20Feasibility%20and%20Market%20Consequences.md">Iran, the Strait of Hormuz, and an RMB Toll: Realistic Feasibility and Market Consequences</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2025-12-27-is-taiwan-0050-etf-a-good-investment.md">Is Taiwan 0050 ETF a good investment?</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-09-21-keynesian-vs-hamiltonian-economics-a-retail-investor-research-thesis.md">Keynesian vs. Hamiltonian Economics: A Retail-Investor Research Thesis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-07-09-market-impact-and-the-square-root-law-why-big-orders-move-prices-nonlinearly.md">Market Impact and the Square-Root Law: Why Big Orders Move Prices Nonlinearly</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Michael%20Milken%2C%20Junk%20Bonds%2C%20and%20Private%20Credit%20-%20A%20Cohort-and-Network%20Framework%20for%20Investors.md">Michael Milken, Junk Bonds, and Private Credit: A Cohort-and-Network Framework for Investors</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Monetary%20Metals%E2%80%99%20Gold-Yielding%20Product%20-%20Legal%20Structure%2C%20Custody%2C%20Yield%20Mechanics%2C%20and%20Risk%20Assessment.md">Monetary Metals’ Gold-Yielding Product: Legal Structure, Custody, Yield Mechanics, and Risk Assessment</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/NTR%20Stock%20Price%20Analysis.md">NTR Stock Price Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-27-nasdaqs-proposed-fast-entry-nasdaq-100-rule-and-market-impact.md">Nasdaq’s Proposed “Fast Entry” Nasdaq-100 Rule and Market Impact</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-05-09-net-asset-value-deepdive-for-newmont-and-barrick.md">Net Asset Value Deep‑Dive for Newmont and Barrick</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Nuclear%20and%20Uranium%20ETFs%20-%20Which%20One%20to%20Buy.md">Nuclear and Uranium ETFs: Which One to Buy?</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-04-optical-communication-technologies-for-ai-data-centers.md">Optical Communication Technologies for AI Data Centers</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2025-12-31-overview-of-the-us-market-structure-act.md">Overview of the U.S. Market Structure Act</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/PE%20Blow-up%20and%20Markets.md">PE Blow-up and Markets</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-10-05-permissionless-chains-permissioned-dexs-amm-liquidity-provision-and-the-lpoption.md">Permissionless Chains, Permissioned DEXs, AMM Liquidity Provision, and the LP–Options Equivalence</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Post-Private-Equity-Crash%20Retailization%20Risk%20Watchlist.md">Post-Private-Equity-Crash Retailization Risk Watchlist</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Private%20Equity%20Rollups%20in%20Lower-Tier%20Software.md">Private Equity Rollups in Lower-Tier Software</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-23-private-equity-short-sellers-field-guide.md">Private Equity Short-Seller’s Field Guide</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-08-04-private-equity-software-roll-ups-ai-disruption-and-the-credit-trade.md">Private-equity software roll-ups, AI disruption, and the credit trade</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-25-publicly-traded-market-plumbing-companies-exchanges-data-payments-and-custody.md">Publicly Traded “Market Plumbing” Companies – Exchanges, Data, Payments, and Custody</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-09-09-rmb-without-triffin-a-deep-research-report-on-reserve-currency-power-creditor-st.md">RMB Without Triffin? A Deep Research Report on Reserve-Currency Power, Creditor Status, and China’s Monetary Architecture</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Railway%20Checkerboard%20Royalty%20Land%20Owners%20in%20North%20America.md">Railway Checkerboard Royalty Land Owners in North America</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-06-22-reinstating-a-gold-standard-after-fiat-collapse.md">Reinstating a Gold Standard After Fiat Collapse</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-07-06-retail-ways-to-replicate-selling-a-30-year-treasury.md">Retail Ways to Replicate “Selling a 30-Year Treasury”</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Roper%20Technologies%20-%20Resilience%20Through%20an%20AI%20SaaS%20Collapse.md">Roper Technologies: Resilience Through an AI SaaS Collapse</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-05-13-sec-pattern-day-trading-rule-change.md">SEC Pattern Day Trading Rule Change</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-06-08-ssr-mining-investment-review.md">SSR Mining Investment Review</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-06-06-ssr-mining-and-investment-due-diligence.md">SSR Mining and Investment Due Diligence</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/SaaS%20Token%20Resale%20Versus%20Open%20APIs%20and%20BYOM%20in%20the%20Agent%20Era.md">SaaS Token Resale Versus Open APIs and BYOM in the Agent Era</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2025-12-30-sabre-corporation-financial-and-strategic-analysis.md">Sabre Corporation: Financial and Strategic Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-12-scorecard-public-pe-firms-pe-etfs-short-candidates-12-year-horizon.md">Scorecard: Public PE Firms &amp; PE ETFs – Short Candidates (1–2 Year Horizon)</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-18-shopifys-business-performance-and-ai-strategy-since-ipo.md">Shopify’s Business Performance and AI Strategy Since IPO</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-07-30-silver-shortage.md">Silver Shortage</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Sphere%20Entertainment%20Holdings%20Deep%20Research%20Report.md">Sphere Entertainment Holdings Deep Research Report</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Sports%20Betting%20Comparison.md">Sports Betting Comparison</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-13-stock-index-futures-vs-etfs-and-etf-options-history-role-and-comparative-analysi.md">Stock Index Futures vs ETFs and ETF Options: History, Role, and Comparative Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/Stock-Market%20Circuit%20Breakers%20-%20History%2C%20Design%20Evolution%2C%20Mechanics%2C%20and%20Trading%20Implications.md">Stock-Market Circuit Breakers: History, Design Evolution, Mechanics, and Trading Implications</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Supply%20Chain%20Risk%20Analysis.md">Supply Chain Risk Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-09-07-the-economic-fence-around-autonomous-agi-minimum-cut-sets-control-planes-and-inv.md">The Economic Fence Around Autonomous AGI: Minimum Cut-Sets, Control Planes, and Investable Gatekeepers</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-02-15-thomson-reuters-products-services-business-analysis.md">Thomson Reuters: Products, Services &amp; Business Analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2025-12-27-timber-paper-and-forestry-stocks-analysis.md">Timber, Paper, and Forestry Stocks analysis</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-01-29-us-tax-implications-for-individual-investors.md">U.S. Tax Implications for Individual Investors</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-04-03-us-corn-market-and-cme-corn-futures-trading.md">US Corn Market and CME Corn Futures Trading</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-11-02"><h2 class="post-title"><a href="investing/2026-03-24-uranium-stocks-deep-research-report.md">Uranium Stocks Deep Research Report</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-11-02">Nov 2, 2026</time></p></li>
+    <li data-date="2026-10-31"><h2 class="post-title"><a href="investing/Why%20the%20MOVE%20Index%20Spiked%20Even%20When%20No%20Fed%20Cut%20Was%20Expected.md">Why the MOVE Index Spiked Even When No Fed Cut Was Expected</a></h2><p class="meta"><span class="tag">Deep Research</span> · <time datetime="2026-10-31">Oct 31, 2026</time></p></li>
+    </ul>
+    <p class="empty" id="empty">No reports match your search.</p>
+  </main>
+
+  <main class="reader" id="reader" hidden>
+    <button class="reader-back" id="reader-back" type="button">← All reports</button>
+    <h2 class="reader-title" id="reader-title"></h2>
+    <p class="reader-status" id="reader-status" role="status" aria-live="polite"></p>
+    <article class="markdown-body" id="markdown-body"></article>
+  </main>
 
   <footer>
     <p>© 2026 Horace Chan · Generated with ChatGPT Pro Deep Research</p>
-    <p>Reports are available as PDF in the <a href="investing/">investing/</a> folder.</p>
+    <p>Reports are available as Markdown in the <a href="investing/">investing/</a> folder.</p>
   </footer>
 
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/contrib/auto-render.min.js"></script>
 <script>
   (function () {
     var input = document.getElementById('filter');
     var items = Array.prototype.slice.call(document.querySelectorAll('#posts li'));
+    var posts = document.getElementById('posts');
+    var sortBy = document.getElementById('sort-by');
+    var sortOrder = document.getElementById('sort-order');
     var count = document.getElementById('count');
     var empty = document.getElementById('empty');
+    var catalog = document.getElementById('catalog');
+    var reader = document.getElementById('reader');
+    var readerTitle = document.getElementById('reader-title');
+    var readerStatus = document.getElementById('reader-status');
+    var markdownBody = document.getElementById('markdown-body');
+    var indexLink = document.getElementById('index-link');
+    var reportsLink = document.getElementById('reports-link');
+    var reportPaths = new Set(
+      Array.prototype.map.call(document.querySelectorAll('#posts a'), function (link) {
+        return link.getAttribute('href');
+      }).concat(indexLink.getAttribute('href'))
+    );
+    var renderRequest = 0;
+    var reverseSort = false;
+
+    function normalizeInlineMath(root) {
+      var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      var textNodes = [];
+      while (walker.nextNode()) {
+        var parent = walker.currentNode.parentElement;
+        if (parent && !parent.closest('code, pre, .katex')) textNodes.push(walker.currentNode);
+      }
+
+      textNodes.forEach(function (node) {
+        node.nodeValue = node.nodeValue.replace(
+          /(^|[^\\])\$(?!\$)([^$\r\n]+)\$(?!\$)/g,
+          function (match, prefix, expression) {
+            var isMath = /\\[a-zA-Z]+|[\^_={}<>≈≠≤≥∝]|^[a-zA-Z]$|^[\u0370-\u03ff]$|^(?:\d|\s)*(?:[+\-*/=])(?:\d|\s)*$|^[a-zA-Z0-9]\s*[+\-*/]\s*(?:[a-zA-Z0-9]|\()/.test(expression);
+            return isMath ? prefix + '\\(' + expression + '\\)' : match;
+          }
+        );
+      });
+    }
+
+    function sortPosts() {
+      var sorted = items.slice().sort(function (a, b) {
+        var comparison;
+        if (sortBy.value === 'date') {
+          comparison = a.dataset.date.localeCompare(b.dataset.date);
+          if (!comparison) {
+            comparison = a.querySelector('.post-title').textContent.localeCompare(
+              b.querySelector('.post-title').textContent
+            );
+          }
+        } else {
+          comparison = a.querySelector('.post-title').textContent.localeCompare(
+            b.querySelector('.post-title').textContent
+          );
+        }
+        return reverseSort ? -comparison : comparison;
+      });
+      sorted.forEach(function (item) { posts.appendChild(item); });
+    }
+
     function update() {
       var q = input.value.trim().toLowerCase();
       var shown = 0;
@@ -239,8 +528,171 @@
       count.textContent = shown + ' of ' + items.length + ' reports';
       empty.style.display = shown ? 'none' : 'block';
     }
+
+    function showCatalog() {
+      catalog.hidden = false;
+      reader.hidden = true;
+      reportsLink.setAttribute('aria-current', 'page');
+      indexLink.removeAttribute('aria-current');
+      document.title = 'Deep Research: Investing · Horace Chan';
+    }
+
+    function showReader(path) {
+      catalog.hidden = true;
+      reader.hidden = false;
+      reportsLink.removeAttribute('aria-current');
+      indexLink.toggleAttribute('aria-current', path === indexLink.getAttribute('href'));
+      markdownBody.replaceChildren();
+      readerStatus.textContent = 'Loading report…';
+      var link = Array.prototype.find.call(document.querySelectorAll('#posts a'), function (item) {
+        return item.getAttribute('href') === path;
+      });
+      readerTitle.textContent = path === indexLink.getAttribute('href')
+        ? 'Investing Research Reports'
+        : (link ? link.textContent : 'Research report');
+      document.title = readerTitle.textContent + ' · Deep Research';
+
+      var request = ++renderRequest;
+      fetch(path).then(function (response) {
+        if (!response.ok) throw new Error('Request failed with status ' + response.status);
+        return response.text();
+      }).then(async function (markdown) {
+        if (request !== renderRequest) return;
+        markdown = markdown.replace(/^---[ \t]*\r?\n[\s\S]*?\r?\n---[ \t]*(?:\r?\n|$)/, '');
+        if (!window.marked || !window.DOMPurify || !window.mermaid ||
+            !window.katex || !window.renderMathInElement) {
+          throw new Error('A Markdown, diagram, or equation rendering library could not be loaded.');
+        }
+        var mathBlocks = [];
+        markdown = markdown.replace(/^[ \t]*\\\[[ \t]*\r?\n([\s\S]*?)\r?\n[ \t]*\\\][ \t]*$/gm, function (match, equation) {
+          var token = 'DISPLAY_MATH_BLOCK_' + mathBlocks.length + '_END';
+          mathBlocks.push({ token: token, equation: equation });
+          return token;
+        });
+        var rendered = window.marked.parse(markdown);
+        markdownBody.innerHTML = window.DOMPurify.sanitize(rendered);
+        mathBlocks.forEach(function (block) {
+          Array.prototype.forEach.call(markdownBody.querySelectorAll('p'), function (paragraph) {
+            if (paragraph.textContent.trim() !== block.token) return;
+            var display = document.createElement('div');
+            display.className = 'math-block';
+            display.textContent = '\\[\n' + block.equation + '\n\\]';
+            paragraph.replaceWith(display);
+          });
+        });
+        var documentHeading = markdownBody.querySelector('h1');
+        if (documentHeading) {
+          readerTitle.textContent = documentHeading.textContent.trim();
+          document.title = readerTitle.textContent + ' · Deep Research';
+          documentHeading.remove();
+        }
+        markdownBody.querySelectorAll('a[href], img[src]').forEach(function (element) {
+          var attribute = element.hasAttribute('href') ? 'href' : 'src';
+          var value = element.getAttribute(attribute);
+          if (!value || value.charAt(0) === '#') return;
+          try {
+            element.setAttribute(attribute, new URL(value, new URL(path, window.location.href)).href);
+          } catch (error) {
+            element.removeAttribute(attribute);
+          }
+        });
+        normalizeInlineMath(markdownBody);
+        window.renderMathInElement(markdownBody, {
+          delimiters: [
+            { left: '$$', right: '$$', display: true },
+            { left: '\\[', right: '\\]', display: true },
+            { left: '\\(', right: '\\)', display: false }
+          ],
+          throwOnError: false,
+          strict: 'ignore'
+        });
+        var diagramBlocks = Array.prototype.slice.call(
+          markdownBody.querySelectorAll('pre > code.language-mermaid')
+        );
+        var diagrams = diagramBlocks.map(function (code, index) {
+          var diagram = document.createElement('div');
+          diagram.className = 'mermaid';
+          diagram.textContent = code.textContent;
+          diagram.id = 'report-diagram-' + request + '-' + index;
+          code.parentElement.replaceWith(diagram);
+          return diagram;
+        });
+        window.mermaid.initialize({
+          startOnLoad: false,
+          securityLevel: 'strict',
+          theme: 'base',
+          themeVariables: {
+            background: 'transparent',
+            primaryColor: getComputedStyle(document.documentElement).getPropertyValue('--rule').trim(),
+            primaryTextColor: getComputedStyle(document.documentElement).getPropertyValue('--text').trim(),
+            lineColor: getComputedStyle(document.documentElement).getPropertyValue('--muted').trim()
+          }
+        });
+        var diagramErrors = 0;
+        for (var index = 0; index < diagrams.length; index++) {
+          try {
+            await window.mermaid.run({ nodes: [diagrams[index]] });
+          } catch (error) {
+            var code = document.createElement('code');
+            code.className = 'language-mermaid';
+            code.textContent = diagrams[index].textContent;
+            var pre = document.createElement('pre');
+            pre.appendChild(code);
+            diagrams[index].replaceWith(pre);
+            diagramErrors++;
+          }
+        }
+        if (request !== renderRequest) return;
+        readerStatus.textContent = diagramErrors
+          ? 'Unable to render ' + diagramErrors + ' Mermaid diagram' + (diagramErrors === 1 ? '' : 's') + '.'
+          : '';
+      }).catch(function (error) {
+        if (request !== renderRequest) return;
+        readerStatus.textContent = 'Unable to load this Markdown file: ' + error.message;
+      });
+    }
+
+    function navigateTo(path, addHistory) {
+      if (!reportPaths.has(path)) return;
+      if (addHistory) {
+        var url = new URL(window.location.href);
+        url.searchParams.set('report', path);
+        window.history.pushState({}, '', url);
+      }
+      showReader(path);
+    }
+
     input.addEventListener('input', update);
+    sortBy.addEventListener('change', sortPosts);
+    sortOrder.addEventListener('click', function () {
+      reverseSort = !reverseSort;
+      sortOrder.textContent = reverseSort ? 'Reverse order' : 'Normal order';
+      sortOrder.setAttribute('aria-pressed', String(reverseSort));
+      sortPosts();
+    });
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('#posts a, #index-link');
+      if (link) {
+        event.preventDefault();
+        navigateTo(link.getAttribute('href'), true);
+        return;
+      }
+      if (event.target.closest('#reports-link, #reader-back')) {
+        event.preventDefault();
+        window.history.pushState({}, '', window.location.pathname);
+        showCatalog();
+      }
+    });
+    window.addEventListener('popstate', function () {
+      var path = new URLSearchParams(window.location.search).get('report');
+      if (path && reportPaths.has(path)) showReader(path);
+      else showCatalog();
+    });
+
+    sortPosts();
     update();
+    var initialPath = new URLSearchParams(window.location.search).get('report');
+    if (initialPath && reportPaths.has(initialPath)) showReader(initialPath);
   })();
 </script>
 </body>

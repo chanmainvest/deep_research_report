@@ -1,8 +1,6 @@
 # NTR Stock Price Analysis
 
-Nutrien (NTR) Stock Price Deep Research 2021–
-
-Present
+Nutrien (NTR) Stock Price Deep Research 2021–Present
 
 ## Executive summary
 
@@ -38,237 +36,46 @@ Timeline of key events vs price moves
 
 The table below aligns major events (earnings, management changes, portfolio actions, and major sector newsflow) with observed close-to-close moves and volume vs. period-average (computed from daily price/volume). Price/volume source is Stooq daily data.<sup>4</sup>
 
-Event date
-
-Event
-
-Close
-
-(ref)
-
-Close
-
-(reaction)
-
-Move
-
-Vol vs avg
-
-Reaction date
-
-2022-01-04
-
-CEO transition newsflow
-
-(management change period)
-
-74.<sup>91</sup>
-
-70.<sup>63</sup>
-
--5.7%
-
-2.84×
-
-2022-01-04
-
-2022-02-16
-
-FY2021 results + strong 2022 outlook; board actions
-
-(dividend/buyback)
-
-73.<sup>23</sup>
-
-73.<sup>86</sup>
-
-+0.9%
-
-1.26×
-
-2022-02-16
-
-2022-02-24
-
-Russia invades Ukraine; fertilizer supply shock narrative
-
-73.<sup>92</sup>
-
-76.<sup>25</sup>
-
-+3.2%
-
-2.40×
-
-2022-02-24
-
-2022-11-02
-
-Q3 2022 results → large selloff next day
-
-82.<sup>98</sup>
-
-71.<sup>31</sup>
-
--14.1%
-
-3.80×
-
-2022-11-03
-
-Event date
-
-Event
-
-Close
-
-(ref)
-
-Close
-
-(reaction)
-
-Move
-
-Vol vs avg
-
-Reaction date
-
-2023-08-02
-
-Q2 2023 results; guidance revision; cost actions / rampup pause
-
-67.<sup>38</sup>
-
-64.<sup>55</sup>
-
--4.2%
-
-1.59×
-
-2023-08-03
-
-2024-08-07
-
-Q2 2024 results; Retail guidance lowered; CFO transition
-
-47.<sup>08</sup>
-
-46.<sup>03</sup>
-
--2.2%
-
-1.90×
-
-2024-08-08
-
-2025-09-08
-
-Profertil stake sale agreement announced
-
-(~$600m pre-tax basis)
-
-56.<sup>43</sup>
-
-57.<sup>32</sup>
-
-+1.6%
-
-1.28×
-
-2025-09-08
-
-2025-10-21
-
-Trinidad nitrogen shutdown announced (port + gas issues)
-
-57.<sup>57</sup>
-
-56.<sup>01</sup>
-
--2.7%
-
-1.27×
-
-2025-10-21
-
-2026-01-14
-
-Analyst upgrades/newsflow
-
-(e.g., Morgan Stanley upgrade)
-
-61.<sup>33</sup>
-
-66.<sup>20</sup>
-
-+7.9%
-
-2.87×
-
-2026-01-14
-
-2026-02-18
-
-FY2025 results + 2026 guidance; dividend/buyback actions (reaction next day)
-
-70.<sup>28</sup>
-
-71.<sup>78</sup>
-
-+2.1%
-
-1.65×
-
-2026-02-19
-
-2026-03-02
-
-Middle East supply shock newsflow (fertilizer stocks rally)
-
-75.<sup>07</sup>
-
-75.<sup>74</sup>
-
-+0.9%
-
-2.61×
-
-2026-03-02
+| Event date | Event | Close (ref) | Close (reaction) | Move | Vol vs avg | Reaction date |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 2022-01-04 | CEO transition newsflow (management change period) | 74.91 | 70.63 | -5.7% | 2.84× | 2022-01-04 |
+| 2022-02-16 | FY2021 results + strong 2022 outlook; board actions (dividend/buyback) | 73.23 | 73.86 | +0.9% | 1.26× | 2022-02-16 |
+| 2022-02-24 | Russia invades Ukraine; fertilizer supply shock narrative | 73.92 | 76.25 | +3.2% | 2.40× | 2022-02-24 |
+| 2022-11-02 | Q3 2022 results → large selloff next day | 82.98 | 71.31 | -14.1% | 3.80× | 2022-11-03 |
+| 2023-08-02 | Q2 2023 results; guidance revision; cost actions / rampup pause | 67.38 | 64.55 | -4.2% | 1.59× | 2023-08-03 |
+| 2024-08-07 | Q2 2024 results; Retail guidance lowered; CFO transition | 47.08 | 46.03 | -2.2% | 1.90× | 2024-08-08 |
+| 2025-09-08 | Profertil stake sale agreement announced (~$600m pre-tax basis) | 56.43 | 57.32 | +1.6% | 1.28× | 2025-09-08 |
+| 2025-10-21 | Trinidad nitrogen shutdown announced (port + gas issues) | 57.57 | 56.01 | -2.7% | 1.27× | 2025-10-21 |
+| 2026-01-14 | Analyst upgrades/newsflow (e.g., Morgan Stanley upgrade) | 61.33 | 66.20 | +7.9% | 2.87× | 2026-01-14 |
+| 2026-02-18 | FY2025 results + 2026 guidance; dividend/buyback actions (reaction next day) | 70.28 | 71.78 | +2.1% | 1.65× | 2026-02-19 |
+| 2026-03-02 | Middle East supply shock newsflow (fertilizer stocks rally) | 75.07 | 75.74 | +0.9% | 2.61× | 2026-03-02 |
 
 “Evidence notes” for major items: - FY2021 results and 2022 guidance emphasized record 2021 performance and aggressive capital returns; Nutrien explicitly referenced uncertainty around Belarus sanctions in potash pricing drivers during 2021.<sup>8</sup>
 
 - Q3 2022 results highlighted a temporary reduction in global potash purchasing and a “wait for clarity” dynamic, which matches the abrupt Nov 3, 2022 stock drawdown. 9 - Q2 2023 guidance revisions and strategic actions (including pausing elements of potash ramp-up and ammonia project work) were explicitly tied to weaker pricing/market conditions. 10 - Q2 2024 release cited Retail guidance reductions driven by Brazil instability and delayed North American planting; this coincided with multi-year lows and negative sentiment. 11 - Profertil sale and Trinidad nitrogen actions were disclosed directly by the company as portfolio/capitalefficiency measures and operational responses to constraints. 12 - 2026 newsflow includes multiple analyst price target raises/upgrades and an early March 2026 fertilizersector rally on Middle East supply-disruption headlines.<sup>13</sup>
 
-Mermaid timeline timeline title Nutrien (NTR) catalysts and cycle context (2021–Mar 2026)
+## Nutrien (NTR) catalysts and cycle context (2021–Mar 2026)
 
-2021-02-16 : FY2021 results: record EBITDA, buyback + dividend; strong ag fundamentals highlighted
-
-2022-01-04 : CEO transition period (Ken Seitz interim CEO noted in disclosures)
-
-2022-02-24 : Russia invades Ukraine → fertilizer supply shock narrative intensifies
-
-2022-04-18 : NTR price peak (cycle high in this window)
-
-2022-08-08 : Ken Seitz appointed President & CEO
-
-2022-11-03 : Post Q3-2022 results: sharp one-day selloff (demand pause narrative)
-
-2023-08-03 : Q2-2023: guidance revision + cost actions; pause potash ramp-up / ammonia work
-
-2024-02-21 : FY2023: lower realized prices vs 2022; guidance points to demand recovery + balanced market
-
-2024-08-07 : Q2-2024: Retail guidance lowered (Brazil instability); CFO transition
-
-2024-12-19 : NTR cycle low (late-2024 trough)
-
-2025-09-08 : Profertil stake sale agreement announced
-
-2025-10-21 : Trinidad nitrogen controlled shutdown announced (port + gas) 2025-12-10 : Profertil sale completed; proceeds ~US$600m
-
-2026-01-14 : Analyst upgrades/newsflow catalyze sharp price jump 2026-02-18 : FY2025 results + 2026 guidance; dividend raised; new buyback intent
-
-2026-03-02 : Middle East supply shock headlines lift fertilizer producers (including NTR)
+```mermaid
+timeline
+    title Nutrien (NTR) catalysts and cycle context (2021–Mar 2026)
+    2021-02-16 : FY2021 results: record EBITDA, buyback + dividend; strong ag fundamentals highlighted
+    2022-01-04 : CEO transition period (Ken Seitz interim CEO noted in disclosures)
+    2022-02-24 : Russia invades Ukraine → fertilizer supply shock narrative intensifies
+    2022-04-18 : NTR price peak (cycle high in this window)
+    2022-08-08 : Ken Seitz appointed President & CEO
+    2022-11-03 : Post Q3-2022 results: sharp one-day selloff (demand pause narrative)
+    2023-08-03 : Q2-2023: guidance revision + cost actions; pause potash ramp-up / ammonia work
+    2024-02-21 : FY2023: lower realized prices vs 2022; guidance points to demand recovery + balanced market
+    2024-08-07 : Q2-2024: Retail guidance lowered (Brazil instability); CFO transition
+    2024-12-19 : NTR cycle low (late-2024 trough)
+    2025-09-08 : Profertil stake sale agreement announced
+    2025-10-21 : Trinidad nitrogen controlled shutdown announced (port + gas)
+    2025-12-10 : Profertil sale completed; proceeds ~US$600m
+    2026-01-14 : Analyst upgrades/newsflow catalyze sharp price jump
+    2026-02-18 : FY2025 results + 2026 guidance; dividend raised; new buyback intent
+    2026-03-02 : Middle East supply shock headlines lift fertilizer producers (including NTR)
+```
 
 Drivers of the 2022 surge and the later drop, connected to recent movements
 

@@ -1,8 +1,6 @@
 # Why the MOVE Index Spiked Even When No Fed Cut Was Expected
 
-Why the MOVE Index Spiked Even When No Fed
-
-Cut Was Expected
+Why the MOVE Index Spiked Even When No Fed Cut Was Expected
 
 ## Executive summary
 
@@ -60,7 +58,7 @@ MOVE
 
 (%)
 
-3.<sup>76</sup>
+3.76
 
 2y
 
@@ -74,7 +72,7 @@ MOVE
 
 (%)
 
-3.<sup>88</sup>
+3.88
 
 5y
 
@@ -88,7 +86,7 @@ MOVE
 
 (%)
 
-4.<sup>27</sup>
+4.27
 
 10y
 
@@ -100,11 +98,11 @@ MOVE
 
 VIX
 
-27.<sup>29</sup>
+27.29
 
 VIX Δ
 
-+3.<sup>06</sup>
++3.06
 
 Liquidity/ flow proxy note
 
@@ -114,45 +112,45 @@ Macro/ geopolitical inflation uncertainty; rate-path repricing referenced in mar
 
 2026-03-20
 
-81.<sup>25</sup>
+81.25
 
-108.<sup>84</sup>
+108.84
 
-+2.<sup>02</sup>
++2.02
 
-+23.<sup>96</sup>
++23.96
 
-3.<sup>76</sup>
+3.76
 
-3.<sup>88</sup>
+3.88
 
 +8
 
 +9
 
-3.<sup>87</sup>
+3.87
 
-4.<sup>01</sup>
+4.01
 
 +8
 
 +13
 
-4.<sup>26</sup>
+4.26
 
-4.<sup>39</sup>
+4.39
 
 +6
 
 +14
 
-25.<sup>09</sup>
+25.09
 
-26.<sup>78</sup>
+26.78
 
-+2.<sup>72</sup>
++2.72
 
-+2.<sup>72</sup>
++2.72
 
 FOMC held target range at 3.5%–
 
@@ -164,25 +162,25 @@ Large crosscurve selloff
 
 2026-03-24
 
-103.<sup>01</sup>
+103.01
 
-+4.<sup>86</sup>
++4.86
 
-3.<sup>90</sup>
+3.90
 
 +7
 
-4.<sup>03</sup>
+4.03
 
 +8
 
-4.<sup>39</sup>
+4.39
 
 +5
 
-26.<sup>95</sup>
+26.95
 
-+0.<sup>80</sup>
++0.80
 
 2y auction weak; dealers absorbed
 
@@ -196,19 +194,19 @@ Date
 
 MOVE
 
-115.<sup>02</sup>
+115.02
 
 MOVE
 
 Δ
 
-+17.<sup>43</sup>
++17.43
 
 2y yield
 
 (%)
 
-3.<sup>96</sup>
+3.96
 
 2y
 
@@ -222,7 +220,7 @@ MOVE
 
 (%)
 
-4.<sup>08</sup>
+4.08
 
 5y
 
@@ -236,7 +234,7 @@ MOVE
 
 (%)
 
-4.<sup>42</sup>
+4.42
 
 10y
 
@@ -248,11 +246,11 @@ MOVE
 
 VIX
 
-27.<sup>44</sup>
+27.44
 
 VIX Δ
 
-+2.<sup>11</sup>
++2.11
 
 Liquidity/ flow proxy note
 
@@ -280,31 +278,21 @@ Scenario with prolonged geopolitical inflation uncertainty: energy prices remain
 
 A simple causal map of the March 2026-style MOVE surge is:
 
-flowchart TD
-
-A[Geopolitical shock] --> B[Oil price volatility]
-
-B --> C[Inflation uncertainty]
-
-C --> D[Wider distribution of future Fed paths]
-
-D --> E[Higher implied rate vol (MOVE)]
-
-E --> F[Higher term premium / risk compensation]
-
-F --> G[Higher Treasury yields]
-
-G --> H[Cross-asset risk-off]
-
-H --> I[Higher equity implied vol (VIX)]
-
-G --> J[Auction demand weakens]
-
-J --> K[Dealers warehouse more duration]
-
-K --> L[Hedging flows amplify moves]
-
-L --> E
+```mermaid
+graph TD
+    A["Geopolitical shock"] --> B["Oil price volatility"]
+    B --> C["Inflation uncertainty"]
+    C --> D["Wider distribution of future Fed paths"]
+    D --> E["Higher implied rate vol (MOVE)"]
+    E --> F["Higher term premium / risk compensation"]
+    F --> G["Higher Treasury yields"]
+    G --> H["Cross-asset risk-off"]
+    H --> I["Higher equity implied vol (VIX)"]
+    G --> J["Auction demand weakens"]
+    J --> K["Dealers warehouse more duration"]
+    K --> L["Hedging flows amplify moves"]
+    L --> E
+```
 
 ## Data notes and limitations
 

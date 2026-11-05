@@ -1,8 +1,6 @@
 # PE Blow-up and Markets
 
-How a Major Private Equity Blow-Up Could Affect
-
-Public Stock Markets
+How a Major Private Equity Blow-Up Could Affect Public Stock Markets
 
 ## Executive summary
 
@@ -32,21 +30,21 @@ Why public equities can care even if PE holdings are “locked up”: • Public
 
 Transmission channels from PE stress to public equities
 
-## Contagion pathway map flowchart TD
+## Contagion pathway map
 
-A["Trigger: PE shock<br/>(default wave, exit freeze, valuation reset, GP failure)"] --> B["PE portfolio companies<br/>cash flow stress & refinancing risk"]
-
-A --> C["Fund-level stress<br/>NAV markdowns, distributions↓, capital calls↑<br/>subscription/NAV finance tightens"]
-
-B --> D["Public credit repricing<br/>leveraged loans & HY spreads widen<br/ >CLO issuance/liquidity weakens"]
-
-D --> E["Banks & NBFIs under strain<br/>losses, risk limits hit, margin/ collateral calls"]
-
-E --> F["Credit tightening<br/>underwriting standards↑, refinancing harder"] F --> G["Macro feedback<br/>investment↓, layoffs↑, confidence↓"] G --> H["Public equities sell off<br/>earnings expectations↓, risk premia↑"] C --> I["Allocator behavior<br/>denominator effect, liquidity stress<br/ >sell liquid public assets to rebalance/raise cash"]
-
-I --> H
-
-E --> H
+```mermaid
+flowchart TD
+    A["Trigger: PE shock<br/>(default wave, exit freeze, valuation reset, GP failure)"] --> B["PE portfolio companies<br/>cash flow stress & refinancing risk"]
+    A --> C["Fund-level stress<br/>NAV markdowns, distributions↓, capital calls↑<br/>subscription/NAV finance tightens"]
+    B --> D["Public credit repricing<br/>leveraged loans & HY spreads widen<br/>CLO issuance/liquidity weakens"]
+    D --> E["Banks & NBFIs under strain<br/>losses, risk limits hit, margin/ collateral calls"]
+    E --> F["Credit tightening<br/>underwriting standards↑, refinancing harder"]
+    F --> G["Macro feedback<br/>investment↓, layoffs↑, confidence↓"]
+    G --> H["Public equities sell off<br/>earnings expectations↓, risk premia↑"]
+    C --> I["Allocator behavior<br/>denominator effect, liquidity stress<br/>sell liquid public assets to rebalance/raise cash"]
+    I --> H
+    E --> H
+```
 
 ## Channel-by-channel assessment
 

@@ -486,7 +486,9 @@ Cross-level prerequisite map and study timeline
 
 The CFA curriculum is explicitly “modular,” with learning outcome statements at module start and topic/ module scaffolding.<sup>28</sup> The practical dependency structure for a trader can be summarized as:
 
-flowchart TD subgraph L1[Level I: Foundations]
+```mermaid
+flowchart TD
+    subgraph L1[Level I: Foundations]
 
 L1Q[Quant: returns, TVM, stats, regression basics]
 
@@ -494,25 +496,35 @@ L1E[Econ: cycles, policy, FX mechanics]
 
 L1FSA[FSA: statements, quality, modeling basics]
 
-## L1EQ[Equity: market structure, indices, basic valuation]
+L1EQ[Equity: market structure, indices, basic valuation]
 
-L1FI[Fixed Income: yields, curves, duration/convexity, credit basics] L1D[Derivatives: no-arb, forwards/futures/swaps/options basics] L1ALT[Alts: PE/RE/commodities/HF/digital basics]
+L1FI[Fixed Income: yields, curves, duration/convexity, credit basics]
+L1D[Derivatives: no-arb, forwards/futures/swaps/options basics]
+L1ALT[Alts: PE/RE/commodities/HF/digital basics]
 
 L1PM[PM: portfolio risk/return, bias, risk mgmt basics]
 
-end subgraph L2[Level II: Applied valuation + modeling]
+    end
+    subgraph L2[Level II: Applied valuation + modeling]
 
-L2Q[Quant: multiple regression, time series, ML, big data projects] L2FSA[FSA: consolidation, stock comp/pensions, FX translation, banks, report quality]
+L2Q[Quant: multiple regression, time series, ML, big data projects]
+L2FSA[FSA: consolidation, stock comp/pensions, FX translation, banks, report quality]
 
-## L2CI[Corp: payouts, ESG, WACC advanced, restructuring]
+L2CI[Corp: payouts, ESG, WACC advanced, restructuring]
 
-L2EQV[Equity Valuation: DDM/FCF/multiples/residual income/private co] L2FI[FI: rate dynamics, arb-free valuation, embedded options, CDS] L2D[Derivatives: forward commitments + contingent claims valuation] L2PM[PM: active mgmt, ETFs, factor models, VaR, backtesting]
+L2EQV[Equity Valuation: DDM/FCF/multiples/residual income/private co]
+L2FI[FI: rate dynamics, arb-free valuation, embedded options, CDS]
+L2D[Derivatives: forward commitments + contingent claims valuation]
+L2PM[PM: active mgmt, ETFs, factor models, VaR, backtesting]
 
 L2E[Econ: FX parity/equilibrium, growth]
 
-end subgraph L3[Level III: Portfolio integration + specialization]
+    end
+    subgraph L3[Level III: Portfolio integration + specialization]
 
-L3AA[Asset Allocation: capital market expectations, constraints] L3PC[Portfolio Construction: mandates, benchmarks, trading costs] L3PERF[Performance: attribution/appraisal, manager selection]
+L3AA[Asset Allocation: capital market expectations, constraints]
+L3PC[Portfolio Construction: mandates, benchmarks, trading costs]
+L3PERF[Performance: attribution/appraisal, manager selection]
 
 L3DRM[Derivatives & Risk Mgmt: option overlays, swaps/futures, currency mgmt]
 
@@ -556,61 +568,42 @@ L3PC --> L3PATH
 
 L3DRM --> L3PATH
 
-## L3PERF --> L3PATH
+L3PERF --> L3PATH
+```
 
 This dependency structure reflects CFA Institute’s stated Level III “common core” focus on asset allocation, portfolio construction, performance measurement, and derivatives/risk management, plus the pathway layer.<sup>2</sup>
 
 ## Trader-oriented study progression timeline
 
-A trader-efficient sequence is to front-load Quant + Derivatives + Risk, then build Fixed Income + FSA, then move into Valuation + Portfolio integration (because portfolio integration is the “professional gap” amplifier). Topic weights and structure constraints still matter, but this ordering reduces rework through prerequisite chaining. 1 gantt title Trader-oriented CFA curriculum progression (conceptual)
+A trader-efficient sequence is to front-load Quant + Derivatives + Risk, then build Fixed Income + FSA, then move into Valuation + Portfolio integration (because portfolio integration is the “professional gap” amplifier). Topic weights and structure constraints still matter, but this ordering reduces rework through prerequisite chaining. 1
 
-dateFormat YYYY-MM-DD axisFormat %b section Level I foundation blocks
+```mermaid
+gantt
+    title Trader-oriented CFA curriculum progression (conceptual)
+    dateFormat YYYY-MM-DD
+    axisFormat %b
+    section Level I foundation blocks
 
-Quant + risk math + return measurement
-
-Derivatives basics (no-arb, parity)
-
-:a1, 2026-01-01, 45d
-
-:a2, after a1, 30d
-
-Fixed income basics (curves, duration)
-
-:a3, after a2, 35d
-
-FSA basics (statements + quality)
-
-:a4, after a3, 35d
-
-Econ + FX mechanics
-
-:a5, after a4, 25d
-
-Equity + portfolios (indices, valuation basics) :a6, after a5, 25d Alts overview
-
-:a7, after a6, 15d section Level II valuation + modeling
-
-Regression/time-series/ML discipline
-
-:b1, after a7, 40d
-
-Equity valuation deepening
-
-:b2, after b1, 40d
-
-Fixed income arb-free + embedded options + CDS :b3, after b2, 40d FSA advanced (consolidation/stock comp/banks) :b4, after b3, 35d Active PM + factor models + VaR + backtesting :b5, after b4, 35d section Level III integration + pathway
-
-Capital market expectations + asset allocation :c1, after b5, 35d Portfolio construction + trading cost measurement :c2, after c1, 35d Performance attribution + appraisal
-
-:c3, after c2, 20d
-
-Derivative overlays + currency management
-
-:c4, after c3, 25d
-
-Specialized pathway deep dive
-
-:c5, after c4, 45d
+    Quant + risk math + return measurement :a1, 2026-01-01, 45d
+    Derivatives basics (no-arb, parity) :a2, after a1, 30d
+    Fixed income basics (curves, duration) :a3, after a2, 35d
+    FSA basics (statements + quality) :a4, after a3, 35d
+    Econ + FX mechanics :a5, after a4, 25d
+    Equity + portfolios (indices, valuation basics) :a6, after a5, 25d
+    Alts overview :a7, after a6, 15d
+    section Level II valuation + modeling
+    Regression/time-series/ML discipline :b1, after a7, 40d
+    Equity valuation deepening :b2, after b1, 40d
+    Fixed income arb-free + embedded options + CDS :b3, after b2, 40d
+    FSA advanced (consolidation/stock comp/banks) :b4, after b3, 35d
+    Active PM + factor models + VaR + backtesting :b5, after b4, 35d
+    section Level III integration + pathway
+    Capital market expectations + asset allocation :c1, after b5, 35d
+    Portfolio construction + trading cost measurement :c2, after c1, 35d
+    Performance attribution + appraisal :c3, after c2, 20d
+    Derivative overlays + currency management :c4, after c3, 25d
+    Specialized pathway deep dive :c5, after c4, 45d
+```
 
 ## Cross-level comparison table
 

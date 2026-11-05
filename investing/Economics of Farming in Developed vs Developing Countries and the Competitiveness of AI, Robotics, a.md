@@ -50,99 +50,19 @@ These patterns imply: in high-wage regions, labor-saving technology has leverage
 
 Land productivity: open-field versus high-tech greenhouse versus vertical A peer-reviewed simulation-based comparison for Washington State tomatoes provides unusually clean “apples-to-apples” metrics (yield, water, energy, GHG, and modeled costs):
 
-System (tomato, WA case study)
-
-Yield
-
-(kg/m²)
-
-Water footprint (L/ kg)
-
-Energy footprint (MJ/ kg)
-
-GHG footprint
-
-(kg CO₂e/kg)
-
-Production cost
-
-($/kg, 2018$)
-
-Open-field
-
-10.6 ±
-
-1.<sup>3</sup>
-
-46.6 ± 6
-
-0.05 ± 0.<sup>01</sup>
-
-0.05 ± 0.002
-
-0.06 ± 0.<sup>01</sup>
-
-High-tech greenhouse (range across sites)
-
-60.2–
-
-71.<sup>6</sup>
-
-31.6–37.<sup>8</sup>
-
-10.96–12.<sup>51</sup>
-
-0.86–0.<sup>96</sup>
-
-0.90–1.<sup>06</sup>
+| System (tomato, WA case study) | Yield (kg/m²) | Water footprint (L/kg) | Energy footprint (MJ/kg) | GHG footprint (kg CO₂e/kg) | Production cost ($/kg, 2018$) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Open-field | 10.6 ± 1.3 | 46.6 ± 6 | 0.05 ± 0.01 | 0.05 ± 0.002 | 0.06 ± 0.01 |
+| High-tech greenhouse (range across sites) | 60.2–71.6 | 31.6–37.8 | 10.96–12.51 | 0.86–0.96 | 0.90–1.06 |
 
 Interpretation: greenhouses can be order-of-magnitude more land productive while still costing ~15× more per kg in this case study. That gap must be closed by (a) higher realized prices (quality/season), (b) materially lower energy prices and emissions, (c) better capex utilization, and/or (d) operational excellence and automation.<sup>4</sup>
 
 For leafy greens, published LCA comparisons show vertical systems can achieve extremely high land productivity but at a very large energy intensity:
 
-System (lettuce, LCA comparison)
-
-Yield
-
-(kg/m²)
-
-Energy
-
-(MJ/kg)
-
-Water (L/ kg)
-
-Land use
-
-(m²·year per kg)
-
-Climate impact
-
-(kg CO₂e/kg)
-
-Open-field
-
-3.<sup>9</sup>
-
-0.<sup>65</sup>
-
-11.<sup>2</sup>
-
-0.<sup>26</sup>
-
-0.<sup>58</sup>
-
-Indoor vertical
-
-97.<sup>3</sup>
-
-72.<sup>4</sup>
-
-3.<sup>5</sup>
-
-0.<sup>01</sup>
-
-0.<sup>93</sup>
+| System (lettuce, LCA comparison) | Yield (kg/m²) | Energy (MJ/kg) | Water (L/kg) | Land use (m²·year per kg) | Climate impact (kg CO₂e/kg) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Open-field | 3.9 | 0.65 | 11.2 | 0.26 | 0.58 |
+| Indoor vertical | 97.3 | 72.4 | 3.5 | 0.01 | 0.93 |
 
 Two caveats matter for decision-making: (1) the climate result depends strongly on the assumed electricity mix and upstream boundary; (2) “kg/m²” in vertical farming depends on how “area” is defined (floor footprint vs stacked growing area).<sup>5</sup>
 
@@ -198,13 +118,13 @@ Key driver
 
 Annualized capex + maintenance
 
-1.<sup>63</sup>
+1.63
 
 Capex per m², financing, utilization
 
 Building/space (lease equivalent)
 
-0.<sup>23</sup>
+0.23
 
 Urban/industrial rents, stacking factor
 
@@ -226,7 +146,7 @@ Logistics
 
 Total
 
-4.<sup>26</sup>
+4.26
 
 ## Electricity + capital dominate
 
@@ -240,37 +160,11 @@ These “improvement directions” are consistent with observed LED performance 
 
 Modeled total costs ($/kg):
 
-Scenario
-
-2026
-
-2031
-
-2036
-
-Optimistic
-
-4.<sup>26</sup>
-
-3.<sup>48</sup>
-
-2.<sup>77</sup>
-
-Base
-
-4.<sup>26</sup>
-
-3.<sup>77</sup>
-
-3.<sup>25</sup>
-
-Pessimistic
-
-4.<sup>26</sup>
-
-4.<sup>29</sup>
-
-4.<sup>26</sup>
+| Scenario | 2026 | 2031 | 2036 |
+| --- | ---: | ---: | ---: |
+| Optimistic | 4.26 | 3.48 | 2.77 |
+| Base | 4.26 | 3.77 | 3.25 |
+| Pessimistic | 4.26 | 4.29 | 4.26 |
 
 Key takeaway: even with meaningful learning, a “typical” developed-market vertical leafy-green system remains in the ~$2.8–$4.3/kg cost band in this stylized model—meaning it competes only where wholesale/ contract pricing plus reduction in shrink/spoilage supports that level, or where electricity and financing are unusually favorable.
 
@@ -282,11 +176,11 @@ Cost at high ($/kg)
 
 Range impact ($/kg)
 
-3.<sup>66</sup>
+3.66
 
-4.<sup>86</sup>
+4.86
 
-1.<sup>20</sup>
+1.20
 
 Electricity is structurally large in vertical farms
 
@@ -294,29 +188,29 @@ Yield/utilization (60 →
 
 100 kg/m²·yr)
 
-4.<sup>88</sup>
+4.88
 
-3.<sup>89</sup>
+3.89
 
-0.<sup>99</sup>
+0.99
 
 Fixed costs dilute with throughput
 
 Capex ($600 → $1,000 per m²)
 
-3.<sup>85</sup>
+3.85
 
-4.<sup>67</sup>
+4.67
 
-0.<sup>81</sup>
+0.81
 
 Financing + depreciation dominate cash burn risk
 
-4.<sup>06</sup>
+4.06
 
-4.<sup>66</sup>
+4.66
 
-0.<sup>60</sup>
+0.60
 
 Automation value rises with wages/turnover
 
@@ -324,31 +218,31 @@ Discount rate (6% →
 
 12%)
 
-4.<sup>13</sup>
+4.13
 
-4.<sup>55</sup>
+4.55
 
-0.<sup>42</sup>
+0.42
 
 “Cost of capital” is a hidden killer
 
 Wage ($15 → $25/hr)
 
-4.<sup>11</sup>
+4.11
 
-4.<sup>41</sup>
+4.41
 
-0.<sup>30</sup>
+0.30
 
 Less sensitive than energy/ capex in many cases
 
 Parameter (low → high)
 
-Electricity price ($0.<sup>05</sup>
+Electricity price ($0.05
 
 → $0.15/kWh)
 
-Labor minutes/kg (0.<sup>02</sup>
+Labor minutes/kg (0.02
 
 → 0.05 hr/kg)
 
@@ -402,7 +296,10 @@ Market structure and procurement: Large retailers often require consistent volum
 
 Zoning/building/energy interconnection: Indoor farms can be limited by industrial zoning, water discharge rules, and grid interconnection capacity—especially as loads resemble small data centers. Financing and interest rates: High fixed-cost systems are disproportionately sensitive to discount rates (as the sensitivity table shows), making macro conditions a first-order driver of viability. Technology risk: Even if LEDs improve (2.4–3.2 μmol/J today across fixtures), operations must convert that into lower $/kg through better HVAC integration, better scheduling, and fewer downtime events.<sup>27</sup>
 
-Sector shakeout evidence: Multiple vertical-farming firms have struggled under high operating costs; Plenty’s bankruptcy filing (2025) is one prominent marker, and broader industry coverage describes repeated failures and restructuring. 21 flowchart LR
+Sector shakeout evidence: Multiple vertical-farming firms have struggled under high operating costs; Plenty’s bankruptcy filing (2025) is one prominent marker, and broader industry coverage describes repeated failures and restructuring. 21
+
+```mermaid
+flowchart LR
 
 A[Regional factor prices<br/>Labor • Land • Power • Capital] --> B[Farm production system choice]
 
@@ -429,6 +326,7 @@ E1 --> F[Delivered cost & quality to buyer]
 D1 --> F
 
 C1 --> F
+```
 
 Investment thesis and a concrete trading idea over five to ten years
 

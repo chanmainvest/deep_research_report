@@ -1,8 +1,6 @@
 # Iran, the Strait of Hormuz, and an RMB Toll: Realistic Feasibility and Market Consequences
 
-Iran, the Strait of Hormuz, and an RMB Toll:
-
-Realistic Feasibility and Market Consequences
+Iran, the Strait of Hormuz, and an RMB Toll: Realistic Feasibility and Market Consequences
 
 ## Executive summary
 
@@ -162,39 +160,26 @@ Market
 
 The “most likely” scenario aligns with CRS framing that Iran can disrupt and that restoration/normalization could take a meaningful period depending on tactics, with outcomes highly path-dependent.<sup>3</sup>
 
-Mermaid timeline: how an RMB toll regime could evolve timeline title Potential evolution of an Iran-imposed RMB toll attempt in Hormuz section Initiation
+## How an RMB toll regime could evolve
 
-Policy signal / “toll” announcement : Iran issues decree / IRGC guidance Initial market shock
-
-: Brent/LNG spike, insurance reprices section Coercive phase
-
-Shipping adapts routes
-
-: More time in Omani waters; traffic drops
-
-Iran tests interdiction
-
-: Limited seizures/attacks to enforce compliance
-
-“Clearance corridor” forms
-
-: Some ships transit using Iranian waters corridor section Payments & settlement
-
-RMB channels piloted
-
-: CNH/CIPS payments used for subset of transits
-
-Sanctions & compliance response
-
-: Secondary-sanctions threats; bank derisking section Resolution paths
-
-Diplomatic settlement
-
-: Toll ends or becomes symbolic or Limited normalization
-
-: Corridor persists; high risk premium remains or Escalation
-
-: Wider conflict, prolonged disruption/ closure
+```mermaid
+timeline
+    title Potential evolution of an Iran-imposed RMB toll attempt in Hormuz
+    section Initiation
+        Policy signal / “toll” announcement : Iran issues decree / IRGC guidance
+        Initial market shock : Brent/LNG spike, insurance reprices
+    section Coercive phase
+        Shipping adapts routes : More time in Omani waters; traffic drops
+        Iran tests interdiction : Limited seizures/attacks to enforce compliance
+        “Clearance corridor” forms : Some ships transit using Iranian waters corridor
+    section Payments & settlement
+        RMB channels piloted : CNH/CIPS payments used for subset of transits
+        Sanctions & compliance response : Secondary-sanctions threats; bank derisking
+    section Resolution paths
+        Diplomatic settlement : Toll ends or becomes symbolic
+        or Limited normalization : Corridor persists; high risk premium remains
+        or Escalation : Wider conflict, prolonged disruption/ closure
+```
 
 ## Quantitative impacts on USD reserve status, settlement systems, and FX markets
 

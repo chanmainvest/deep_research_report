@@ -40,37 +40,31 @@ Antwerp-Bruges describes Antwerp as home to the largest integrated chemical clus
 
 - Saudi Arabia Gulf industrial hubs (Jubail / King Fahd Industrial Port): SABIC reports logistics infrastructure at King Fahad Industrial Port in Jubail related to storage/import/export for key chemicals and intermediates (e.g., the Amiral Storage Project).<sup>20</sup> Dow’s partner Aramco similarly frames Jubail east coast siting as strategic access to regional/Asian chemicals markets.<sup>21</sup>
 
-Supply chain map (schematic)
+## Supply chain map (schematic)
 
-flowchart LR subgraph ME["Persian Gulf producers & chemical hubs (Saudi/UAE/Qatar)"] MEF["LPG/NGL, naphtha, polymers\nExport terminals: Jubail/King Fahd Industrial Port,\nJebel Ali, Fujairah, Ras Tanura (illustrative)"] end subgraph EU["Europe chemical clusters"]
-
-EU1["Rotterdam (NL)"]
-
-## EU2["Antwerp-Bruges (BE)"]
-
-EU3["Major integrated sites (e.g., Ludwigshafen, Dormagen/Krefeld, Köln/ Lavera)"]
-
-end subgraph US["North America"]
-
-USGC["U.S. Gulf Coast (Houston Ship Channel / Freeport)\nethane-based and integrated assets"]
-
-end subgraph AS["Asia hubs"]
-
-AS1["Singapore / China / India\n(major import markets)"]
-
-end
-
-MEF -->|Strait of Hormuz| IO["Arabian Sea / Indian Ocean"]
-
-IO -->|Bab el-Mandeb| RS["Red Sea"]
-
-RS -->|Suez / SUMED corridor| MED["Mediterranean -> Europe (Rotterdam/ Antwerp)"]
-
-IO --> AS1
-
-USGC -->|Atlantic| EU1
-
-## USGC -->|Interocean via Panama / Cape (route dependent)| AS1
+```mermaid
+flowchart LR
+    subgraph ME["Persian Gulf producers & chemical hubs (Saudi/UAE/Qatar)"]
+        MEF["LPG/NGL, naphtha, polymers<br/>Export terminals: Jubail/King Fahd Industrial Port,<br/>Jebel Ali, Fujairah, Ras Tanura (illustrative)"]
+    end
+    subgraph EU["Europe chemical clusters"]
+        EU1["Rotterdam (NL)"]
+        EU2["Antwerp-Bruges (BE)"]
+        EU3["Major integrated sites (e.g., Ludwigshafen, Dormagen/Krefeld, Köln/ Lavera)"]
+    end
+    subgraph US["North America"]
+        USGC["U.S. Gulf Coast (Houston Ship Channel / Freeport)<br/>ethane-based and integrated assets"]
+    end
+    subgraph AS["Asia hubs"]
+        AS1["Singapore / China / India<br/>(major import markets)"]
+    end
+    MEF -->|Strait of Hormuz| IO["Arabian Sea / Indian Ocean"]
+    IO -->|Bab el-Mandeb| RS["Red Sea"]
+    RS -->|Suez / SUMED corridor| MED["Mediterranean -> Europe (Rotterdam/ Antwerp)"]
+    IO --> AS1
+    USGC -->|Atlantic| EU1
+    USGC -->|"Interocean via Panama / Cape (route dependent)"| AS1
+```
 
 Why this matters for chemicals: feedstocks can be physically constrained by Gulf risk (especially LPG/NGL and LNG), while finished goods and specialty intermediates face freight/lead-time shocks if shippers reroute or insurers restrict cover. EIA explicitly notes pipeline bypass options exist but are limited; it estimates ~2.6 million b/d of Saudi/UAE pipeline capacity might be available to bypass Hormuz in disruption scenarios, which is meaningful but not commensurate with total Hormuz flows.<sup>14</sup>
 
@@ -380,9 +374,13 @@ Escalation to wider regional war (multi-theater): broad attacks affecting Gulf a
 
 The values below are indicator-level (not a complete model) but show why these chokepoints dominate chemical supply chain risk.
 
-xychart-beta title "Chokepoint oil-trade exposure indicators (selected EIA statistics)" x-axis ["Strait of Hormuz (2024/1Q25)", "Bab el-Mandeb (2017 basis)", "Suez+SUMED (2017 basis)"]
-
-y-axis "Approx. share of seaborne petroleum trade (%)" 0 --> 30 bar [25, 9, 9]
+```mermaid
+xychart-beta
+    title "Chokepoint oil-trade exposure indicators (selected EIA statistics)"
+    x-axis ["Strait of Hormuz (2024/1Q25)", "Bab el-Mandeb (2017 basis)", "Suez+SUMED (2017 basis)"]
+    y-axis "Approx. share of seaborne petroleum trade (%)" 0 --> 30
+    bar [25, 9, 9]
+```
 
 EIA states Hormuz flows in 2024/1Q25 made up more than one-quarter of global seaborne oil trade, while Bab el-Mandeb and Suez+SUMED each accounted for ~9% of total seaborne-traded petroleum in 2017 (with Bab el-Mandeb also described as a gateway for Gulf exports to Suez/SUMED).<sup>72</sup>
 
@@ -660,31 +658,23 @@ High
 
 Medium (raw material share quantified; explicit energy hedging helps)<sup>97</sup>
 
-Timeline of recent Iran-related shipping events (mermaid)
+## Timeline of recent Iran-related shipping events
 
+```mermaid
 timeline
-
-2023-11-19 : Major Red Sea insecurity begins (Galaxy Leader hijacking referenced in shipping intelligence coverage)
-
-2023-12-18 : Maritime protection coalition begins (Operation Prosperity Guardian era)
-
-2024-01-14 : Suez Canal transits drop sharply vs late Nov (shipping intelligence data)
-
-2024-03-07 : IMF notes Cape diversions add ~10+ days, stressing low-inventory supply chains
-
-2024-04-13 : IRGC seizes MSC Aries in Strait of Hormuz (confirmed by MSC; documented in IMO circular communication)
-
-2024-10 : UNCTAD/Suez briefing highlights rising insurance premiums and longer sail times during Red Sea crisis
-
-2025-07 : Red Sea war-risk insurance costs spike again (reports cite up to ~1% of ship value)
-
-2025-09-29 : EU announces snapback reimposing restrictive measures on Iran 2025-10 : U.S. sanctions target networks trading Iranian petroleum/ petrochemicals (incl. LPG logistics)
-
-2026-03-05 : P&I clubs/insurers cancel war-risk cover in Iran/Gulf areas; voyages reprice and reroute
-
-2026-03-18 : UKMTO reports projectile incident near Ras Laffan, Qatar; cautions vessels
-
-2026-03-27 : AP: Iran formalizes Hormuz “toll booth” regime amid conflict; traffic sharply reduced
+    2023-11-19 : Major Red Sea insecurity begins (Galaxy Leader hijacking referenced in shipping intelligence coverage)
+    2023-12-18 : Maritime protection coalition begins (Operation Prosperity Guardian era)
+    2024-01-14 : Suez Canal transits drop sharply vs late Nov (shipping intelligence data)
+    2024-03-07 : IMF notes Cape diversions add ~10+ days, stressing low-inventory supply chains
+    2024-04-13 : IRGC seizes MSC Aries in Strait of Hormuz (confirmed by MSC; documented in IMO circular communication)
+    2024-10 : UNCTAD/Suez briefing highlights rising insurance premiums and longer sail times during Red Sea crisis
+    2025-07 : Red Sea war-risk insurance costs spike again (reports cite up to ~1% of ship value)
+    2025-09-29 : EU announces snapback reimposing restrictive measures on Iran
+    2025-10 : U.S. sanctions target networks trading Iranian petroleum/ petrochemicals (incl. LPG logistics)
+    2026-03-05 : P&I clubs/insurers cancel war-risk cover in Iran/Gulf areas; voyages reprice and reroute
+    2026-03-18 : UKMTO reports projectile incident near Ras Laffan, Qatar; cautions vessels
+    2026-03-27 : AP: Iran formalizes Hormuz “toll booth” regime amid conflict; traffic sharply reduced
+```
 
 Source grounding for the timeline: Suez traffic drop reporting (Lloyd’s List) 36 ; IMF diversion timing 5 ; MSC Aries seizure confirmation (MSC) and IMO circular communication 98 ; UNCTAD/Suez crisis briefing metrics 99 ; Red Sea war-risk premium spike 100 ; EU snapback 25 ; U.S. petroleum/petrochemical sanctions action 24 ; March 2026 war-risk cancellations (Insurance Journal + Gard notice) 71 ; UKMTO March 2026 warning 31 ; AP March 2026 Hormuz controls 101 https://www.insurancejournal.com/news/international/2026/03/02/860022.htm https://www.insurancejournal.com/news/international/2026/03/02/860022.htm 2 https://www.eia.gov/todayinenergy/detail.php?id=65504 https://www.eia.gov/todayinenergy/detail.php?id=65504 https://www.eia.gov/todayinenergy/detail.php?id=41073 https://www.eia.gov/todayinenergy/detail.php?id=41073 https://unctad.org/publication/navigating-troubled-waters-impact-global-trade-disruption-shippingroutes-red-sea-black 4 https://unctad.org/publication/navigating-troubled-waters-impact-global-trade-disruption-shipping-routes-red-sea-black 5 https://www.imf.org/en/blogs/articles/2024/03/07/red-sea-attacks-disrupt-global-trade https://www.imf.org/en/blogs/articles/2024/03/07/red-sea-attacks-disrupt-global-trade 6 https://www.sabic.com/en/reports/integrated-report-2024/value-chain-impact/raw-materials https://www.sabic.com/en/reports/integrated-report-2024/value-chain-impact/raw-materials 7 https://s23.q4cdn.com/981382065/files/doc_financials/2024/q4/DOW-
 

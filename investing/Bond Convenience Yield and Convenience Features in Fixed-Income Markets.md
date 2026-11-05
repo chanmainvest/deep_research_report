@@ -344,23 +344,28 @@ Typically fully taxable
 
 Eligible collateral in derivatives/ margin frameworks, often with higher haircuts than sovereigns
 
-Mermaid flow diagram of how features create convenience yield flowchart TD
+Mermaid flow diagram of how features create convenience yield
 
-A[Bond instrument] --> B[Cash flows\n(coupons, principal)]
+“Convenience” usually shows up as liquidity premium/ illiquidity spread; illiquidity explains large share of highgrade spread variation 57
 
-A --> C[Convenience features]
+```mermaid
+flowchart TD
 
-C --> C1[Liquidity\n(depth, bid-ask, turnover)]
+A["Bond instrument"] --> B["Cash flows<br/>(coupons, principal)"]
 
-C --> C2[Collateral usability\n(repo, CCPs, margin)]
+A --> C["Convenience features"]
 
-C --> C3[Regulatory treatment\n(HQLA, capital, leverage)]
+C --> C1["Liquidity<br/>(depth, bid-ask, turnover)"]
 
-C --> C4[Settlement & ops\n(CSD, finality, fails regime)]
+C --> C2["Collateral usability<br/>(repo, CCPs, margin)"]
 
-C --> C5[Tax treatment\n(exemptions, withholding)]
+C --> C3["Regulatory treatment<br/>(HQLA, capital, leverage)"]
 
-C1 --> D[Non-pecuniary service value]
+C --> C4["Settlement & ops<br/>(CSD, finality, fails regime)"]
+
+C --> C5["Tax treatment<br/>(exemptions, withholding)"]
+
+C1 --> D["Non-pecuniary service value"]
 
 C2 --> D
 
@@ -372,29 +377,31 @@ C5 --> D
 
 B --> E[Fundamental value]
 
-D --> F[Convenience premium\n(higher price)]
+D --> F["Convenience premium<br/>(higher price)"]
 
-“Convenience”
-
-usually shows up as liquidity premium/ illiquidity spread; illiquidity explains large share of highgrade spread variation 57
-
-E --> G[Observed price]
+E --> G["Observed price"]
 
 F --> G
 
-## G --> H[Observed yield\nlower when premium higher]
+G --> H["Observed yield<br/>lower when premium higher"]
+```
 
 This diagram matches the conceptual structure used in official and academic sources: convenience features produce a valued service flow; the bond’s price reflects both discounted cash flows and the priced service value, reducing observed yields.<sup>58</sup>
 
 ## Charts and empirical illustrations
 
-Treasury convenience yield measures over time (annual averages) The St. Louis Fed table provides annual averages for several convenience-yield proxies. Below is a compact visualization using the published values (bp). 6 xychart-beta title "U.S. Treasury convenience yield proxies (bp, annual averages)" x-axis ["2012–19","2020","2021","2022","2023","2024","2025"]
+Treasury convenience yield measures over time (annual averages) The St. Louis Fed table provides annual averages for several convenience-yield proxies. Below is a compact visualization using the published values (bp). <sup>6</sup>
 
-y-axis "bp" -40 --> 90 line "AAA–UST" [67,79,50,63,51,37,36]
+```mermaid
+xychart-beta
+    title "U.S. Treasury convenience yield proxies (bp, annual averages)"
+    x-axis ["2012–19","2020","2021","2022","2023","2024","2025"]
+    y-axis "bp" -40 --> 90
+    line "AAA–UST" [67,79,50,63,51,37,36]
+    line "10Y swap spread" [2,-1,1,1,-6,-18,-26]
 
-line "10Y swap spread" [2,-1,1,1,-6,-18,-26]
-
-line "18M box spread" [34,30,51,36,-17,-2,9]
+    line "18M box spread" [34,30,51,36,-17,-2,9]
+```
 
 Interpretation (within the limitations of each proxy): - Declining AAA–UST and box spreads suggest reduced Treasury “convenience” in recent years, consistent with increased Treasury supply and changes in the relative value of long-maturity Treasuries.<sup>6</sup>
 

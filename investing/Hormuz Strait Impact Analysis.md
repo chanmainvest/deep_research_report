@@ -24,65 +24,12 @@ Recent oil and LNG volumes through Hormuz show the chokepoint remains structural
 
 Recent volumes through the Strait of Hormuz
 
-Metric
-
-2021
-
-2022
-
-2023
-
-2024
-
-1H25
-
-Total oil flows (mb/d)
-
-19.<sup>7</sup>
-
-21.<sup>9</sup>
-
-21.<sup>8</sup>
-
-20.<sup>7</sup>
-
-20.<sup>9</sup>
-
-Crude & condensate (mb/d)
-
-14.<sup>7</sup>
-
-16.<sup>2</sup>
-
-15.<sup>8</sup>
-
-14.<sup>6</sup>
-
-14.<sup>7</sup>
-
-Petroleum products (mb/d)
-
-5.<sup>1</sup>
-
-5.<sup>6</sup>
-
-6.<sup>0</sup>
-
-6.<sup>1</sup>
-
-6.<sup>1</sup>
-
-LNG (Bcf/d)
-
-10.<sup>8</sup>
-
-11.<sup>0</sup>
-
-10.<sup>6</sup>
-
-10.<sup>5</sup>
-
-11.<sup>4</sup>
+| Metric | 2021 | 2022 | 2023 | 2024 | 1H25 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Total oil flows (mb/d) | 19.7 | 21.9 | 21.8 | 20.7 | 20.9 |
+| Crude & condensate (mb/d) | 14.7 | 16.2 | 15.8 | 14.6 | 14.7 |
+| Petroleum products (mb/d) | 5.1 | 5.6 | 6.0 | 6.1 | 6.1 |
+| LNG (Bcf/d) | 10.8 | 11.0 | 10.6 | 10.5 | 11.4 |
 
 Data: EIA “World Oil Transit Chokepoints” table for Hormuz.
 
@@ -156,13 +103,13 @@ Net oil export loss after rerouting (mb/ d)
 
 ~15.7–17.9 avg over month; stabilizes
 
-~14.4–17.<sup>3</sup>
+~14.4–17.3
 
 3 months
 
 ~14.8–17.5 avg over period; stabilizes
 
-~14.4–17.<sup>3</sup>
+~14.4–17.3
 
 LNG disruption
 
@@ -202,7 +149,7 @@ Key binding constraints
 
 ~14.6–17.4 avg over period; stabilizes
 
-~14.4–17.<sup>3</sup>
+~14.4–17.3
 
 Severe and long enough for power/ industry curtailment
 
@@ -262,51 +209,16 @@ Asia bears the most direct physical risk from a closure.
 
 ## These arithmetic exposures help explain why
 
-Illustrative import-bill sensitivity (based only on IEA Hormuz-routed volumes, not total oil imports): Destination (IEA
+Illustrative import-bill sensitivity (based only on IEA Hormuz-routed volumes, not total oil imports):
 
-2025)
-
-Hormuz-routed crude+products
-
-(mb/d)
-
-Import bill increase per +$10/bbl (US$ bn/year)
-
-Other Asia
-
-8.<sup>3</sup>
-
-30.<sup>3</sup>
-
-China
-
-5.<sup>4</sup>
-
-19.<sup>7</sup>
-
-India
-
-2.<sup>8</sup>
-
-10.<sup>2</sup>
-
-Europe
-
-1.<sup>1</sup>
-
-4.<sup>0</sup>
-
-Africa
-
-0.<sup>8</sup>
-
-2.<sup>9</sup>
-
-Americas
-
-0.<sup>7</sup>
-
-2.<sup>6</sup>
+| Destination (IEA 2025) | Hormuz-routed crude+products (mb/d) | Import bill increase per +$10/bbl (US$ bn/year) |
+| --- | ---: | ---: |
+| Other Asia | 8.3 | 30.3 |
+| China | 5.4 | 19.7 |
+| India | 2.8 | 10.2 |
+| Europe | 1.1 | 4.0 |
+| Africa | 0.8 | 2.9 |
+| Americas | 0.7 | 2.6 |
 
 Computed from IEA destination volumes.
 

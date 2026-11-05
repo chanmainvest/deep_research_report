@@ -166,7 +166,10 @@ Key risks: - “Defense” mechanisms themselves can destroy value if they (a) k
 
 The March 31, 2026 company release is the most important forward-looking catalyst signal: (i) 90-day advisory agreement extension and (ii) Cantor Fitzgerald engagement to assist the Special Committee in a “review of the Company” aimed at maximizing risk-adjusted returns and shareholder value.<sup>5</sup> This suggests there is an active path toward one or more of: - Adviser fee renegotiation or adviser change Structural discount management / liquidity events - Strategic transaction (restructuring/combination)
 
-Decision impact map for return maximization flowchart TD
+Decision impact map for return maximization
+
+```mermaid
+flowchart TD
 
 A["Shareholders choose board direction (AGM / contested votes / shareholder actions)"] --> B["Saba-aligned control strengthened"]
 
@@ -188,9 +191,14 @@ B2 --> R1["Risk: inferior portfolio management or conflicted adviser change; per
 
 C --> C1["Maintain mandate + defend against activist control"]
 
-## C1 --> C2["Rights plan / governance defenses / litigation"]
+C1 --> C2["Rights plan / governance defenses / litigation"]
 
-C1 --> C3["Incremental discount management (buybacks / small tenders)"] C2 --> D1["Risk: legal costs + discount persists; value leakage"] C3 --> D2["Potential: modest discount narrowing; slower value realization"] This map is derived from the stated objectives and dispute points in the parties’ proxy filings and related governance disclosures.<sup>38</sup>
+C1 --> C3["Incremental discount management (buybacks / small tenders)"]
+C2 --> D1["Risk: legal costs + discount persists; value leakage"]
+C3 --> D2["Potential: modest discount narrowing; slower value realization"]
+```
+
+This map is derived from the stated objectives and dispute points in the parties’ proxy filings and related governance disclosures.<sup>38</sup>
 
 Voting recommendation focused on maximizing shareholder returns
 

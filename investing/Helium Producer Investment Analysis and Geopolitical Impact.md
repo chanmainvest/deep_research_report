@@ -556,7 +556,10 @@ Semiconductors and controlled atmospheres: USGS places “controlled atmospheres
 
 Space/aerospace: USGS lists aerospace pressurizing/purging at ~9% in 2025. These uses tend to be highly schedule-driven, intensifying price spikes during shortages.<sup>19</sup>
 
-Supply chain vulnerabilities flowchart flowchart TD
+### Supply chain vulnerabilities
+
+```mermaid
+flowchart TD
 
 A[Natural gas fields with helium content] --> B[Gas processing / helium extraction]
 
@@ -578,7 +581,8 @@ D1[ISO container scarcity / turnaround delays]:::risk
 
 E1[Strait chokepoints & war-risk insurance]:::risk
 
-F1[Allocation regimes / contract force majeure]:::risk end
+F1[Allocation regimes / contract force majeure]:::risk
+end
 
 B -.-> B1
 
@@ -586,18 +590,52 @@ D -.-> D1
 
 E -.-> E1
 
-F -.-> F1 classDef risk fill:#fff,stroke:#333,stroke-width:1px;
+F -.-> F1
+classDef risk fill:#fff,stroke:#333,stroke-width:1px;
+```
 
 Risk mapping to current conflict: UNCTAD documents Hormuz disruption and near halt in ship transits, while industry reporting ties Ras Laffan shutdowns and force majeure to helium production interruptions.<sup>68</sup>
 
-navlistRecent reporting on shockturn31news43,turn31news48,turn31news46,turn31news44 the
+## Additional sources
 
-Iran/Hormuz https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-helium.pdf https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-helium.pdf https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-helium.pdf https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-helium.pdf https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2022/marketsnapshot-helium-its-not-just-for-balloons.html?wbdisable=true 3 https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2022/market-snapshot-helium-its-not-just-forballoons.html?wbdisable=true 5 https://www.gasworld.com/story/helium-shortages-becoming-more-likely/2174147.article/ https://www.gasworld.com/story/helium-shortages-becoming-more-likely/2174147.article/ https://unctad.org/system/files/official-document/osgttinf2026d1_en.pdf https://unctad.org/system/files/official-document/osgttinf2026d1_en.pdf 7 https://www.ft.com/content/c7611f7f-0921-4341-a1a3-7b56dc4902b1 https://www.ft.com/content/c7611f7f-0921-4341-a1a3-7b56dc4902b1 8 https://www.sharenet.co.za/v3/sens_display.php?scode=REN&seq=6&tdate=20250314080000 https://www.sharenet.co.za/v3/sens_display.php?scode=REN&seq=6&tdate=20250314080000 10 https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf https://wyoenergy.org/portfolio/helium/ https://wyoenergy.org/portfolio/helium/ https://tass.com/economy/1672487 https://tass.com/economy/1672487 https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-helium.pdf https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-helium.pdf https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-helium.pdf https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-helium.pdf https://www.usitc.gov/publications/332/executive_briefings/ ebot_the_impact_of_conflict_on_the_global_helium_shortage.pdf 18 https://www.usitc.gov/publications/332/executive_briefings/ebot_the_impact_of_conflict_on_the_global_helium_shortage.pdf 23 https://www.linde.com/news-and-media/2026/linde-reports-full-year-and-fourth-quarter-2025- results https://www.linde.com/news-and-media/2026/linde-reports-full-year-and-fourth-quarter-2025-results 24
-
-## Linde EV/EBITDA | Linde PLC (LIN)
-
-https://valueinvesting.io/LIN/valuation/ev_ebitda-multiples?utm_source=chatgpt.com 25 https://www.stocktitan.net/sec-filings/LIN/10-k-linde-plc-files-annual-report-1ad303358de6.html https://www.stocktitan.net/sec-filings/LIN/10-k-linde-plc-files-annual-report-1ad303358de6.html 26 https://www.financecharts.com/stocks/LIN/performance/total-return https://www.financecharts.com/stocks/LIN/performance/total-return 27 https://www.financecharts.com/etfs/SPY/performance https://www.financecharts.com/etfs/SPY/performance https://www.airproducts.com/company/news-center/2025/11/1106-air-products-fiscal-2025-fourthquarter-earnings 29 https://www.airproducts.com/company/news-center/2025/11/1106-air-products-fiscal-2025-fourth-quarter-earnings 30
-
-Air Products and Chemicals (APD) Stock Statistics ... - TipRanks https://www.tipranks.com/stocks/apd/statistics?utm_source=chatgpt.com https://www.airproducts.com/company/news-center/2025/07/0731-air-products-fiscal-2025-thirdquarter-earnings 31 https://www.airproducts.com/company/news-center/2025/07/0731-air-products-fiscal-2025-third-quarter-earnings 32 https://www.marketbeat.com/stocks/NYSE/APD/chart/ https://www.marketbeat.com/stocks/NYSE/APD/chart/
-
-34 https://www.gasworld.com/story/air-liquide-lifts-margin-above-20-in-full-year-2025-results/ 2173264.article/ https://www.gasworld.com/story/air-liquide-lifts-margin-above-20-in-full-year-2025-results/2173264.article/ 35 https://www.financecharts.com/stocks/AIQUY/growth/total-return https://www.financecharts.com/stocks/AIQUY/growth/total-return 37 54 https://www.zawya.com/en/press-release/africa-press-releases/renergen-chief-executive-officer-ceojoins-african-energy-week-aew-2025-ahead-of-virginia-phase-2-project-esj84ffb https://www.zawya.com/en/press-release/africa-press-releases/renergen-chief-executive-officer-ceo-joins-african-energy-weekaew-2025-ahead-of-virginia-phase-2-project-esj84ffb 39 https://www.renergen.co.za/phase-1/ https://www.renergen.co.za/phase-1/ https://www.engineeringnews.co.za/article/virginia-gas-project-south-africa-update-2025-07-18 https://www.engineeringnews.co.za/article/virginia-gas-project-south-africa-update-2025-07-18 https://www.marketscreener.com/quote/stock/ROYAL-HELIUM-LTD-103712506/news/RoyalHelium-Provides-Update-on-Operations-at-Steveville-Helium-Facility-46888201/ 41 https://www.marketscreener.com/quote/stock/ROYAL-HELIUM-LTD-103712506/news/Royal-Helium-Provides-Update-onOperations-at-Steveville-Helium-Facility-46888201/ 44 https://markets.ft.com/data/announce/full?dockey=600-202409161052PR_NEWS_USPRX____TO07257-1 https://markets.ft.com/data/announce/full?dockey=600-202409161052PR_NEWS_USPRX____TO07257-1 https://www.gasworld.com/story/desert-mountain-energy-begins-commercial-helium-production-innew-mexico/2144305.article/ 45 https://www.gasworld.com/story/desert-mountain-energy-begins-commercial-helium-production-in-new-mexico/2144305.article/ https://www.londonstockexchange.com/news-article/PLSR/financial-and-operating-resultsq1-2026/17477477 46 https://www.londonstockexchange.com/news-article/PLSR/financial-and-operating-results-q1-2026/17477477 https://www.gasworld.com/story/helium-players-introduce-surcharges-as-qatar-shuts-gas-liquefaction/ 2173974.article/ https://www.gasworld.com/story/helium-players-introduce-surcharges-as-qatar-shuts-gas-liquefaction/2173974.article/ 58 https://cen.acs.org/business/specialty-chemicals/Iran-war-threatens-global-helium/104/web/2026/03 https://cen.acs.org/business/specialty-chemicals/Iran-war-threatens-global-helium/104/web/2026/03 64 https://www.lexology.com/library/detail.aspx?g=2b79f381-ed0f-41a2-8c26-173ddeca7850 https://www.lexology.com/library/detail.aspx?g=2b79f381-ed0f-41a2-8c26-173ddeca7850
+- [https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-helium.pdf](https://pubs.usgs.gov/periodicals/mcs2022/mcs2022-helium.pdf)
+- [https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-helium.pdf](https://pubs.usgs.gov/periodicals/mcs2025/mcs2025-helium.pdf)
+- [https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2022/marketsnapshot-helium-its-not-just-for-balloons.html?wbdisable=true](https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2022/marketsnapshot-helium-its-not-just-for-balloons.html?wbdisable=true)
+- [https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2022/market-snapshot-helium-its-not-just-forballoons.html?wbdisable=true](https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2022/market-snapshot-helium-its-not-just-forballoons.html?wbdisable=true)
+- [https://www.gasworld.com/story/helium-shortages-becoming-more-likely/2174147.article/](https://www.gasworld.com/story/helium-shortages-becoming-more-likely/2174147.article/)
+- [https://unctad.org/system/files/official-document/osgttinf2026d1_en.pdf](https://unctad.org/system/files/official-document/osgttinf2026d1_en.pdf)
+- [https://www.ft.com/content/c7611f7f-0921-4341-a1a3-7b56dc4902b1](https://www.ft.com/content/c7611f7f-0921-4341-a1a3-7b56dc4902b1)
+- [https://www.sharenet.co.za/v3/sens_display.php?scode=REN&seq=6&tdate=20250314080000](https://www.sharenet.co.za/v3/sens_display.php?scode=REN&seq=6&tdate=20250314080000)
+- [https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf](https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-helium.pdf)
+- [https://wyoenergy.org/portfolio/helium/](https://wyoenergy.org/portfolio/helium/)
+- [https://tass.com/economy/1672487](https://tass.com/economy/1672487)
+- [https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-helium.pdf](https://pubs.usgs.gov/periodicals/mcs2023/mcs2023-helium.pdf)
+- [https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-helium.pdf](https://pubs.usgs.gov/periodicals/mcs2024/mcs2024-helium.pdf)
+- [https://www.usitc.gov/publications/332/executive_briefings/ebot_the_impact_of_conflict_on_the_global_helium_shortage.pdf](https://www.usitc.gov/publications/332/executive_briefings/ebot_the_impact_of_conflict_on_the_global_helium_shortage.pdf)
+- [https://www.linde.com/news-and-media/2026/linde-reports-full-year-and-fourth-quarter-2025-results](https://www.linde.com/news-and-media/2026/linde-reports-full-year-and-fourth-quarter-2025-results)
+- [https://valueinvesting.io/LIN/valuation/ev_ebitda-multiples?utm_source=chatgpt.com](https://valueinvesting.io/LIN/valuation/ev_ebitda-multiples?utm_source=chatgpt.com)
+- [https://www.stocktitan.net/sec-filings/LIN/10-k-linde-plc-files-annual-report-1ad303358de6.html](https://www.stocktitan.net/sec-filings/LIN/10-k-linde-plc-files-annual-report-1ad303358de6.html)
+- [https://www.financecharts.com/stocks/LIN/performance/total-return](https://www.financecharts.com/stocks/LIN/performance/total-return)
+- [https://www.financecharts.com/etfs/SPY/performance](https://www.financecharts.com/etfs/SPY/performance)
+- [https://www.airproducts.com/company/news-center/2025/11/1106-air-products-fiscal-2025-fourthquarter-earnings](https://www.airproducts.com/company/news-center/2025/11/1106-air-products-fiscal-2025-fourthquarter-earnings)
+- [https://www.airproducts.com/company/news-center/2025/11/1106-air-products-fiscal-2025-fourth-quarter-earnings](https://www.airproducts.com/company/news-center/2025/11/1106-air-products-fiscal-2025-fourth-quarter-earnings)
+- [https://www.tipranks.com/stocks/apd/statistics?utm_source=chatgpt.com](https://www.tipranks.com/stocks/apd/statistics?utm_source=chatgpt.com)
+- [https://www.airproducts.com/company/news-center/2025/07/0731-air-products-fiscal-2025-thirdquarter-earnings](https://www.airproducts.com/company/news-center/2025/07/0731-air-products-fiscal-2025-thirdquarter-earnings)
+- [https://www.airproducts.com/company/news-center/2025/07/0731-air-products-fiscal-2025-third-quarter-earnings](https://www.airproducts.com/company/news-center/2025/07/0731-air-products-fiscal-2025-third-quarter-earnings)
+- [https://www.marketbeat.com/stocks/NYSE/APD/chart/](https://www.marketbeat.com/stocks/NYSE/APD/chart/)
+- [https://www.gasworld.com/story/air-liquide-lifts-margin-above-20-in-full-year-2025-results/2173264.article/](https://www.gasworld.com/story/air-liquide-lifts-margin-above-20-in-full-year-2025-results/2173264.article/)
+- [https://www.financecharts.com/stocks/AIQUY/growth/total-return](https://www.financecharts.com/stocks/AIQUY/growth/total-return)
+- [https://www.zawya.com/en/press-release/africa-press-releases/renergen-chief-executive-officer-ceojoins-african-energy-week-aew-2025-ahead-of-virginia-phase-2-project-esj84ffb](https://www.zawya.com/en/press-release/africa-press-releases/renergen-chief-executive-officer-ceojoins-african-energy-week-aew-2025-ahead-of-virginia-phase-2-project-esj84ffb)
+- [https://www.zawya.com/en/press-release/africa-press-releases/renergen-chief-executive-officer-ceo-joins-african-energy-weekaew-2025-ahead-of-virginia-phase-2-project-esj84ffb](https://www.zawya.com/en/press-release/africa-press-releases/renergen-chief-executive-officer-ceo-joins-african-energy-weekaew-2025-ahead-of-virginia-phase-2-project-esj84ffb)
+- [https://www.renergen.co.za/phase-1/](https://www.renergen.co.za/phase-1/)
+- [https://www.engineeringnews.co.za/article/virginia-gas-project-south-africa-update-2025-07-18](https://www.engineeringnews.co.za/article/virginia-gas-project-south-africa-update-2025-07-18)
+- [https://www.marketscreener.com/quote/stock/ROYAL-HELIUM-LTD-103712506/news/RoyalHelium-Provides-Update-on-Operations-at-Steveville-Helium-Facility-46888201/](https://www.marketscreener.com/quote/stock/ROYAL-HELIUM-LTD-103712506/news/RoyalHelium-Provides-Update-on-Operations-at-Steveville-Helium-Facility-46888201/)
+- [https://www.marketscreener.com/quote/stock/ROYAL-HELIUM-LTD-103712506/news/Royal-Helium-Provides-Update-onOperations-at-Steveville-Helium-Facility-46888201/](https://www.marketscreener.com/quote/stock/ROYAL-HELIUM-LTD-103712506/news/Royal-Helium-Provides-Update-onOperations-at-Steveville-Helium-Facility-46888201/)
+- [https://markets.ft.com/data/announce/full?dockey=600-202409161052PR_NEWS_USPRX____TO07257-1](https://markets.ft.com/data/announce/full?dockey=600-202409161052PR_NEWS_USPRX____TO07257-1)
+- [https://www.gasworld.com/story/desert-mountain-energy-begins-commercial-helium-production-innew-mexico/2144305.article/](https://www.gasworld.com/story/desert-mountain-energy-begins-commercial-helium-production-innew-mexico/2144305.article/)
+- [https://www.gasworld.com/story/desert-mountain-energy-begins-commercial-helium-production-in-new-mexico/2144305.article/](https://www.gasworld.com/story/desert-mountain-energy-begins-commercial-helium-production-in-new-mexico/2144305.article/)
+- [https://www.londonstockexchange.com/news-article/PLSR/financial-and-operating-resultsq1-2026/17477477](https://www.londonstockexchange.com/news-article/PLSR/financial-and-operating-resultsq1-2026/17477477)
+- [https://www.londonstockexchange.com/news-article/PLSR/financial-and-operating-results-q1-2026/17477477](https://www.londonstockexchange.com/news-article/PLSR/financial-and-operating-results-q1-2026/17477477)
+- [https://www.gasworld.com/story/helium-players-introduce-surcharges-as-qatar-shuts-gas-liquefaction/2173974.article/](https://www.gasworld.com/story/helium-players-introduce-surcharges-as-qatar-shuts-gas-liquefaction/2173974.article/)
+- [https://cen.acs.org/business/specialty-chemicals/Iran-war-threatens-global-helium/104/web/2026/03](https://cen.acs.org/business/specialty-chemicals/Iran-war-threatens-global-helium/104/web/2026/03)
+- [https://www.lexology.com/library/detail.aspx?g=2b79f381-ed0f-41a2-8c26-173ddeca7850](https://www.lexology.com/library/detail.aspx?g=2b79f381-ed0f-41a2-8c26-173ddeca7850)

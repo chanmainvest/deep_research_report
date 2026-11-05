@@ -1,8 +1,6 @@
 # Sports Betting Comparison
 
-Comparing Sports Betting Across Retail Shops,
-
-Online Sportsbooks, and Prediction Markets
+Comparing Sports Betting Across Retail Shops, Online Sportsbooks, and Prediction Markets
 
 ## Executive summary
 
@@ -446,41 +444,30 @@ Blockchain, stablecoins, and oracle infrastructure (prediction-market specific, 
 
 Polymarket describes collateralization in USDC.e (bridged USDC on Polygon), tokenized “Yes/No” shares, and resolution via UMA Optimistic Oracle.<sup>18</sup> Circle announced a partnership with Polymarket to transition from bridged USDC on Polygon to native USDC in coming months, illustrating the “stablecoin settlement layer” that prediction markets increasingly depend on.<sup>54</sup> UMA documentation explains “liveness”/challenge periods and notes that a “typical challenge period is two hours,” a key tradeoff between security and UX for oracle-based settlement.<sup>21</sup>
 
-Market relationships flowchart (venue and infrastructure interactions) flowchart TD
+## Market relationships (venue and infrastructure interactions)
 
-A[Sports events & outcomes<br/>(leagues, matches, stats)] --> B[Official/ market data<br/>+ integrity feeds]
-
-B --> C[Bookmakers & sportsbooks<br/>(retail + online)]
-
-B --> D[Prediction markets<br/>(event contracts)]
-
-C --> E[Retail betting shop / casino sportsbook]
-
-## C --> F[Online sportsbook apps/web]
-
-D --> G[Crypto-native markets<br/>(on-chain collateral, order book)] D --> H[CFTC-regulated exchanges<br/>(DCM rulebooks, clearing)]
-
-I[KYC / Age verification] --> C
-
-I --> D
-
-J[Geolocation compliance] --> F
-
-K[Payments & rails<br/>(cards/ACH/e-wallets/stablecoins)] --> C K --> D
-
-L[Settlement mechanism]
-
-L --> C
-
-L --> D
-
-M[Regulators]
-
-M --> E
-
-M --> F
-
-## M --> H
+```mermaid
+flowchart TD
+    A["Sports events & outcomes<br/>(leagues, matches, stats)"] --> B["Official/ market data<br/>+ integrity feeds"]
+    B --> C["Bookmakers & sportsbooks<br/>(retail + online)"]
+    B --> D["Prediction markets<br/>(event contracts)"]
+    C --> E["Retail betting shop / casino sportsbook"]
+    C --> F["Online sportsbook apps/web"]
+    D --> G["Crypto-native markets<br/>(on-chain collateral, order book)"]
+    D --> H["CFTC-regulated exchanges<br/>(DCM rulebooks, clearing)"]
+    I["KYC / Age verification"] --> C
+    I --> D
+    J["Geolocation compliance"] --> F
+    K["Payments & rails<br/>(cards/ACH/e-wallets/stablecoins)"] --> C
+    K --> D
+    L["Settlement mechanism"]
+    L --> C
+    L --> D
+    M["Regulators"]
+    M --> E
+    M --> F
+    M --> H
+```
 
 This diagram reflects that the same upstream data and compliance vendors can serve both sportsbooks and prediction markets, even though their settlement and pricing models differ.
 

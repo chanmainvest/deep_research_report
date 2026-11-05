@@ -1,8 +1,6 @@
 # Sphere Entertainment Holdings Deep Research Report
 
-Sphere Entertainment Holdings Deep Research
-
-Report
+Sphere Entertainment Holdings Deep Research Report
 
 ## Executive summary
 
@@ -232,65 +230,16 @@ For a venue-like business, those multiples are best interpreted as the market pr
 
 ## Peer comparison table
 
-Peers selected for comparability across live events/venues and experience-driven entertainment: Live Nation (LYV), MSG Entertainment (MSGE), TKO Group (TKO; premium live events), IMAX (IMAX; premium large-format experiential media), and Cinemark (CNK; venue operator). All multiples are as reported by StockAnalysis on the referenced pages (primarily April 2, 2026 closes).<sup>41</sup> Company
+Peers selected for comparability across live events/venues and experience-driven entertainment: Live Nation (LYV), MSG Entertainment (MSGE), TKO Group (TKO; premium live events), IMAX (IMAX; premium large-format experiential media), and Cinemark (CNK; venue operator). All multiples are as reported by StockAnalysis on the referenced pages (primarily April 2, 2026 closes).<sup>41</sup>
 
-Ticker
-
-Sphere Entertainment
-
-SPHR
-
-4.<sup>07</sup>
-
-27.<sup>27</sup>
-
-3.<sup>70</sup>
-
-LYV
-
-1.<sup>57</sup>
-
-20.<sup>12</sup>
-
-1.<sup>44</sup>
-
-MSGE
-
-3.<sup>83</sup>
-
-17.<sup>70</sup>
-
-2.<sup>81</sup>
-
-TKO Group
-
-TKO
-
-9.<sup>04</sup>
-
-31.<sup>10</sup>
-
-8.<sup>35</sup>
-
-IMAX
-
-IMAX
-
-5.<sup>16</sup>
-
-15.<sup>61</sup>
-
-4.<sup>82</sup>
-
-Cinemark
-
-CNK
-
-1.<sup>89</sup>
-
-10.<sup>85</sup>
-
-1.<sup>04</sup>
+| Company | Ticker | EV/Revenue (EV/Sales) | EV/EBITDA | P/S |
+| --- | --- | ---: | ---: | ---: |
+| Sphere Entertainment | SPHR | 4.07 | 27.27 | 3.70 |
+| Live Nation | LYV | 1.57 | 20.12 | 1.44 |
+| MSG Entertainment | MSGE | 3.83 | 17.70 | 2.81 |
+| TKO Group | TKO | 9.04 | 31.10 | 8.35 |
+| IMAX | IMAX | 5.16 | 15.61 | 4.82 |
+| Cinemark | CNK | 1.89 | 10.85 | 1.04 |
 
 Live Nation
 
@@ -330,19 +279,23 @@ Using StockAnalysis’ reported SPHR inputs (Revenue ~$1.22B, shares ~35.5M, net
 
 These outputs are not forecasts; they show how quickly SPHR can move if the market re-prices the “Sphere network” thesis up or down.
 
-## Mermaid flowchart of catalysts → outcomes flowchart LR
+## Catalysts → outcomes
 
-A[Sphere Experience demand\n(Wizard of Oz ticket cadence, pricing)] -->| Strong| B[Higher Sphere segment AOI\n& confidence in scalability] A -->|Weakens| C[Multiple compression\nEV/Sales ↓, EV/EBITDA ↓] D[Expansion execution\n(National Harbor approvals/incentives;\nAbu Dhabi structure)] -->|De-risked| E[Network-of-Spheres narrative strengthens\nLongduration growth multiple] D -->|Delays / unfavorable terms| C
-
-F[MSG Networks trend\n(subscriber declines, affiliate rates,\nrefinancing/ impairment risk)] -->|Stabilizes| G[Overhang fades\nlower risk premium] F -->|Deteriorates| H[Impairment / restructuring headlines\nrisk-off shift] I[Market structure\n(high short interest, high DTC)] -->|Positive surprise| J[Short squeeze / momentum extension]
-
-I -->|Negative surprise| K[Fast air-pocket down\nforced deleveraging] B --> E --> J
-
-C --> K
-
-H --> K
-
-G --> B
+```mermaid
+flowchart LR
+    A["Sphere Experience demand<br/>(Wizard of Oz ticket cadence, pricing)"] -->|Strong| B["Higher Sphere segment AOI<br/>& confidence in scalability"]
+    A -->|Weakens| C["Multiple compression<br/>EV/Sales ↓, EV/EBITDA ↓"]
+    D["Expansion execution<br/>(National Harbor approvals/incentives;<br/>Abu Dhabi structure)"] -->|De-risked| E["Network-of-Spheres narrative strengthens<br/>Longduration growth multiple"]
+    D -->|Delays / unfavorable terms| C
+    F["MSG Networks trend<br/>(subscriber declines, affiliate rates,<br/>refinancing/ impairment risk)"] -->|Stabilizes| G["Overhang fades<br/>lower risk premium"]
+    F -->|Deteriorates| H["Impairment / restructuring headlines<br/>risk-off shift"]
+    I["Market structure<br/>(high short interest, high DTC)"] -->|Positive surprise| J["Short squeeze / momentum extension"]
+    I -->|Negative surprise| K["Fast air-pocket down<br/>forced deleveraging"]
+    B --> E --> J
+    C --> K
+    H --> K
+    G --> B
+```
 
 ## Trade frameworks
 

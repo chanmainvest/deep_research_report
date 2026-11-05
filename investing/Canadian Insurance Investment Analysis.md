@@ -98,9 +98,15 @@ The “alternative exposure %” below is based on the most directly disclosed p
 
 Sun Life: (investment properties + other financial invested assets + other non-financial invested assets) ÷ invested assets.<sup>24</sup>
 
-Great-West: (mortgage loans + investment properties + equity-method holdings) ÷ portfolio investments (Q3 2025), as a proxy for less-liquid/private-market exposure (note: includes mortgages and “equity method,” which is not identical to private equity). 8 xychart-beta title "Private/Alternative Exposure (proxy) as % of Invested Assets" x-axis ["Manulife (ALDA %)", "Sun Life (Real assets+Funds %)", "Great-West (Private-ish proxy %)"]
+Great-West: (mortgage loans + investment properties + equity-method holdings) ÷ portfolio investments (Q3 2025), as a proxy for less-liquid/private-market exposure (note: includes mortgages and “equity method,” which is not identical to private equity).<sup>8</sup>
 
-y-axis "Percent" 0 --> 25 bar [13.4, 12.8, 19.8]
+```mermaid
+xychart-beta
+    title "Private/Alternative Exposure (proxy) as % of Invested Assets"
+    x-axis ["Manulife (ALDA %)", "Sun Life (Real assets+Funds %)", "Great-West (Private-ish proxy %)"]
+    y-axis "Percent" 0 --> 25
+    bar [13.4, 12.8, 19.8]
+```
 
 Manulife Financial long-term investor analysis
 
@@ -718,17 +724,23 @@ The upside is long-run return enhancement and diversification; the downside is g
 
 Sun Life appears “capital-strong” on LICAT and has a well-documented capital/ leverage framework, with sizeable 2025 capital returns (dividends and buybacks) alongside debt issuance.<sup>77</sup> Its alternative exposure is present but more embedded, so model risk shifts to understanding what sits inside “other financial invested assets” and associates/JVs.<sup>45</sup> A risk mitigant is the clarity around certain structured exposures (CLOs)—Sun Life’s maximum loss and tranche positioning disclosure is unusually helpful.<sup>5</sup> Great-West Lifeco’s filings highlight sustained capital returns (buybacks and dividend growth) and solid capital buffers, but also a sizable and traditional insurer investment book.<sup>78</sup> Its reinsurance/“capital solutions” business line (CRS) can be both an earnings driver and a capital absorber when new business grows, which the company itself cites as a driver of LICAT movement.<sup>64</sup> For long-term investors, the key is how prudently CRS growth is financed (capital intensity, retrocession strategy, pricing discipline) and how the broader group manages credit and interest-rate cycle risks.
 
-Mermaid timeline of recent capital actions and major moves timeline title Capital actions & notable transactions (2024–Feb 2026)
+Mermaid timeline of recent capital actions and major moves
 
-2024 : Manulife - Global Atlantic reinsurance transaction closed (effective Jan 1, 2024) and RGA Canada reinsurance transaction closed Apr 1, 2024 34 2025 : Manulife - RGA U.S. reinsurance transaction closed Jan 1, 2025; ALDA disclosed at 13.4% of invested assets 79
+```mermaid
+timeline
+    title Capital actions & notable transactions (2024–Feb 2026)
 
-2025 : Sun Life - Issued C$1.0B Series 2025-1 and C$1.0B Series 2025-2 subordinated debentures; executed C$1.707B share repurchases and paid C$1.975B dividends (2025)<sup>56</sup>
+    2024 : Manulife - Global Atlantic reinsurance transaction closed (effective Jan 1, 2024) and RGA Canada reinsurance transaction closed Apr 1, 2024 34
+    2025 : Manulife - RGA U.S. reinsurance transaction closed Jan 1, 2025; ALDA disclosed at 13.4% of invested assets 79
 
-2025 : Great-West - Repurchased and cancelled 13.29M shares for C$696M in first 9M 2025 60
+    2025 : Sun Life - Issued C$1.0B Series 2025-1 and C$1.0B Series 2025-2 subordinated debentures; executed C$1.707B share repurchases and paid C$1.975B dividends (2025)<sup>56</sup>
 
-2026-02-11 : Manulife - Declared 10.2% common dividend increase with Q4 2025 results 37
+    2025 : Great-West - Repurchased and cancelled 13.29M shares for C$696M in first 9M 2025 60
 
-2026-02-11 : Great-West - Increased quarterly dividend 10% to C$0.67; reported LICAT 128% and 2025 share repurchases of C$1.6B 66
+    2026-02-11 : Manulife - Declared 10.2% common dividend increase with Q4 2025 results 37
+
+    2026-02-11 : Great-West - Increased quarterly dividend 10% to C$0.67; reported LICAT 128% and 2025 share repurchases of C$1.6B 66
+```
 
 Primary source links (official / primary where possible)
 

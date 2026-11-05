@@ -286,23 +286,26 @@ Because there are no disclosed quantitative “AI productivity” metrics, and s
 
 The following flowchart expresses causal possibilities supported by citations (solid lines = directly stated; dashed = plausible inference consistent with disclosed trends).
 
+```mermaid
 flowchart TD
 
-A[AI / "intelligence tools" improve productivity\nand enable smaller teams] ->|Management states| B[Strategy: become "intelligence-native"\n& automate more work]
+A["AI / #quot;intelligence tools#quot; improve productivity<br/>and enable smaller teams"] -->|Management states| B["Strategy: become #quot;intelligence-native#quot;<br/>&amp; automate more work"]
 
-B -->|Management states| C[Workforce reduction: >40%\n(~10k -> <6k)] D[Gross profit rising + margins improving\n(2023->2025)] -.-> E[Operating leverage opportunity]
+B -->|Management states| C["Workforce reduction: &gt;40%<br/>(~10k -> &lt;6k)"]
+D["Gross profit rising + margins improving<br/>(2023->2025)"] -.-> E["Operating leverage opportunity"]
 
-## E -.-> C
+E -.-> C
 
-F[Org complexity / prior structure choices\n(Square vs Cash App, lending/BNPL complexity)] -.-> C
+F["Org complexity / prior structure choices<br/>(Square vs Cash App, lending/BNPL complexity)"] -.-> C
 
-G[Regulatory/contingency costs + restructuring history] -.-> H[Desire to simplify + reduce overhead]
+G["Regulatory/contingency costs + restructuring history"] -.-> H["Desire to simplify + reduce overhead"]
 
 H -.-> C
 
-C --> I[Near-term restructuring costs/risks\n(employee morale, execution risk)]
+C --> I["Near-term restructuring costs/risks<br/>(employee morale, execution risk)"]
 
-C --> J[Longer-term: higher margin targets\n& faster product velocity\nif executed well]
+C --> J["Longer-term: higher margin targets<br/>&amp; faster product velocity<br/>if executed well"]
+```
 
 Primary sources with links
 

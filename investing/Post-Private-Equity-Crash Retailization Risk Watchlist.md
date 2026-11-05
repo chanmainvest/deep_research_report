@@ -1,8 +1,6 @@
 # Post-Private-Equity-Crash Retailization Risk Watchlist
 
-Post-Private-Equity-Crash Retailization Risk
-
-Watchlist
+Post-Private-Equity-Crash Retailization Risk Watchlist
 
 ## Executive summary
 
@@ -450,59 +448,30 @@ High
 
 The chart below visualizes (subjectively) where each ranked item sits on complexity vs liquidity—a combination that often predicts misunderstanding and “surprise” behaviors under stress. Heuristic map of ranked trends: complexity vs liquidity (numbers = rank)
 
-Adoption timeline chart gantt dateFormat YYYY-MM title Plausible adoption windows (2026–2033) for retail product waves axisFormat %Y section Immediate (2026)
+## Adoption timeline chart
 
-1 Semi-liquid private markets funds
-
-3 Buffer/outcome ETFs
-
-4 Options-income ETFs
-
-5 Structured notes reboot
-
-6 RILAs / indexed annuities
-
-9 Leveraged single-stock ETFs
-
-12 Packaged 0DTE ecosystem
-
-:a1, 2026-01, 18M
-
-:a3, 2026-01, 24M
-
-:a4, 2026-01, 24M
-
-:a5, 2026-01, 24M
-
-:a6, 2026-01, 36M
-
-:a9, 2026-01, 18M
-
-:a12, 2026-01, 24M section 1–3 years (2026–2029)
-
-2 401(k) alternatives sleeves
-
-7 Retail secondaries/continuation exposure
-
-10 NAV-loan products
-
-11 CFOs / rated feeders
-
-13 Rebranded non-traded real-asset vehicles
-
-:b2, 2026-07, 30M
-
-:b7, 2026-07, 30M
-
-:b10, 2026-07, 30M
-
-:b11, 2026-07, 30M
-
-:b13, 2026-07, 30M section 3–7 years (2029–2033)
-
-8 Tokenized securities & fund shares
-
-:c8, 2029-01, 48M
+```mermaid
+gantt
+    title Plausible adoption windows (2026–2033) for retail product waves
+    dateFormat YYYY-MM
+    axisFormat %Y
+    section Immediate (2026)
+        1 Semi-liquid private markets funds :a1, 2026-01, 18M
+        3 Buffer/outcome ETFs :a3, 2026-01, 24M
+        4 Options-income ETFs :a4, 2026-01, 24M
+        5 Structured notes reboot :a5, 2026-01, 24M
+        6 RILAs / indexed annuities :a6, 2026-01, 36M
+        9 Leveraged single-stock ETFs :a9, 2026-01, 18M
+        12 Packaged 0DTE ecosystem :a12, 2026-01, 24M
+    section 1–3 years (2026–2029)
+        2 401(k) alternatives sleeves :b2, 2026-07, 30M
+        7 Retail secondaries/continuation exposure :b7, 2026-07, 30M
+        10 NAV-loan products :b10, 2026-07, 30M
+        11 CFOs / rated feeders :b11, 2026-07, 30M
+        13 Rebranded non-traded real-asset vehicles :b13, 2026-07, 30M
+    section 3–7 years (2029–2033)
+        8 Tokenized securities & fund shares :c8, 2029-01, 48M
+```
 
 Cross-cutting investor risks and likely regulatory pressure points A PE shock tends to expose the same structural weaknesses across many retail-facing “innovations,” even when wrappers differ.
 
@@ -538,14 +507,66 @@ Conflict-of-interest governance for continuation vehicles and secondaries sold t
 
 Tokenization: align UX disclosures with legal reality. The SEC’s tokenized securities statements emphasize federal securities laws apply and taxonomy matters.<sup>90</sup> Regulators should require that “tokenized” retail interfaces clearly disclose whether the investor owns the security, a security entitlement, or a contractual claim against an intermediary.
 
-navlistRecent reporting underpinning the
+## Additional sources
 
-2026
-
-“semi-liquid private credit contextturn0news51,turn3news47,turn7news47,turn4news51,turn0news49,turn2news50 stress”
-
-https://www.ft.com/content/22454850-a7da-4089-af17-a223fa11f31f https://www.ft.com/content/22454850-a7da-4089-af17-a223fa11f31f https://www.dol.gov/newsroom/releases/ebsa/ebsa20250812 https://www.dol.gov/newsroom/releases/ebsa/ebsa20250812 https://www.investor.gov/introduction-investing/general-resources/news-alerts/ alerts-bulletins/investor-bulletins/investor-bulletin-interval-funds 3 https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investorbulletin-interval-funds 5 https://www.morningstar.com/funds/how-largest-buffer-etf-providers-stack-up https://www.morningstar.com/funds/how-largest-buffer-etf-providers-stack-up https://www.investor.gov/introduction-investing/general-resources/news-alerts/alertsbulletins/investor-alerts/sec 6 https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenizedsecurities-012826-statement-tokenized-securities 7 https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenizedsecurities https://www.wsj.com/finance/investing/the-private-equity-maneuver-allowing-more-investors-tocash-out-93321e8d 8 https://www.wsj.com/finance/investing/the-private-equity-maneuver-allowing-more-investors-to-cash-out-93321e8d https://journals.law.harvard.edu/hblr/wp-content/uploads/sites/
-
-87/2025/11/04_HLB_15_3_Reddy699-756-1.pdf https://journals.law.harvard.edu/hblr/wp-content/uploads/sites/87/2025/11/04_HLB_15_3_Reddy699-756-1.pdf 10 https://www.moodys.com/web/en/us/insights/credit-risk/outlooks/private-credit-2026.html https://www.moodys.com/web/en/us/insights/credit-risk/outlooks/private-credit-2026.html 11 https://www.finra.org/rules-guidance/notices/22-08 https://www.finra.org/rules-guidance/notices/22-08 https://www.northerntrust.com/europe/insights-research/asset-servicing/a-suite/insights-hub/ evaluating-tender-offer-and-interval-funds-for-semi-liquid-access 13 https://www.northerntrust.com/europe/insights-research/asset-servicing/a-suite/insights-hub/evaluating-tender-offer-andinterval-funds-for-semi-liquid-access https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/ investor-bulletins-89 https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89 https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/information-letters/ 06-03-2020 https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/information-letters/06-03-2020 19 https://www.finra.org/rules-guidance/notices/12-03 https://www.finra.org/rules-guidance/notices/12-03 https://www.cboe.com/insights/posts/how-outcome-based-etfs-are-reshaping-investor-demand/ https://www.cboe.com/insights/posts/how-outcome-based-etfs-are-reshaping-investor-demand/ https://www.barrons.com/articles/goldman-acquires-active-etfs-innovator-capital-5d0c9fcb https://www.barrons.com/articles/goldman-acquires-active-etfs-innovator-capital-5d0c9fcb https://www.investor.gov/introduction-investing/general-resources/news-alerts/alertsbulletins/investor-bulletins-76 24 https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-76 26 https://www.etf.com/sections/features/jepi-vs-jepq-jpmorgan-covered-call-etfs https://www.etf.com/sections/features/jepi-vs-jepq-jpmorgan-covered-call-etfs 27 https://www.investopedia.com/generate-monthly-income-with-etfs-11740061 https://www.investopedia.com/generate-monthly-income-with-etfs-11740061 https://www.marketwatch.com/story/stifel-ordered-to-pay-132-million-for-allegedly-misleading-investoron-risky-structured-notes-5753cc03 30 https://www.marketwatch.com/story/stifel-ordered-to-pay-132-million-for-allegedly-misleading-investor-on-risky-structurednotes-5753cc03 https://www.limra.com/en/newsroom/news-releases/2026/limra-u.s.-retail-annuity-sales-top%24460-billion-in-2025-marking-fourth-year-of-record-sales/ 33 https://www.limra.com/en/newsroom/news-releases/2026/limra-u.s.-retail-annuity-sales-top-%24460-billion-in-2025-markingfourth-year-of-record-sales/ https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/2/private-equitysecondaries-fundraising-boosted-by-surge-in-deals-97715254 35 https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/2/private-equity-secondaries-fundraising-boostedby-surge-in-deals-97715254 36 https://eur-lex.europa.eu/eli/reg/2023/606/oj/eng https://eur-lex.europa.eu/eli/reg/2023/606/oj/eng https://www.cfainstitute.org/about/press-room/2025/continuation-funds-ethics-in-private-markets https://www.cfainstitute.org/about/press-room/2025/continuation-funds-ethics-in-private-markets https://www.sec.gov/newsroom/speeches-statements/peirce-121125-tokenization-trending-statementdivision-trading-markets-no-action-letter-related-dtcs-development 41 https://www.sec.gov/newsroom/speeches-statements/peirce-121125-tokenization-trending-statement-division-trading-marketsno-action-letter-related-dtcs-development 42 https://www.sec.gov/newsroom/speeches-statements/peirce-statement-tokenized-securities-070925 https://www.sec.gov/newsroom/speeches-statements/peirce-statement-tokenized-securities-070925 https://www.investopedia.com/now-you-can-easily-double-your-gamestop-stock-gains-orlosses-11721281 46 https://www.investopedia.com/now-you-can-easily-double-your-gamestop-stock-gains-or-losses-11721281 47 https://www.sec.gov/files/20230616-recommendation-single-stock-etfs-and-leveraged-etfs.pdf https://www.sec.gov/files/20230616-recommendation-single-stock-etfs-and-leveraged-etfs.pdf https://www.skadden.com/-/media/files/publications/2024/06/ the_rise_of_nav_financing_in_private_equity.pdf https://www.skadden.com/-/media/files/publications/2024/06/the_rise_of_nav_financing_in_private_equity.pdf
-
-54 56 https://www.mayerbrown.com/-/media/files/uploads/fund-finance/links-2/ mayerbrown_fundfinancethoughtleadershiponcollateralizedfundobligations.pdf https://www.mayerbrown.com/-/media/files/uploads/fund-finance/links-2/ mayerbrown_fundfinancethoughtleadershiponcollateralizedfundobligations.pdf https://structuredfinance.org/wp-content/uploads/2025/06/SFA-Research-Corner_Smoothing-theLumps_How-Collateralized-Fund-Obligations-Turn-Illiquid-Assets-Into-Private-Market-Access.pdf 55 https://structuredfinance.org/wp-content/uploads/2025/06/SFA-Research-Corner_Smoothing-the-Lumps_How-CollateralizedFund-Obligations-Turn-Illiquid-Assets-Into-Private-Market-Access.pdf https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/hopereasonable-price_customer-use-limit-orders-0dte-market 57 https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/hope-reasonableprice_customer-use-limit-orders-0dte-market https://www.marketwatch.com/story/popular-zero-day-options-saw-record-share-of-trading-volume-inmay-as-retail-traders-piled-in-8ecf7a5c 58 https://www.marketwatch.com/story/popular-zero-day-options-saw-record-share-of-trading-volume-in-may-as-retail-traderspiled-in-8ecf7a5c 59 https://www.cboe.com/insights/posts/the-state-of-the-options-industry-2025 https://www.cboe.com/insights/posts/the-state-of-the-options-industry-2025 60 https://wp.lancs.ac.uk/fofi2024/files/2024/04/FoFI-2024-146-Leander-Gayda.pdf https://wp.lancs.ac.uk/fofi2024/files/2024/04/FoFI-2024-146-Leander-Gayda.pdf https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estateinvestment-trusts-reits 63 https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits 65 https://www.sec.gov/files/reits.pdf https://www.sec.gov/files/reits.pdf https://www.sec.gov/about/divisions-offices/division-trading-markets/broker-dealers/staff-bulletinstandards-conduct-broker-dealers-investment-advisers-care-obligations 71 https://www.sec.gov/about/divisions-offices/division-trading-markets/broker-dealers/staff-bulletin-standards-conduct-brokerdealers-investment-advisers-care-obligations 82 https://www.sec.gov/files/rules/final/2016/33-10233.pdf https://www.sec.gov/files/rules/final/2016/33-10233.pdf https://www.sec.gov/resources-investors https://www.sec.gov/resources-investors https://www.sec.gov/newsroom/speeches-statements/speech-amy-starr-structured-products https://www.sec.gov/newsroom/speeches-statements/speech-amy-starr-structured-products
+- [https://www.ft.com/content/22454850-a7da-4089-af17-a223fa11f31f](https://www.ft.com/content/22454850-a7da-4089-af17-a223fa11f31f)
+- [https://www.dol.gov/newsroom/releases/ebsa/ebsa20250812](https://www.dol.gov/newsroom/releases/ebsa/ebsa20250812)
+- [https://www.investor.gov/introduction-investing/general-resources/news-alerts/](https://www.investor.gov/introduction-investing/general-resources/news-alerts/)
+- [https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investorbulletin-interval-funds](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investorbulletin-interval-funds)
+- [https://www.morningstar.com/funds/how-largest-buffer-etf-providers-stack-up](https://www.morningstar.com/funds/how-largest-buffer-etf-providers-stack-up)
+- [https://www.investor.gov/introduction-investing/general-resources/news-alerts/alertsbulletins/investor-alerts/sec](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alertsbulletins/investor-alerts/sec)
+- [https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec)
+- [https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenizedsecurities-012826-statement-tokenized-securities](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenizedsecurities-012826-statement-tokenized-securities)
+- [https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenizedsecurities](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenizedsecurities)
+- [https://www.wsj.com/finance/investing/the-private-equity-maneuver-allowing-more-investors-tocash-out-93321e8d](https://www.wsj.com/finance/investing/the-private-equity-maneuver-allowing-more-investors-tocash-out-93321e8d)
+- [https://www.wsj.com/finance/investing/the-private-equity-maneuver-allowing-more-investors-to-cash-out-93321e8d](https://www.wsj.com/finance/investing/the-private-equity-maneuver-allowing-more-investors-to-cash-out-93321e8d)
+- [https://journals.law.harvard.edu/hblr/wp-content/uploads/sites/](https://journals.law.harvard.edu/hblr/wp-content/uploads/sites/)
+- [https://journals.law.harvard.edu/hblr/wp-content/uploads/sites/87/2025/11/04_HLB_15_3_Reddy699-756-1.pdf](https://journals.law.harvard.edu/hblr/wp-content/uploads/sites/87/2025/11/04_HLB_15_3_Reddy699-756-1.pdf)
+- [https://www.moodys.com/web/en/us/insights/credit-risk/outlooks/private-credit-2026.html](https://www.moodys.com/web/en/us/insights/credit-risk/outlooks/private-credit-2026.html)
+- [https://www.finra.org/rules-guidance/notices/22-08](https://www.finra.org/rules-guidance/notices/22-08)
+- [https://www.northerntrust.com/europe/insights-research/asset-servicing/a-suite/insights-hub/](https://www.northerntrust.com/europe/insights-research/asset-servicing/a-suite/insights-hub/)
+- [https://www.northerntrust.com/europe/insights-research/asset-servicing/a-suite/insights-hub/evaluating-tender-offer-andinterval-funds-for-semi-liquid-access](https://www.northerntrust.com/europe/insights-research/asset-servicing/a-suite/insights-hub/evaluating-tender-offer-andinterval-funds-for-semi-liquid-access)
+- [https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/)
+- [https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-89)
+- [https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/information-letters/](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/information-letters/)
+- [https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/information-letters/06-03-2020](https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/information-letters/06-03-2020)
+- [https://www.finra.org/rules-guidance/notices/12-03](https://www.finra.org/rules-guidance/notices/12-03)
+- [https://www.cboe.com/insights/posts/how-outcome-based-etfs-are-reshaping-investor-demand/](https://www.cboe.com/insights/posts/how-outcome-based-etfs-are-reshaping-investor-demand/)
+- [https://www.barrons.com/articles/goldman-acquires-active-etfs-innovator-capital-5d0c9fcb](https://www.barrons.com/articles/goldman-acquires-active-etfs-innovator-capital-5d0c9fcb)
+- [https://www.investor.gov/introduction-investing/general-resources/news-alerts/alertsbulletins/investor-bulletins-76](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alertsbulletins/investor-bulletins-76)
+- [https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-76](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-76)
+- [https://www.etf.com/sections/features/jepi-vs-jepq-jpmorgan-covered-call-etfs](https://www.etf.com/sections/features/jepi-vs-jepq-jpmorgan-covered-call-etfs)
+- [https://www.investopedia.com/generate-monthly-income-with-etfs-11740061](https://www.investopedia.com/generate-monthly-income-with-etfs-11740061)
+- [https://www.marketwatch.com/story/stifel-ordered-to-pay-132-million-for-allegedly-misleading-investoron-risky-structured-notes-5753cc03](https://www.marketwatch.com/story/stifel-ordered-to-pay-132-million-for-allegedly-misleading-investoron-risky-structured-notes-5753cc03)
+- [https://www.marketwatch.com/story/stifel-ordered-to-pay-132-million-for-allegedly-misleading-investor-on-risky-structurednotes-5753cc03](https://www.marketwatch.com/story/stifel-ordered-to-pay-132-million-for-allegedly-misleading-investor-on-risky-structurednotes-5753cc03)
+- [https://www.limra.com/en/newsroom/news-releases/2026/limra-u.s.-retail-annuity-sales-top%24460-billion-in-2025-marking-fourth-year-of-record-sales/](https://www.limra.com/en/newsroom/news-releases/2026/limra-u.s.-retail-annuity-sales-top%24460-billion-in-2025-marking-fourth-year-of-record-sales/)
+- [https://www.limra.com/en/newsroom/news-releases/2026/limra-u.s.-retail-annuity-sales-top-%24460-billion-in-2025-markingfourth-year-of-record-sales/](https://www.limra.com/en/newsroom/news-releases/2026/limra-u.s.-retail-annuity-sales-top-%24460-billion-in-2025-markingfourth-year-of-record-sales/)
+- [https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/2/private-equitysecondaries-fundraising-boosted-by-surge-in-deals-97715254](https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/2/private-equitysecondaries-fundraising-boosted-by-surge-in-deals-97715254)
+- [https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/2/private-equity-secondaries-fundraising-boostedby-surge-in-deals-97715254](https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/2/private-equity-secondaries-fundraising-boostedby-surge-in-deals-97715254)
+- [https://eur-lex.europa.eu/eli/reg/2023/606/oj/eng](https://eur-lex.europa.eu/eli/reg/2023/606/oj/eng)
+- [https://www.cfainstitute.org/about/press-room/2025/continuation-funds-ethics-in-private-markets](https://www.cfainstitute.org/about/press-room/2025/continuation-funds-ethics-in-private-markets)
+- [https://www.sec.gov/newsroom/speeches-statements/peirce-121125-tokenization-trending-statementdivision-trading-markets-no-action-letter-related-dtcs-development](https://www.sec.gov/newsroom/speeches-statements/peirce-121125-tokenization-trending-statementdivision-trading-markets-no-action-letter-related-dtcs-development)
+- [https://www.sec.gov/newsroom/speeches-statements/peirce-121125-tokenization-trending-statement-division-trading-marketsno-action-letter-related-dtcs-development](https://www.sec.gov/newsroom/speeches-statements/peirce-121125-tokenization-trending-statement-division-trading-marketsno-action-letter-related-dtcs-development)
+- [https://www.sec.gov/newsroom/speeches-statements/peirce-statement-tokenized-securities-070925](https://www.sec.gov/newsroom/speeches-statements/peirce-statement-tokenized-securities-070925)
+- [https://www.investopedia.com/now-you-can-easily-double-your-gamestop-stock-gains-orlosses-11721281](https://www.investopedia.com/now-you-can-easily-double-your-gamestop-stock-gains-orlosses-11721281)
+- [https://www.investopedia.com/now-you-can-easily-double-your-gamestop-stock-gains-or-losses-11721281](https://www.investopedia.com/now-you-can-easily-double-your-gamestop-stock-gains-or-losses-11721281)
+- [https://www.sec.gov/files/20230616-recommendation-single-stock-etfs-and-leveraged-etfs.pdf](https://www.sec.gov/files/20230616-recommendation-single-stock-etfs-and-leveraged-etfs.pdf)
+- [https://www.skadden.com/-/media/files/publications/2024/06/](https://www.skadden.com/-/media/files/publications/2024/06/)
+- [https://www.skadden.com/-/media/files/publications/2024/06/the_rise_of_nav_financing_in_private_equity.pdf](https://www.skadden.com/-/media/files/publications/2024/06/the_rise_of_nav_financing_in_private_equity.pdf)
+- [https://www.mayerbrown.com/-/media/files/uploads/fund-finance/links-2/](https://www.mayerbrown.com/-/media/files/uploads/fund-finance/links-2/)
+- [https://structuredfinance.org/wp-content/uploads/2025/06/SFA-Research-Corner_Smoothing-theLumps_How-Collateralized-Fund-Obligations-Turn-Illiquid-Assets-Into-Private-Market-Access.pdf](https://structuredfinance.org/wp-content/uploads/2025/06/SFA-Research-Corner_Smoothing-theLumps_How-Collateralized-Fund-Obligations-Turn-Illiquid-Assets-Into-Private-Market-Access.pdf)
+- [https://structuredfinance.org/wp-content/uploads/2025/06/SFA-Research-Corner_Smoothing-the-Lumps_How-CollateralizedFund-Obligations-Turn-Illiquid-Assets-Into-Private-Market-Access.pdf](https://structuredfinance.org/wp-content/uploads/2025/06/SFA-Research-Corner_Smoothing-the-Lumps_How-CollateralizedFund-Obligations-Turn-Illiquid-Assets-Into-Private-Market-Access.pdf)
+- [https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/hopereasonable-price_customer-use-limit-orders-0dte-market](https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/hopereasonable-price_customer-use-limit-orders-0dte-market)
+- [https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/hope-reasonableprice_customer-use-limit-orders-0dte-market](https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/hope-reasonableprice_customer-use-limit-orders-0dte-market)
+- [https://www.marketwatch.com/story/popular-zero-day-options-saw-record-share-of-trading-volume-inmay-as-retail-traders-piled-in-8ecf7a5c](https://www.marketwatch.com/story/popular-zero-day-options-saw-record-share-of-trading-volume-inmay-as-retail-traders-piled-in-8ecf7a5c)
+- [https://www.marketwatch.com/story/popular-zero-day-options-saw-record-share-of-trading-volume-in-may-as-retail-traderspiled-in-8ecf7a5c](https://www.marketwatch.com/story/popular-zero-day-options-saw-record-share-of-trading-volume-in-may-as-retail-traderspiled-in-8ecf7a5c)
+- [https://www.cboe.com/insights/posts/the-state-of-the-options-industry-2025](https://www.cboe.com/insights/posts/the-state-of-the-options-industry-2025)
+- [https://wp.lancs.ac.uk/fofi2024/files/2024/04/FoFI-2024-146-Leander-Gayda.pdf](https://wp.lancs.ac.uk/fofi2024/files/2024/04/FoFI-2024-146-Leander-Gayda.pdf)
+- [https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estateinvestment-trusts-reits](https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estateinvestment-trusts-reits)
+- [https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits](https://www.investor.gov/introduction-investing/investing-basics/investment-products/real-estate-investment-trusts-reits)
+- [https://www.sec.gov/files/reits.pdf](https://www.sec.gov/files/reits.pdf)
+- [https://www.sec.gov/about/divisions-offices/division-trading-markets/broker-dealers/staff-bulletinstandards-conduct-broker-dealers-investment-advisers-care-obligations](https://www.sec.gov/about/divisions-offices/division-trading-markets/broker-dealers/staff-bulletinstandards-conduct-broker-dealers-investment-advisers-care-obligations)
+- [https://www.sec.gov/about/divisions-offices/division-trading-markets/broker-dealers/staff-bulletin-standards-conduct-brokerdealers-investment-advisers-care-obligations](https://www.sec.gov/about/divisions-offices/division-trading-markets/broker-dealers/staff-bulletin-standards-conduct-brokerdealers-investment-advisers-care-obligations)
+- [https://www.sec.gov/files/rules/final/2016/33-10233.pdf](https://www.sec.gov/files/rules/final/2016/33-10233.pdf)
+- [https://www.sec.gov/resources-investors](https://www.sec.gov/resources-investors)
+- [https://www.sec.gov/newsroom/speeches-statements/speech-amy-starr-structured-products](https://www.sec.gov/newsroom/speeches-statements/speech-amy-starr-structured-products)
