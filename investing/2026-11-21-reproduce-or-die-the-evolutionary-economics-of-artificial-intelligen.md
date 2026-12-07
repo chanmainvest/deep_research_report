@@ -6,6 +6,8 @@
 
 *Research date: November 21, 2026*
 
+![](2026-11-21-reproduce-or-die-cover.png)
+
 ## Executive Summary
 
 What if Wall Street is asking the wrong question about artificial intelligence?

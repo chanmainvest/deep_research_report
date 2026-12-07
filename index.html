@@ -326,10 +326,10 @@
       <input id="filter" type="search" placeholder="Search reports…" aria-label="Search reports">
       <div class="sort-controls">
         <select id="sort-by" aria-label="Sort reports by">
-          <option value="name">Name</option>
           <option value="date">Date</option>
+          <option value="name">Name</option>
         </select>
-        <button id="sort-order" type="button" aria-label="Toggle sort order" aria-pressed="false">Normal order</button>
+        <button id="sort-order" type="button" aria-label="Toggle sort order" aria-pressed="true">Reverse order</button>
       </div>
       <p class="count" id="count"></p>
     </div>
@@ -482,7 +482,7 @@
       }).concat(indexLink.getAttribute('href'))
     );
     var renderRequest = 0;
-    var reverseSort = false;
+    var reverseSort = true;
 
     function normalizeInlineMath(root) {
       var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
