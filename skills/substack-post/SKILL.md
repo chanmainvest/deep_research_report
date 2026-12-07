@@ -3,11 +3,17 @@ name: substack-post
 description: Post a Markdown article (tables, LaTeX equations, Mermaid charts) to Substack with playwright-cli. Use when the user asks to publish/post a .md report to Substack.
 ---
 
-# Posting a Markdown article to Substack with playwright-cli
+# Posting a Markdown article to Substack
 
 Worked example: `deep_research_report/investing/CoreWeave (CRWV) Options and Credit...md`,
 published to `hevangel.substack.com` (single publication, user is admin).
 Helper scripts from that run are in `scripts/` (paths inside are hard-coded to that run; adapt `src`, scratchpad paths).
+
+## Browser fallback
+
+Use an available Substack integration or supported browser tool when it can perform the required steps. If the browser service is unavailable or cannot complete the workflow, use `playwright-cli` as the backup where permitted by the active environment and user instructions. The CLI-specific steps below describe that path; keep the same draft review, publication, and email-confirmation requirements regardless of tool.
+
+On Windows, start with `playwright-cli open https://substack.com/sign-in --headed --persistent`. If its daemon cannot write to the existing Playwright profile because of sandbox permissions, request the appropriate execution approval and retry; do not copy credentials or bypass the sandbox. An existing persistent session may already be signed in. If login or verification is needed, have the user complete it.
 
 ## What Substack can and can't render
 | Markdown feature | Substack | What to do |
