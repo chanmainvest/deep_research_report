@@ -6,7 +6,7 @@
 
 *Research date: November 21, 2026*
 
-![](2026-11-21-reproduce-or-die-cover.png)
+![](2026-11-27-reproduce-or-die-cover.png)
 
 ## Executive Summary
 

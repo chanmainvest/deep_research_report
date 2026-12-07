@@ -4,7 +4,7 @@
 
 *Research date: December 6, 2026*
 
-![](2026-12-06-make-money-while-you-sleep-cover.png)
+![](2026-12-07-make-money-while-you-sleep-cover.png)
 
 
 Warren Buffett died peacefully on December 1, 2026, at the age of 96, Berkshire Hathaway announced that day. He had relinquished the chief executive role at the end of 2025, became chairman emeritus on September 18, 2026, and remained a Berkshire director. Even then, the company said explicitly that he would continue to offer his “judgment and perspective.” Less than three months later, he was gone.
