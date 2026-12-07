@@ -7,7 +7,7 @@ This repository is a curated collection of investing deep research reports gener
 ### 💰 [Investing](./investing/)
 Research into investment opportunities, market dynamics, and geopolitical factors affecting investment decisions.
 
-The Markdown (`.md`) files in `investing/` are the **source of truth**. Older PDF exports may sit alongside some of them but can be out of date. [`investing/README.md`](./investing/README.md) has the full index of every report.
+The Markdown (`.md`) files in `investing/` are the **source of truth**. [`investing/README.md`](./investing/README.md) has the full index of every report.
 
 **Recent reports:**
 - Make Money While You Sleep, but Never Let Your Judgment Sleep
