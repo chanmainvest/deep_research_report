@@ -1,10 +1,11 @@
 # Investing Research Reports
 Investment themes, markets, and geopolitical context explored via deep research. The Markdown (`.md`) files in this folder are the source of truth; any PDFs alongside them are older exports and may be out of date.
 ## Deep research report index
-101 reports.
+102 reports.
 ### Dated reports (newest first)
 | Report | Title | Date |
 |---|---|---|
+| [`2026-12-10-exploiting-passive-index-flows-economic-mechanisms-and.md`](./2026-12-10-exploiting-passive-index-flows-economic-mechanisms-and.md) | Exploiting Passive Index Flows: Economic Mechanisms and Retail Strategies | 2026-12-10 |
 | [`2026-12-07-make-money-while-you-sleep-but-never-let-your-judgment.md`](./2026-12-07-make-money-while-you-sleep-but-never-let-your-judgment.md) | Make Money While You Sleep, but Never Let Your Judgment Sleep | 2026-12-07 |
 | [`2026-11-27-reproduce-or-die-the-evolutionary-economics-of-artificial-intelligen.md`](./2026-11-27-reproduce-or-die-the-evolutionary-economics-of-artificial-intelligen.md) | Reproduce or Die: The Evolutionary Economics of Artificial Intelligence—and How Investors Can Profit Without Becoming Its Victims | 2026-11-27 |
 | [`2026-11-24-can-asset-light-profit-pools-pay-for-the-ai-infrastructure-boom.md`](./2026-11-24-can-asset-light-profit-pools-pay-for-the-ai-infrastructure-boom.md) | Can Asset-Light Profit Pools Economically Pay for the AI Infrastructure Boom? | 2026-11-24 |

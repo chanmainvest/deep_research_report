@@ -10,6 +10,7 @@ Research into investment opportunities, market dynamics, and geopolitical factor
 The Markdown (`.md`) files in `investing/` are the **source of truth**. [`investing/README.md`](./investing/README.md) has the full index of every report.
 
 **Recent reports:**
+- Exploiting Passive Index Flows: Economic Mechanisms and Retail Strategies
 - Make Money While You Sleep, but Never Let Your Judgment Sleep
 - Permissionless Chains, Permissioned DEXs, AMM Liquidity Provision, and the LP–Options Equivalence
 - CoreWeave (CRWV) Options and Credit: Deep-Research Relative-Value Report
@@ -33,4 +34,4 @@ Each report is generated through ChatGPT Pro's deep research mode, which provide
 
 ---
 
-*Last updated: 2026-12-06*
+*Last updated: 2026-12-10*
