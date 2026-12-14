@@ -27,6 +27,8 @@ has_transcript: true
 - Published: 2026-09-09
 - Audience: everyone
 
+![](2026-09-09-rmb-without-triffin-cover.png)
+
 ChatGPT Deep Research Report
 
 **Executive Summary**

@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-09-historical-bubbles-and-the-current-ai-boom-cover.png)
+
 ## Introduction
 
 Financial history is replete with speculative manias—periods when excitement over a new technology or market opportunity drives asset prices to unsustainable heights. From 19th-century railroads to 21st-century cryptocurrencies, bubbles often follow a similar script: a transformative innovation ignites euphoria, investors abandon caution amid “this time is different” narratives, valuations skyrocket, and eventually reality sets in with a painful crash. In the aftermath, a few strong companies or lasting innovations often remain, even as many speculators are ruined. This report reviews major historical bubbles in chronological order, distilling their phases, key players, market dynamics, and outcomes. We then compare those episodes to the current boom in artificial intelligence (AI), identifying parallels and differences in valuations, narratives, and adoption. Finally, we discuss which sectors might remain resilient if the AI bubble bursts, and suggest strategies for investors to participate in the AI revolution while mitigating downside risk. Tables are provided to summarize bubble timelines, performance, and post-bubble resilience for quick reference.

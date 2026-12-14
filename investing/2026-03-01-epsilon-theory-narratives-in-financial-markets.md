@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-03-01-epsilon-theory-narratives-in-financial-markets-cover.png)
+
 ## Introduction and Philosophical Foundation
 
 **Epsilon Theory** is a research publication and community founded by Dr. **Ben Hunt** in 2013, dedicated to examining markets **through the lens of narrative**. The name “Epsilon Theory” itself reflects its philosophical focus – in a regression model Y=β0+β1X+εY = \beta\_0 + \beta\_1 X + \varepsilonY=β0​+β1​X+ε, the term **“epsilon”** represents the unexplained error. Hunt argues that much of what drives investment performance is neither traditional alpha (stock-picking skill) nor beta (market exposure), but how one handles the **“epsilon” – the stories, crowd dynamics, and uncertainties that standard models treat as error**. In other words, Epsilon Theory posits that the *soft factors* we often ignore – investor narratives, popular beliefs, and memes – have tangible market impact.

@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2025-12-27-timber-paper-and-forestry-stocks-analysis-cover.png)
+
 ## Timber, Paper, and Forestry Stocks: Beyond WY & IP (and why the sector got smoked this year)
 
 *Not investment advice. Do your own research; consider your risk tolerance and time horizon.*

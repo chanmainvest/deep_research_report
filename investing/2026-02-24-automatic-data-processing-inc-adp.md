@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-02-24-automatic-data-processing-inc-adp-cover.png)
+
 ## **Executive summary**
 
 Automatic Data Processing, Inc. (ADP) is a scaled, compliance-critical “system-of-record + money-movement” platform in human capital management (HCM), with two reportable segments: Employer Services (core payroll/HCM, HR outsourcing, global solutions) and PEO Services (ADP TotalSource co-employment offering). ADP’s moat is anchored in (i) switching costs and long client lifetimes (management estimates ~13 years in Employer Services and ~6 years in PEO), (ii) trusted execution at extreme scale (over 1.1M clients; >42M workers paid across 140+ countries/territories), (iii) regulatory/compliance depth and “compliance-by-design” workflows, and (iv) a differentiated profit stream from client-fund interest (client funds “float”) that is structurally hard for smaller peers to replicate.

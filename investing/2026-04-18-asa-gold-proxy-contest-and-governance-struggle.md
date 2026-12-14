@@ -1,5 +1,7 @@
 # ASA Gold Proxy Contest and Governance Struggle
 
+![](2026-04-18-asa-gold-proxy-contest-and-governance-struggle-cover.png)
+
 ## Executive summary
 
 ASA Gold and Precious Metals Limited (“ASA Gold”; NYSE: ASA) is a Bermuda-domiciled closed-end fund focused on precious-metals and mining equities. A multi-year proxy fight and related litigation has largely been driven by a structural valuation problem typical of closed-end funds: ASA has traded at a persistent discount to NAV, most recently around -12.6% (Bloomberg data as of 03/30/2026), meaning closing the discount to 0% would mechanically imply ~+14.4% upside to the market price if NAV stayed constant.<sup>1</sup>

@@ -25,6 +25,8 @@ extra:
 - Published: 2026-03-06
 - Audience: everyone
 
+![](2026-03-06-fund-open-source-eda-cover.png)
+
 ChatGPT Deep Research
 
 ## **Executive summary**

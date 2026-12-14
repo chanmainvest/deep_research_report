@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-02-12-scorecard-public-pe-firms-pe-etfs-short-candidates-cover.png)
+
 ## Overview
 
 The private equity sector faces significant headwinds from a drought in exits, a potential turn in the credit cycle, and slower fundraising. The tabled scorecards below evaluate major public PE firms in the US and Canada, plus PE-focused ETFs, across key risk dimensions. Each entity is assessed on Exit Realization Sensitivity, Credit Cycle Risk, Fundraising/Fee Pressure, Valuation Metrics, Short Mechanics, Liquidity/Float, and Overall Thesis Alignment with a bearish 1–2 year outlook. Quantitative data (P/E, yields, short interest, etc.) are included alongside qualitative judgments.

@@ -4,6 +4,8 @@ Block Inc.’s AI-Attributed Workforce Reduction:
 
 Evidence Review Versus Alternative Explanations
 
+![](block-ai-layoff-analysis-cover.png)
+
 ## Executive summary
 
 Block’s CEO (Jack Dorsey) explicitly attributed the announced reduction of Block’s workforce (from “over 10,000” to “just under 6,000,” i.e., >4,000 people / ~40%) to what he called “intelligence tools,” arguing that a “significantly smaller team…can do more and do it better,” and that Block is intentionally becoming an “intelligence-native” company.<sup>1</sup>

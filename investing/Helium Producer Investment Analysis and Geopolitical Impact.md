@@ -4,6 +4,8 @@ Helium Producer Investment Analysis and
 
 Geopolitical Impact
 
+![](helium-producer-investment-analysis-cover.png)
+
 ## Executive summary
 
 Helium is a strategic, non-renewable industrial commodity with no substitute in ultra-low-temperature cryogenics (below roughly −256 °C, i.e., −429 °F). USGS emphasizes that nothing substitutes for helium in cryogenic applications requiring these temperatures, while some substitution is possible in welding, lifting gas, and certain diving mixes.<sup>1</sup>

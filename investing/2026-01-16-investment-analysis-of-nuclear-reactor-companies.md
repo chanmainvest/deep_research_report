@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-16-investment-analysis-of-nuclear-reactor-companies-cover.png)
+
 ## Major U.S. Nuclear Reactor Companies
 
 ### Westinghouse Electric Company (USA, Private)

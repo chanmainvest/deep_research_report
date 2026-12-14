@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-14-clearing-houses-in-global-financial-markets-cover.png)
+
 ## **1. History and Evolution of Clearing Houses**
 
 **Early Origins:** The concept of a *clearing house* dates back to the 18th century in banking. London merchants established one of the first clearing arrangements (the “London Clearing-House”) around the 1750s to reconcile and settle checks among banks. In the United States, the New York Clearing House was founded in 1853 as a bank-owned clearing association to net interbank obligations – even acting as a lender of last resort during panics before the Federal Reserve existed. These early systems arose to **reduce settlement risk and improve efficiency**, allowing financial institutions to trust that multilateral obligations would be honored without requiring each bilateral payment in gold or cash.

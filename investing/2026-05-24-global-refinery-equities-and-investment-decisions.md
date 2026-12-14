@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-05-24-global-refinery-equities-and-investment-decisions-cover.png)
+
 ## Executive Summary
 
 The refinery trade is **not too late**, but it has changed. The highest-conviction opportunity is no longer “buy any refiner because oil is up.” It is **buy complex refiners with resilient feedstock access, export optionality, strong balance sheets, and the ability to monetize diesel and jet dislocations even if crude volatility fades**. The best risk-adjusted large-cap ideas are **Marathon Petroleum** and **Valero**; the best mid-cap idea is **HF Sinclair**; the best small-cap idea is **PBF Energy, but only as a tactical/high-volatility position rather than a core long-term holding**. **Phillips 66** is investable but less pure as a refining expression. In Europe, **OMV** is the better value/income name; **Neste** is more of a turnaround/watchlist name than a pure war-risk refiner buy. In Asia, **Reliance** remains the highest-quality strategic benchmark, but it is not the cleanest listed vehicle for a refinery-only thesis because telecom and retail materially dilute the refining beta.

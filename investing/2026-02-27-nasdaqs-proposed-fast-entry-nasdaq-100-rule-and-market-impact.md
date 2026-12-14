@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-02-27-nasdaqs-proposed-fast-entry-nasdaq-100-rule-cover.png)
+
 ## **Executive summary**
 
 Nasdaq, as sponsor/administrator of the Nasdaq-100 Index (NDX), has launched a February 2026 public consultation proposing several methodology changes designed to (a) make the index incorporate mega-cap new Nasdaq listings faster, and (b) reduce “ad-hoc” intra-quarter maintenance events that create operational and trading frictions for passive managers.

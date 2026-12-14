@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-02-15-thomson-reuters-products-services-business-analysis-cover.png)
+
 ## **Business Segments & Revenue Breakdown**
 
 Thomson Reuters is an information services powerhouse with three core **business segments** often dubbed the “Big 3”: **Legal Professionals**, **Corporates**, and **Tax & Accounting Professionals**. These core segments collectively contribute the vast majority of the company’s revenue – about **82% of total revenues** as of late 2025. In Q4 2025, for example, the Legal Professionals segment alone generated **$738 million** (roughly ~37% of total revenue, making it the largest segment). The Corporates segment contributed **$496 million** (~25%), and the Tax, Audit & Accounting segment added **$414 million** (~21%). **Reuters News** and a smaller **Global Print** division make up the rest (~18% combined). Reuters News contributed about **$202 million** in Q4 2025 (~10% of total revenue), bolstered by content licensing deals, while Global Print (physical publications of legal/tax materials) was around **$151 million** (~7-8%, and declining as expected in the digital age).

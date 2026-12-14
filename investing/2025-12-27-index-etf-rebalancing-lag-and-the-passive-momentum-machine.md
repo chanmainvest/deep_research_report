@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2025-12-27-index-etf-rebalancing-lag-cover.png)
+
 ## Rebalancing Effects: Index Additions, Deletions, and Performance Lag
 
 When a major stock index changes its constituents, index-tracking funds (passive mutual funds and ETFs) are forced to adjust their portfolios – buying newly added stocks and selling those removed. Research shows that these index rebalancing trades often occur only after significant price moves have already happened, implying that index funds **“buy high and sell low.”** In other words, the market tends to anticipate index changes, and by the time index ETFs trade, much of the price impact has already occurred. This creates a performance lag: stocks being added to an index usually **outperform ahead of the inclusion**, whereas those being deleted **underperform ahead of the removal**, and **both groups then reverse course afterward**.

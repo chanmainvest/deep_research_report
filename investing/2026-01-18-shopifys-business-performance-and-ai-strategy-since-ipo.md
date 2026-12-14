@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-18-shopifys-business-performance-and-ai-strategy-cover.png)
+
 ## Financial Performance Trajectory (2015–2024)
 
 **Revenue Growth:** Shopify’s growth since its 2015 IPO has been explosive. Annual revenues surged from **$205 million in 2015** to **$8.88 billion in 2024**, a compound growth rate above 60%. This trajectory reflects nearly continuous double- or triple-digit growth in the early years (95% in 2015, 90% in 2016), moderating to still-robust rates in recent years. Notably, the COVID-19 e-commerce boom drove an **85.6% jump in 2020** (to $2.93B) followed by **57.4% growth in 2021**. Growth then normalized to ~21% in 2022 before reaccelerating to ~26% in 2023–2024 as Shopify refocused on core operations.

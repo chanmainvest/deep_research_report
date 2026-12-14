@@ -28,6 +28,8 @@ has_transcript: true
 
 ChatGPT Pro Deep Research
 
+![](2026-07-21-capital-cycle-theory-cover.png)
+
 ## Executive Summary
 
 Capital cycle theory is best understood not as a single canonical academic theorem, but as a supply-side investment framework for understanding how capital inflows and outflows change industry structure, competitive intensity, profitability, and eventually investment returns. In its modern form, it was popularized by Marathon Asset Management and Edward Chancellor through reports written from the 1990s onward, collected first in *Capital Account* in 2004 and then more fully in *Capital Returns* in 2015. Chancellor’s formulation is explicit: high returns attract capital, new investment expands capacity, competition intensifies, and returns fall; conversely, low returns drive exit, reduced capacity, and eventual recovery. Chancellor also directly links the cycle to Schumpeterian “creative destruction,” though the capital-cycle lens is more investor-facing and more focused on supply response than on innovation alone.

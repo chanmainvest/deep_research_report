@@ -4,6 +4,8 @@ Original report saved in ChatGPT Library: 2026-08-12 Archive PDF prepared: Novem
 
 Archive fidelity. The analysis below reproduces the available original research text, with page layout and wide-table presentation adjusted for print. It has not been re-verified using November 2026 financial or market data; consult source disclosures before trading.
 
+![](2026-08-12-digital-realty-and-equinix-cover.png)
+
 ## Executive conclusion
 
 Taking Jim Chanos’s critique as you summarized it, there is a real and important accounting/economic issue underneath his argument, but “they are cooking the books” goes substantially further than the evidence supports.

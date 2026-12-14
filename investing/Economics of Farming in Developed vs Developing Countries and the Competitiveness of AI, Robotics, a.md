@@ -4,6 +4,8 @@ Economics of Farming in Developed vs Developing
 
 Countries and the Competitiveness of AI, Robotics, and Controlled-Environment Agriculture
 
+![](economics-of-farming-cover.png)
+
 ## Executive summary
 
 Conventional (open-field) agriculture in developed economies tends to be capital- and input-intensive (machinery, fertilizer/chemicals, paid services) and often carries a large implicit or explicit land cost (cash rent or opportunity cost), while developing-economy smallholder systems are typically more laborintensive and operate under tighter capital constraints, with lower cash wages but often weaker infrastructure (cold chain, logistics, reliable power).<sup>1</sup>

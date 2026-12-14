@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-04-03-us-corn-market-and-cme-corn-futures-trading-cover.png)
+
 # Understanding the US Corn Market: Fundamentals, Futures, and Geopolitical Risk
 
 ## Executive summary

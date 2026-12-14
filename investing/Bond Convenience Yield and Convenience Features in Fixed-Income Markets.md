@@ -4,6 +4,8 @@ Bond Convenience Yield and Convenience
 
 Features in Fixed-Income Markets
 
+![](bond-convenience-yield-cover.png)
+
 ## Executive summary
 
 “Bond convenience” is best understood as the set of non-cash-flow benefits (“convenience features”) that some bonds provide to investors and intermediaries—benefits that can make investors willing to accept lower yields (higher prices) than would be implied by cash flows and default risk alone. In modern markets these benefits are tightly linked to liquidity, collateral usefulness (repo/derivatives margin/ clearing), regulatory treatment (HQLA and capital rules), settlement infrastructure, and tax treatment. Empirically, these features generate a measurable convenience yield (or convenience premium): a yield reduction relative to a comparable but less “convenient” asset.<sup>1</sup> Key takeaways:

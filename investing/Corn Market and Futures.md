@@ -2,6 +2,8 @@
 
 US Corn Market and CME Corn Futures Trading
 
+![](corn-market-and-futures-cover.png)
+
 ## Executive summary
 
 US corn remains one of the world’s largest, most industrialized agricultural markets, with demand anchored by livestock feed, fuel ethanol (and its co-products), and exports—each reacting differently to weather, policy, energy prices, and macro conditions. USDA’s WASDE framework is the canonical “balance sheet” for production, use, stocks, and season-average farm price expectations.<sup>1</sup> On the derivatives side, CBOT Corn futures (Globex: ZC) are standardized, physically deliverable contracts governed by the CBOT Rulebook. Their structure (5,000 bushels, ¼¢/bu tick, specific delivery months, delivery rules, and expiration mechanics) makes them suitable both for commercial hedging and for speculative/relative-value trading, but also exposes traders to leverage, margin calls, and event-driven volatility (often concentrated around USDA releases and weather).<sup>2</sup> Nonfood uses are not a niche: ethanol alone converts large volumes of corn into liquid fuel and feed coproducts, with a commonly cited engineering rule-of-thumb of ~2.8 gallons of ethanol per bushel of corn, plus distillers grains and other co-products.<sup>3</sup> Corn’s industrial footprint extends to sweeteners (including HFCS), starches, and a long tail of specialty products.

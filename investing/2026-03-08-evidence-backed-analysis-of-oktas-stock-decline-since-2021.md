@@ -25,6 +25,8 @@ extra:
 - Published: 2026-03-08
 - Audience: everyone
 
+![](2026-03-08-evidence-backed-analysis-of-oktas-stock-decline-cover.png)
+
 ChatGPT Deep Research
 
 ## **Quantifying the drawdown and key inflection points**

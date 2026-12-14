@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2025-12-30-sabre-corporation-financial-and-strategic-analysis-cover.png)
+
 ## 1. Financial Performance
 
 **FY 2024 (Full Year):** Sabre’s full-year 2024 results showed modest growth and improved profitability. Revenue reached **$3.03 billion** (up 4% year-on-year) with an operating income of **$286 million** (versus just $47 million in 2023). Cost reductions and a tech transformation (migration off mainframes and to cloud) drove a significant **8 percentage point improvement in operating margin**. Net loss narrowed to **$279 million** for 2024, much improved from a $542 million loss in 2023. Importantly, **Adjusted EBITDA** grew to **$517 million** for 2024 (vs $337 million in 2023), reflecting healthier core operations. Free cash flow was nearly breakeven at **–$14 million** for the year, better than –$31 million in 2023. These results indicate **strengthening financial performance** in 2024, with revenue recovery and cost control yielding positive EBITDA and operating income, although Sabre still recorded a net loss for the full year.

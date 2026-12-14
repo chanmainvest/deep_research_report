@@ -4,6 +4,8 @@ Original report saved in ChatGPT Library: 2026-08-07 Archive PDF prepared: Novem
 
 Archive fidelity. The analysis below reproduces the available original research text, with page layout and wide-table presentation adjusted for print. It has not been re-verified using November 2026 financial or market data; consult source disclosures before trading.
 
+![](2026-08-14-finding-and-valuing-mining-companies-cover.png)
+
 ## Executive summary
 
 NI 43-101 technical reports and SEC Regulation S-K Subpart 1300 technical report summaries are the best public starting points for reconstructing the geology, mine plan, capital requirements, operating economics and principal risks of publicly traded mining assets. They are technical-disclosure documents, however, rather than audited forecasts, fairness opinions or valuations of the issuing corporation. The correct analytical sequence is therefore:

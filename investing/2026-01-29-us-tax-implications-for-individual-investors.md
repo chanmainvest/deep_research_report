@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-29-us-tax-implications-for-individual-investors-cover.png)
+
 **Overview:** This comprehensive guide covers how different investments are taxed, key IRS rules, account types (including the new “Trump account”), tax-efficient investing strategies, and how tax laws influence market behavior. Short, clear sections and tables are used for easy reference. Citations to IRS publications and tax code provisions are provided throughout.
 
 ## **Investment Types and Their Tax Treatment**

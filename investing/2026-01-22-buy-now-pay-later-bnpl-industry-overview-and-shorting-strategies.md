@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-22-buy-now-pay-later-bnpl-industry-cover.png)
+
 ## 1. BNPL Industry Overview: Growth, Market Size, and Regulation
 
 **Rapid Growth and Market Size:** The BNPL industry has expanded **exponentially in recent years**, especially during and after the COVID-19 pandemic. In the United States alone, **total BNPL spending is projected to reach about $80.8 billion in 2024, up 12.3% year-over-year**. Globally, BNPL now accounts for a noticeable share of consumer payments – for example, **short-term installment loans financed roughly 6% of U.S. e-commerce sales in 2024 (up from just 2% in 2020)**, reflecting how quickly BNPL has gone from niche to mainstream. The user base has grown in tandem: an estimated **93.3 million U.S. consumers will use BNPL services in 2024**, with usage still rising through 2027 (though growth is expected to **taper as competition increases**). Surveys indicate **over one-quarter of Americans have tried BNPL**, and usage is particularly high among younger shoppers (e.g. around 41% of Gen Z consumers have used BNPL). This surge is driven by BNPL’s appeal as an *interest-free* or low-cost way to spread payments, especially as consumers seek alternatives to traditional credit cards.

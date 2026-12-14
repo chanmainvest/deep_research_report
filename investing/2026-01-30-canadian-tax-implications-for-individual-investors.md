@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-30-canadian-tax-implications-for-individual-investors-cover.png)
+
 **Updated as of 2026:** This report provides a comprehensive overview of how various investments are taxed in Canada, along with rules, strategies, and account considerations. We cover different investment types, how income and gains are taxed, the features of taxable vs registered accounts, international investing issues, key tax rules/restrictions, tax-efficient investing tactics, seasonal market impacts, and currency considerations. All information is based on current Canadian tax law and Canada Revenue Agency (CRA) guidelines.
 
 ## **1. Investment Types and Their Tax Treatment**

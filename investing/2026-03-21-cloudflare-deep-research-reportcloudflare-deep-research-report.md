@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-03-21-cloudflare-deep-research-report-cover.png)
+
 ## **Executive summary**
 
 Cloudflare has evolved from a reverse-proxy CDN and DNS provider into a broad “connectivity cloud” platform that blends application delivery (CDN/cache, DNS, load balancing) with security (WAF/WAAP, bot management, DDoS), developer compute (Workers, Workers AI), data services (R2 object storage and an emerging analytics stack), and enterprise network security (Zero Trust / SASE, Magic Transit). Its technical strategy is to run a consistent service stack close to users across a very large Anycast edge network, with centralized configuration (“control plane”) and a globally distributed traffic-processing layer (“data plane”). Cloudflare’s own resilience documentation explicitly frames the architecture as a control plane + data plane separation, where policies are replicated to the edge so the data plane can remain operational even if connectivity to the control plane is impaired.

@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-06-08-ssr-mining-investment-review-cover.png)
+
 ## Executive Summary
 
 **Recommendation: Hold, with a positive bias and a preference to buy only on weakness.** The core bullish case on SSR Mining is now much easier to see than it was a year ago: the company has reoriented toward the Americas, cleaned up its balance sheet, added a very cash-generative U.S. asset in CC&V, is monetizing its highest-risk Turkish exposures, and is returning capital through a large buyback rather than stretching into new capex-heavy growth. In the first quarter of 2026, SSR reported revenue of $581.8 million, net income attributable to shareholders from continuing operations of $252.5 million, operating cash flow from continuing operations of $299.6 million, free cash flow from continuing operations of $210.8 million, cash of $634.1 million, and no significant long-term debt outstanding after the convertible note conversion and redemption. The pending sale of the 80% Çöpler stake for $1.5 billion in cash, expected before the end of the third quarter of 2026, is the biggest single de-risking event in the story.

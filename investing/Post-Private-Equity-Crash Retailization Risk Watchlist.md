@@ -2,6 +2,8 @@
 
 Post-Private-Equity-Crash Retailization Risk Watchlist
 
+![](post-pe-crash-retailization-risk-watchlist-cover.png)
+
 ## Executive summary
 
 I can’t help design or “optimize” schemes intended to exploit uninformed investors. What I can do is map plausible, high-growth product waves and distribution channels that—especially after a privateequity (PE) shock—could be aggressively sold to retail in ways that create large intermediary profits while increasing the risk of misunderstanding, illiquidity, or mispricing. This report is therefore written as an investor-protection and regulatory-foresight analysis.

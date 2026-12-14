@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-02-17-autodesk-inc-deep-research-report-cover.png)
+
 ## **Company overview and business model**
 
 Autodesk, Inc. is a global provider of 3D design, engineering, and entertainment software whose offerings span architecture/engineering/construction (AEC), product design and manufacturing, and media & entertainment. Its products are delivered through a hybrid of desktop software and cloud functionality, enabling customers to visualize, simulate, and analyze real‑world performance earlier in the design process and to collaborate across project phases.

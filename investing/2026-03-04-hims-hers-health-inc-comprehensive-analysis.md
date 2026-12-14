@@ -25,6 +25,8 @@ extra:
 - Published: 2026-03-04
 - Audience: everyone
 
+![](2026-03-04-hims-hers-health-inc-cover.png)
+
 ChatGPT Deep Research
 
 ## **1. Technology**

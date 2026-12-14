@@ -2,6 +2,8 @@
 
 Sphere Entertainment Holdings Deep Research Report
 
+![](sphere-entertainment-holdings-cover.png)
+
 ## Executive summary
 
 Sphere Entertainment Co.’s publicly traded security is Class A common stock on the NYSE under ticker SPHR (the company’s Form 8-K explicitly lists “Class A Common Stock — SPHR — New York Stock Exchange”).<sup>1</sup>

@@ -29,6 +29,8 @@ has_transcript: true
 
 ChatGPT Pro Deep Research
 
+![](2026-09-07-the-economic-fence-around-autonomous-agi-cover.png)
+
 **Executive summary**
 
 Your question becomes much sharper if we stop asking, “Which company will have the smartest AI?” and instead ask:

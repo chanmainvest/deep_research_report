@@ -1,5 +1,7 @@
 # Gaming Equities: The Attention Economy Reset - 2026 Sector Initiation
 
+![](gaming-equities-attention-economy-reset-cover.png)
+
 ### PM-Level Answer
 
 Do not buy “gaming” as one industry.

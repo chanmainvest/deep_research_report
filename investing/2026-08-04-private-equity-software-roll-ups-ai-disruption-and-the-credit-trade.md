@@ -28,6 +28,8 @@ has_transcript: true
 
 ChatGPT Pro Deep Research
 
+![](2026-08-04-private-equity-software-roll-ups-cover.png)
+
 ## Executive conclusion
 
 Your thesis is directionally correct, but the most profitable formulation is not:

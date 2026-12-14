@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2025-12-26-energy-stocks-analysis-cover.png)
+
 Below is a concise, fact‑based comparison of **Exxon Mobil (XOM)** and **Chevron (CVX)** that answers your specific questions—and a shortlist of other large energy names worth a look.
 
 ---

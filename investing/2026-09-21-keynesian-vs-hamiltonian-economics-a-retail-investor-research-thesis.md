@@ -28,6 +28,8 @@ has_transcript: true
 
 ChatGPT Deep Research
 
+![](2026-09-21-keynesian-vs-hamiltonian-economics-cover.png)
+
 ## Executive summary
 
 **Core thesis:** Keynesian and Hamiltonian economics are better understood as **two different dimensions of economic policy rather than mutually exclusive schools**. Keynesian policy asks how to keep actual output and employment close to an economy’s existing productive capacity when private demand weakens. Hamiltonian policy asks how the state can **expand, redirect, secure, and technologically upgrade that productive capacity over many years**. Keynes’s theory of effective demand explicitly allows equilibrium below full employment; Hamilton’s program linked public credit, national finance, manufacturing, and strategic economic independence.

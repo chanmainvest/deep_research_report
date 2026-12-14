@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-02-10-investing-by-global-asset-share-cover.png)
+
 ## **Introduction**
 
 Traditional investment performance metrics focus on **nominal returns** – how many more dollars an investment is worth over time. But a rising dollar value alone doesn’t guarantee an investor’s *relative* wealth has grown. If the **global investable market** (the “total pie” of assets worldwide) is growing even faster, one’s share of that pie could shrink despite nominal gains. This report introduces a new performance metric based on an investor’s **percentage share of the global investable market**. By tracking the fraction of world assets one owns, investors can assess whether their wealth is truly growing in *real* terms relative to the global economic pie. We will define the global investable market, identify data sources for its size, outline how to calculate an investor’s share (accounting for dividends, interest, and reinvestment), and demonstrate the concept with a detailed example. Finally, we compare this **“asset share” metric** to traditional dollar-value metrics to illustrate why focusing on asset share better reflects **real relative wealth** and progress.

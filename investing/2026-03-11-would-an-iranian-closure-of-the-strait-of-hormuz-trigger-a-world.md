@@ -4,6 +4,8 @@ Would an Iranian Closure of the Strait of Hormuz
 
 Trigger a Worldwide Recession?
 
+![](2026-03-11-would-an-iranian-closure-of-the-strait-of-hormuz-cover.png)
+
 ## Executive summary
 
 A full, sustained closure of the Strait of Hormuz would constitute one of the largest plausible energysupply disruptions in modern history because the Strait is the outlet for ~20 million barrels per day (mb/d) of crude oil, condensate, and refined products in recent years and the single biggest maritime chokepoint for oil by volume. In 2025 specifically, the International Energy Agency (IEA) estimates 19.87 mb/d of oil exports (14.95 mb/d crude+condensates and 4.93 mb/d products) transited the Strait.<sup>1</sup> Even if Saudi Arabia and the UAE maximized bypass pipelines, only a minority of those flows could be rerouted. The IEA estimates 3.5–5.5 mb/d of available alternative export capacity (Saudi East-West/ Petroline and the UAE’s Abu Dhabi Crude Oil Pipeline to Fujairah), and it stresses that logistics to sustain rerouting at the top end are not fully proven.<sup>2</sup> EIA analysis is even more conservative for “effective unused” bypass capacity (≈2.6 mb/d) in the event of disruption.<sup>3</sup> A complete closure therefore implies an immediate physical export shortfall on the order of ~14–17 mb/d after the initial ramp-up of bypass routes (central estimate ~15 mb/d), with additional severe refined-product dislocations (because most bypass capacity is crude-focused).<sup>4</sup>

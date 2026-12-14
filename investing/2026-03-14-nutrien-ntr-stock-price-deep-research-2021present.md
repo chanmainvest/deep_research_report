@@ -2,6 +2,8 @@
 
 Nutrien (NTR) Stock Price Deep Research 2021–Present
 
+![](2026-03-14-nutrien-ntr-stock-price-deep-research-cover.png)
+
 ## Executive summary
 
 Nutrien’s sharp 2022 surge was primarily a commodity-cycle + geopolitics story: fertilizer prices (especially potash) spiked into 2022 amid already-tight supply chains and then the Russia–Ukraine war amplified fears of shortages, sanctions, and disrupted trade flows. Nutrien’s own disclosures in early 2022 emphasized strong crop economics, tight nutrient supply, and the company’s capacity flexibility (notably in potash), alongside aggressive cash returns (dividends and buybacks) and sharply higher earnings/EBITDA guidance.<sup>1</sup>

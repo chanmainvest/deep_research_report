@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2025-12-27-is-taiwan-0050-etf-cover.png)
+
 ## **Overview**
 
 **Taiwan 0050 ETF (0050.TW)** tracks the Taiwan 50 Index (the 50 largest companies on the TWSE) and is heavily concentrated in TSMC (~50% weighting). **70/30 TSMC + Treasuries Portfolio** is a hypothetical portfolio with 70% in TSMC stock (2330.TW) and 30% in U.S. Treasury bonds (proxied by intermediate-duration Treasury ETF, e.g. IEF). All returns below are **USD-based total returns** (dividends reinvested, and local TWD returns converted to USD). This comparison highlights the **TSMC-driven outperformance** of the concentrated portfolio, versus the broader market ETF, as well as differences in volatility and drawdowns.

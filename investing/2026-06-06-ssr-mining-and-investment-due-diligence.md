@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-06-06-ssr-mining-and-investment-due-diligence-cover.png)
+
 ## Executive Summary
 
 I interpret “SSR” here as **Strategic Super Reserve**, the Solana token tracked by CoinGecko under ticker **SSR**. It is **not** its own blockchain or proof-of-work coin; it is a **Solana SPL token** associated with EnigmaFund, the project’s DTFs, and the MultiHopper routing product. The official site also says the “Barron Trumpfeather” layer is parody, and CoinGecko classifies SSR as a meme / PolitiFi / [Pump.fun](http://pump.fun/) ecosystem asset. Data in this report reflect the latest publicly accessible information I reviewed as of **May 21, 2026** in America/Vancouver.

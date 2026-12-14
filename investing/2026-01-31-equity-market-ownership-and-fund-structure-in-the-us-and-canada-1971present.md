@@ -25,6 +25,8 @@ extra:
 - Published: 2026-01-31
 - Audience: everyone
 
+![](2026-01-31-equity-market-ownership-and-fund-structure-cover.png)
+
 ChatGP Pro Deep Research
 
 ## **Introduction**

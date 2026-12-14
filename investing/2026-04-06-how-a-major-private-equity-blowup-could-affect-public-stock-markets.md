@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-04-06-how-a-major-private-equity-blowup-cover.png)
+
 ## Executive summary
 
 A big private equity (PE) shock can spill into public stock markets even if PE fund stakes are not widely redeemable and even if “wealthy investors” own a meaningful share. The logic that “PE losses won’t force broad public equity sell‑offs” is only partly right.

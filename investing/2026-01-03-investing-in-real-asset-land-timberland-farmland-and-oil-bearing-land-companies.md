@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-03-investing-in-real-asset-land-cover.png)
+
 ## Overview
 
 Investing in companies that **directly own land** – whether forest, farm, or oil-rich land – can provide exposure to tangible *real assets* that often act as inflation hedges. Below we present a comprehensive list of publicly traded U.S. and Canadian companies (large-cap and small-cap) that *own* significant land in these categories (excluding firms that primarily lease land). For each company, we note the ticker, exchange, market cap, land type, summary of land holdings, and revenue sources. We then discuss valuation metrics and considerations for timberland, farmland, and oil land assets.

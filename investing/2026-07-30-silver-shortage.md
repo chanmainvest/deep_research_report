@@ -28,6 +28,8 @@ has_transcript: true
 
 ChatGPT Pro Deep Research
 
+![](2026-07-30-silver-shortage-cover.png)
+
 ## Physical Silver in Warehouses (Inventory Supply)
 
 The major trading hubs keep **physical silver inventories in vaults** to back futures contracts and OTC trades. These stocks are a critical part of supply for delivery:

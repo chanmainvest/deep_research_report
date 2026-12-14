@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-23-private-equity-short-sellers-field-guide-cover.png)
+
 A practical “short-seller’s field guide” to **publicly traded private equity / alternative-asset managers** in **the US + Canada**, designed for a **1–2 year** horizon and focused on your thesis: **credit cycle turns, stale marks (not mark-to-market), and fewer exits/buyers.**
 
 ---

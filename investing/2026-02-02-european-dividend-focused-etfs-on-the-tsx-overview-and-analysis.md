@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-02-02-european-dividend-focused-etfs-on-the-tsx-cover.png)
+
 ## **Introduction**
 
 Investors seeking income from European equities can choose among several dividend-focused ETFs listed on the Toronto Stock Exchange (TSX). These funds typically hold portfolios of high-yield or dividend-growing European companies, and many offer Canadian-dollar hedged versions to mitigate currency fluctuations. Below we present the key European dividend ETFs on the TSX, including both CAD-hedged and unhedged options, ranked by assets under management (AUM). We then analyze the top five ETFs by AUM – discussing their largest holdings, sector and geographic exposure, dividend characteristics of top companies, concentration risks, recent performance, and fee structure.

@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2025-12-08-comparison-of-major-metal-exchanges-cover.png)
+
 ## Introduction
 
 Global metal markets are anchored by a few key exchanges that set benchmark prices for industrial and precious metals. This report compares the London Metal Exchange (LME), the New York Mercantile Exchange’s COMEX division (CME Group), the Shanghai Futures Exchange (SHFE), and other important metal trading venues. We examine differences in how these exchanges price metals (cash vs. futures, reference pricing), how their contracts are structured (lot sizes, delivery terms), and their regulatory environments. We also discuss the regional influence of each exchange – for example, LME’s global dominance in base metals versus SHFE’s role in China’s domestic market – and how these differences affect global metal prices through price discovery, arbitrage, volatility, and hedging. Finally, we highlight which exchanges are dominant for key metals like copper, aluminum, zinc, nickel, gold, silver, platinum, and more.

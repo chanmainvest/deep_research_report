@@ -4,6 +4,8 @@ Original report saved in ChatGPT Library: 2026-08-13 Archive PDF prepared: Novem
 
 Archive fidelity. The analysis below reproduces the available original research text, with page layout and wide-table presentation adjusted for print. It has not been re-verified using November 2026 financial or market data; consult source disclosures before trading.
 
+![](2026-08-13-michael-milken-junk-bonds-and-private-credit-cover.png)
+
 ## Executive summary
 
 The strongest lesson from Michael Milken and the 1980s junk-bond boom is not that high-yield debt was inherently fraudulent or that high promised yields necessarily imply bad investments. Milken's core economic insight—that securities shunned by traditional investors can be mispriced—was substantially valid. Contemporary GAO work found that high-yield bonds had, through the late 1980s, generated enough extra yield to compensate for higher realized credit losses, and Edward Altman's work estimated a positive historical return spread over Treasuries even after default losses. The more durable warning is statistical and institutional:

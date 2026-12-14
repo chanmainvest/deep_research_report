@@ -28,6 +28,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-01-25-publicly-traded-market-plumbing-companies-cover.png)
+
 ## Stock Exchange Operators
 
 Stock exchanges form the backbone of equity and derivatives markets. Several exchange operators are themselves public companies, earning revenue from trading fees, data services, and listings. **Major U.S. exchange operators** include Intercontinental Exchange (owner of NYSE), Nasdaq, CME Group, and Cboe Global Markets. **Globally**, notable firms are London Stock Exchange Group, Deutsche Börse, and Hong Kong Exchanges & Clearing. These businesses tend to have high profit margins and benefit from network effects (more listings and trading beget more liquidity).
