@@ -2,6 +2,8 @@
 
 Comparing Sports Betting Across Retail Shops, Online Sportsbooks, and Prediction Markets
 
+![](2026-03-17-comparing-sports-betting-across-retail-shops-cover.png)
+
 ## Executive summary
 
 Sports wagering now spans three distinct legal “venues”: land-based retail betting shops (or in-person sportsbooks), established online bookmakers/sportsbooks, and newer event‐contract / prediction-market platforms (including crypto-native markets such as Polymarket and decentralized protocols such as Augur). They all let a retail customer take economic exposure to sports outcomes, but they differ fundamentally in how prices are formed, what friction (vig/fees/spread) is paid, how quickly positions can be exited or settled, and which regulator governs the product.

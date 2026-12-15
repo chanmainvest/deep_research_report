@@ -6,6 +6,8 @@ Iran-War Supply Chain Risk in Global Chemicals
 
 Focus companies: LyondellBasell (LYB), Dow Inc. (DOW), BASF, SABIC, INEOS, Covestro Scope: upstream feedstocks and energy, intercontinental logistics corridors, sanctions/trade controls, shipping/insurance market dynamics, and company-level financial sensitivity and mitigations.
 
+![](2026-03-27-supply-chain-risk-analysis-cover.png)
+
 ## Executive summary
 
 A potential (and, as of March 2026, increasingly kinetic) Iran-centered conflict affects chemical companies through three tightly coupled channels: (1) physical maritime disruption and insurance withdrawal around the Strait of Hormuz and adjacent Gulf waters; (2) price shocks in crude/NGL/LNG and refined feedstocks that rapidly transmit into chemical cost structures; and (3) sanctions escalation and compliance friction that can freeze counterparties, vessels, banks, and trade finance even when goods are not Iran-origin. These channels interact: insurance cancellations and risk ratings raise freight and delay cargoes, while price shocks raise working-capital needs; sanctions worsen both by narrowing commercially viable routing, chartering, and payments.<sup>1</sup>

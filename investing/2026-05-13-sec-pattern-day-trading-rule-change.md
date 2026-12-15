@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-05-13-sec-pattern-day-trading-rule-change-cover.png)
+
 ## Executive Summary
 
 On April 14, 2026, the U.S. Securities and Exchange Commission (SEC) issued an order granting accelerated approval to a FINRA rule change that **removes the “pattern day trader” (PDT) framework from FINRA’s margin rule** and replaces it with **“intraday margin standards”** focused on real-time (or end-of-day computed) intraday exposure rather than a trade-count label.

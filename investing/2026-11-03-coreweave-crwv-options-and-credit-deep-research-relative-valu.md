@@ -1,5 +1,7 @@
 # CoreWeave (CRWV) Options and Credit: Deep-Research Relative-Value Report
 
+![](2026-11-03-coreweave-crwv-options-and-credit-cover.png)
+
 ## Executive summary
 
 CoreWeave is currently being priced as a highly convex equity layered on top of a stressed credit structure. The stock closed near **$50.15 on November 2, 2026**, while unsecured bond prices were in the low-to-high 80s and CoreWeave five-year CDS had recently traded above **1,100 bp**, with Reuters/LSEG citing an approximately **63% five-year market-implied default probability** under their assumptions.

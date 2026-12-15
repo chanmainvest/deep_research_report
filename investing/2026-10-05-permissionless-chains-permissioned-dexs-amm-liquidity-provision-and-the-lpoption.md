@@ -27,6 +27,8 @@ has_transcript: true
 - Published: 2026-10-05
 - Audience: everyone
 
+![](2026-10-05-permissionless-chains-permissioned-dexs-cover.png)
+
 ChatGPT Deep Research
 
 ## **Executive summary**

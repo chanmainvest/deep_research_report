@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-07-06-retail-ways-to-replicate-selling-a-30-year-treasury-cover.png)
+
 ## Core answer
 
 The closest retail equivalent to “borrowing long-term at a fixed rate” is **not buying a bond**. It is being **short long-duration fixed-rate debt**.

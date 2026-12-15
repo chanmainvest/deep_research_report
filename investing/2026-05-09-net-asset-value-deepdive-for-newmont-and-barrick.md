@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-05-09-net-asset-value-deepdive-for-newmont-and-barrick-cover.png)
+
 # Executive summary
 
 As of the most recent reported quarter‑end (**FY/Q4 close December 31, 2025**, reported in February 2026), **both Newmont and Barrick report large positive book net assets (shareholders’ equity)**, but they differ materially in balance‑sheet composition, reserve base scale, and the magnitude of long‑dated obligations (deferred taxes, closure/reclamation, and benefit plans).

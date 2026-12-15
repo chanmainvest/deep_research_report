@@ -28,6 +28,8 @@ has_transcript: true
 
 ChatGPT Deep Research
 
+![](2026-07-09-market-impact-and-the-square-root-law-cover.png)
+
 ## Executive summary
 
 The core observation is simple: when you buy or sell a large amount of stock, the price usually moves against you. But the move is usually **not linear**. If you double the size of the order, the expected impact usually rises by **less than double**. Empirical market-microstructure research often approximates this with the **square-root law**:
