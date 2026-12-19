@@ -2,6 +2,8 @@
 
 Iran, the Strait of Hormuz, and an RMB Toll: Realistic Feasibility and Market Consequences
 
+![](iran-strait-of-hormuz-rmb-toll-cover.png)
+
 ## Executive summary
 
 Iran cannot lawfully impose a generalized “toll” for mere transit through the Strait of Hormuz under the widely accepted transit passage framework for international straits. In the UN Convention on the Law of the Sea (UNCLOS), all ships enjoy a right of transit passage “which shall not be impeded,” and “there shall be no suspension of transit passage.”<sup>1</sup> In addition, UNCLOS separately bars charges “by reason only of … passage through the territorial sea,” allowing charges only for “specific services rendered.”<sup>2</sup> A broad, mandatory toll for transit would therefore be treated by most states as inconsistent with the legal regime that protects chokepoint navigation.

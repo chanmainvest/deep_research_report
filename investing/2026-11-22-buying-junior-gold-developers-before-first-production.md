@@ -1,5 +1,7 @@
 # Buying Junior Gold Developers Before First Production
 
+![](2026-11-22-buying-junior-gold-developers-before-first-production-cover.png)
+
 ## Executive summary
 
 For a retail investor who is structurally bullish on gold, the most important conclusion is that the developer-to-producer rerating is real, but "junior miners typically 5× when they reach production" is not a reliable investment rule. Several recent winners did experience spectacular increases in equity value, including G Mining Ventures, Artemis Gold, Rio2 and Montage Gold. But the headline market-cap multiples mix together at least four different effects: a higher gold price, a higher valuation multiple as project risk falls, new shares issued to finance construction or acquisitions, and—in G Mining Ventures' case—a major corporate transaction that changed the asset base itself.

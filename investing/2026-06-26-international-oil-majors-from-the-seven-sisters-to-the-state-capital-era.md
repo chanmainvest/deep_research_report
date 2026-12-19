@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-06-26-international-oil-majors-cover.png)
+
 ## Executive Summary
 
 The center of gravity in the oil industry has moved decisively from the shareholder-owned Anglo-American majors that once dominated the concession system to state-backed national champions. OPEC’s own institutional history describes the market at its founding in 1960 as one dominated by the “Seven Sisters,” while the IEA now says the large international majors own **less than 13%** of global oil and gas production and reserves; by contrast, national oil companies own **more than half of production** and **close to 60% of reserves**. That ownership shift is the single most important fact behind the decline of the original Seven Sisters and the rise of the so-called New Seven Sisters.

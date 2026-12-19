@@ -1,10 +1,11 @@
 # Investing Research Reports
 Investment themes, markets, and geopolitical context explored via deep research. The Markdown (`.md`) files in this folder are the source of truth; any PDFs alongside them are older exports and may be out of date.
 ## Deep research report index
-103 reports.
+105 reports.
 ### Dated reports (newest first)
 | Report | Title | Date |
 |---|---|---|
+| [`2026-12-19-carvanas-turnaround-skill-luck-or-accounting-smoke.md`](./2026-12-19-carvanas-turnaround-skill-luck-or-accounting-smoke.md) | Carvana’s Turnaround: Skill, Luck, or Accounting Smoke? | 2026-12-19 |
 | [`2026-12-13-is-insurance-really-a-better-business-than-semiconductors.md`](./2026-12-13-is-insurance-really-a-better-business-than-semiconductors.md) | Is Insurance Really a Better Business Than Semiconductors? Reexamining Buffett and Munger’s Concept of a Durable Economic Moat | 2026-12-13 |
 | [`2026-12-10-exploiting-passive-index-flows-economic-mechanisms-and.md`](./2026-12-10-exploiting-passive-index-flows-economic-mechanisms-and.md) | Exploiting Passive Index Flows: Economic Mechanisms and Retail Strategies | 2026-12-10 |
 | [`2026-12-07-make-money-while-you-sleep-but-never-let-your-judgment.md`](./2026-12-07-make-money-while-you-sleep-but-never-let-your-judgment.md) | Make Money While You Sleep, but Never Let Your Judgment Sleep | 2026-12-07 |
@@ -86,6 +87,7 @@ Investment themes, markets, and geopolitical context explored via deep research.
 | [`2026-01-03-investing-in-real-asset-land-timberland-farmland-and-oil-bearing-land-companies.md`](./2026-01-03-investing-in-real-asset-land-timberland-farmland-and-oil-bearing-land-companies.md) | Investing in Real Asset Land: Timberland, Farmland, and Oil-Bearing Land Companies | 2026-01-03 |
 | [`2026-01-03-analysis-of-north-american-solar-panel-manufacturers-and-silver-price-impact.md`](./2026-01-03-analysis-of-north-american-solar-panel-manufacturers-and-silver-price-impact.md) | Analysis of North American Solar Panel Manufacturers and Silver Price Impact | 2026-01-03 |
 | [`2025-12-31-overview-of-the-us-market-structure-act.md`](./2025-12-31-overview-of-the-us-market-structure-act.md) | Overview of the U.S. Market Structure Act | 2025-12-31 |
+| [`2025-12-31-the-silver-futures-market.md`](./2025-12-31-the-silver-futures-market.md) | The Silver Futures Market: Supply, Demand, and Key Metrics | 2025-12-31 |
 | [`2025-12-30-sabre-corporation-financial-and-strategic-analysis.md`](./2025-12-30-sabre-corporation-financial-and-strategic-analysis.md) | Sabre Corporation: Financial and Strategic Analysis | 2025-12-30 |
 | [`2025-12-27-timber-paper-and-forestry-stocks-analysis.md`](./2025-12-27-timber-paper-and-forestry-stocks-analysis.md) | Timber, Paper, and Forestry Stocks analysis | 2025-12-27 |
 | [`2025-12-27-is-taiwan-0050-etf-a-good-investment.md`](./2025-12-27-is-taiwan-0050-etf-a-good-investment.md) | Is Taiwan 0050 ETF a good investment? | 2025-12-27 |

@@ -28,6 +28,8 @@ has_transcript: true
 
 ChatGPT Pro Deep Research
 
+![](2026-07-21-chinas-bank-channel-gold-clampdown-cover.png)
+
 ## Executive Summary
 
 The strongest conclusion from the primary-source record is that **China has not publicly announced a blanket nationwide prohibition on all retail gold purchases through banks**. What **has** happened is narrower, but still important: a growing set of major Chinese banks have **closed or are closing retail agency trading channels linked to the Shanghai Gold Exchange for individual clients**, especially leveraged or margin-like precious-metals trading, while at the same time leaving other channels such as some **gold accumulation products**, physical bullion sales, and institutional channels in place under existing rules. The public record is dominated by **bank notices**, not by a single top-level State Council, PBOC, or NFRA order declaring “retail gold is banned.” Existing PBOC-era rules for **internet gold** and **gold accumulation** remain on the books, and PBOC’s own public Q&A says domestic sales of gold bars do not require PBOC approval.

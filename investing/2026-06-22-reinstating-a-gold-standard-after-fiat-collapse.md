@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-06-22-reinstating-a-gold-standard-after-fiat-collapse-cover.png)
+
 ## Executive Summary
 
 A return to a gold standard after a hypothetical collapse of today’s fiat money system is **conceptually possible** but, in most plausible real-world cases, **not the most likely durable outcome**. The historical record shows that gold-based systems could deliver long-run nominal anchoring and fixed exchange-rate stability, but only under conditions that are far less available today: relatively flexible wages and prices, smaller welfare states and banking systems, lower political tolerance for recession and deflation, and strong international coordination. Modern research also indicates that a gold standard cannot avoid short-run price and output instability when gold flows or external shocks force monetary contraction; and in crisis conditions, defending convertibility can intensify bank runs and depressions rather than stop them.

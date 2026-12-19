@@ -10,6 +10,7 @@ Research into investment opportunities, market dynamics, and geopolitical factor
 The Markdown (`.md`) files in `investing/` are the **source of truth**. [`investing/README.md`](./investing/README.md) has the full index of every report.
 
 **Recent reports:**
+- Carvana’s Turnaround: Skill, Luck, or Accounting Smoke?
 - Is Insurance Really a Better Business Than Semiconductors? Reexamining Buffett and Munger’s Concept of a Durable Economic Moat
 - Exploiting Passive Index Flows: Economic Mechanisms and Retail Strategies
 - Make Money While You Sleep, but Never Let Your Judgment Sleep

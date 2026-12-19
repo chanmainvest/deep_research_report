@@ -1,5 +1,7 @@
 # Alphabet's HKD Bond Trade: A Long-Term Retail Investor's Guide to the Opportunity, the Risks, and the Ways to Profit
 
+![](2026-11-21-alphabets-hkd-bond-trade-a-long-term-retail-investors-guide-cover.png)
+
 ## Executive summary
 
 Alphabet's November 2026 Hong Kong-dollar bond issue is real, and the basic observation behind this thesis is also real: Alphabet was able to issue a 10-year HKD bond at 5.20% while a closely comparable Alphabet USD bond was trading around 5.87%–5.90% yield in mid-November 2026. The HKD issue consisted of HK$7.5 billion due 2028 at 4.35%, HK$7.0 billion due 2031 at 4.70%, and HK$1.5 billion due 2036 at 5.20%, all senior unsecured. The 2036 HKD bond is ISIN HK0001376687.

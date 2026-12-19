@@ -1,5 +1,7 @@
 # Judy Shelton at Treasury: Sound Money, Gold Convertibility, and the Boundaries of Modern Central Banking
 
+![](2026-11-09-judy-shelton-at-treasury-sound-money-gold-convertibility-and-the-cover.png)
+
 ## Executive summary
 
 Judy Shelton is best understood not simply as “pro-gold,” but as an advocate of **rules-constrained money**. Her recurring argument is that money should function first as a dependable unit of account and store of value, and that giving central banks wide discretion over interest rates, balance sheets, and currency values can distort capital allocation, enable fiscal expansion, and weaken confidence in the currency. Her preferred remedies—gold convertibility, market signals embedded in sovereign debt, reduced reliance on Federal Reserve-administered rates, and more stable international exchange-rate arrangements—place her well outside the center of contemporary monetary economics. [Shelton, Gold and Government](https://www.cato.org/cato-journal/spring/summer-2012/gold-government); [Shelton, The Case for a New International Monetary System](https://www.cato.org/cato-journal/spring/summer-2018/case-new-international-monetary-system)

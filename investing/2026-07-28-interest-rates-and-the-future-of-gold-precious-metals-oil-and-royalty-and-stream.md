@@ -29,6 +29,8 @@ has_transcript: true
 
 ChatGPT Pro Deep Research
 
+![](2026-07-28-interest-rates-and-the-future-of-gold-cover.png)
+
 ## Executive Summary
 
 Interest rates matter for gold, silver, platinum, palladium, oil, and royalty or streaming companies through several linked channels: the opportunity cost of holding non-yielding assets, the U.S. dollar, inflation expectations, real yields, financing and inventory carry, producer capex, and the discount rates applied to long-duration cash flows. Over the last two decades, the cleanest and most persistent relationship has been the inverse one between precious metals and rates when rates rise in **real** terms; for oil, the relationship is weaker and more regime-dependent because demand, supply, and geopolitics often dominate. Gold is the most rate-sensitive precious metal because it is the most “monetary”; silver is partly monetary and partly cyclical; platinum and palladium are more industrial and auto-linked, so rate effects are noisier and often overwhelmed by supply disruptions, substitution, and vehicle-demand trends.

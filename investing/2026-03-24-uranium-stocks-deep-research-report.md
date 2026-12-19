@@ -27,6 +27,8 @@ extra:
 
 ChatGPT Pro Deep Research
 
+![](2026-03-24-uranium-stocks-deep-research-report-cover.png)
+
 ## **Executive summary**
 
 Uranium markets entered 2026 with prices still far above the 2020–2022 range but below the early‑2024 spike: uranium spot was reported around **$89.40/lb (Feb 20, 2026)** by TradingEconomics, after a **> $100/lb** episode in early 2024. The sector’s equity narrative remains anchored on a structural need to rebuild primary supply (new mines + restarts) into a demand backdrop shaped by life extensions, restarts, and new-build momentum, with utilities increasingly focused on security of supply.

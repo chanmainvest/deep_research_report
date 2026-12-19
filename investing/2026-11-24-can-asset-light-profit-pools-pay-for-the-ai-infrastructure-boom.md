@@ -1,5 +1,7 @@
 # Can Asset-Light Profit Pools Economically Pay for the AI Infrastructure Boom?
 
+![](2026-11-24-can-asset-light-profit-pools-pay-for-the-ai-infrastructure-boom-cover.png)
+
 *Research cutoff: November 20, 2026. Audience: patient, long-term retail investor.*
 
 ## Executive summary
