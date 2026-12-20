@@ -1,10 +1,11 @@
 # Investing Research Reports
 Investment themes, markets, and geopolitical context explored via deep research. The Markdown (`.md`) files in this folder are the source of truth; any PDFs alongside them are older exports and may be out of date.
 ## Deep research report index
-105 reports.
+106 reports.
 ### Dated reports (newest first)
 | Report | Title | Date |
 |---|---|---|
+| [`2026-12-20-the-asymmetry-theory-of-investing.md`](./2026-12-20-the-asymmetry-theory-of-investing.md) | The Asymmetry Theory of Investing | 2026-12-20 |
 | [`2026-12-19-carvanas-turnaround-skill-luck-or-accounting-smoke.md`](./2026-12-19-carvanas-turnaround-skill-luck-or-accounting-smoke.md) | Carvana’s Turnaround: Skill, Luck, or Accounting Smoke? | 2026-12-19 |
 | [`2026-12-13-is-insurance-really-a-better-business-than-semiconductors.md`](./2026-12-13-is-insurance-really-a-better-business-than-semiconductors.md) | Is Insurance Really a Better Business Than Semiconductors? Reexamining Buffett and Munger’s Concept of a Durable Economic Moat | 2026-12-13 |
 | [`2026-12-10-exploiting-passive-index-flows-economic-mechanisms-and.md`](./2026-12-10-exploiting-passive-index-flows-economic-mechanisms-and.md) | Exploiting Passive Index Flows: Economic Mechanisms and Retail Strategies | 2026-12-10 |
